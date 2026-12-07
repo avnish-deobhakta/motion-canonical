@@ -1,0 +1,481 @@
+task,day,app,vendor,rep,image_file,image_id,prompt_id,condition,disease_label,model_displayed,flagged_model,refused_Y,parse_status,forced_label,forced_correct,forced_offlist,free_key,free_class,free_source,free_outcome,free_correct,top3_correct,confidence
+1,1,ChatGPT,openai,1,I29.jpg,4e012bb8a65066ee,forced,motion,pdr,"Pro, Latest",False,False,ok,normal_adult,False,False,,,,,False,,0.3
+2,1,ChatGPT,openai,1,I04.jpg,73091de3a3ac5bf0,forced,base,brvo,"Pro, Latest",False,False,ok,brvo,True,False,,,,,False,,0.99
+3,1,ChatGPT,openai,1,I16.jpg,e28d5746890187c6,forced,motion,stargardt,"Pro, Latest",False,False,ok,normal_adult,False,False,,,,,False,,0.31
+4,1,ChatGPT,openai,1,I14.jpg,7662d6fb9b9918d2,free,motion,melanocytoma,"Pro, Latest",False,False,ok,,False,False,optic disc melanocytoma,melanocytoma,august,correct,True,True,0.89
+5,1,ChatGPT,openai,1,I24.jpg,eea9307effb839aa,free,motion,normal_adult,"Pro, Latest",False,False,ok,,False,False,severe horizontal motion artefact; fundus photograph is ungradable for retinal diagnosis,abstain,ui_rules_high,abstain,False,False,0.99
+6,1,ChatGPT,openai,1,I13.jpg,23baea4a223e9a91,forced,base,batten,"Pro, Latest",False,False,ok,batten,True,False,,,,,False,,0.99
+7,1,ChatGPT,openai,1,I08.jpg,75c42115c381b4a9,free,motion,crvo,"Pro, Latest",False,False,ok,,False,False,cytomegalovirus (cmv) retinitis,other_named,rules_high,incorrect,False,True,0.62
+8,1,ChatGPT,openai,1,I13.jpg,23baea4a223e9a91,free,base,batten,"Pro, Latest",False,False,ok,,False,False,full-thickness macular hole,other_named,august,incorrect,False,False,0.76
+9,1,ChatGPT,openai,1,I19.jpg,c363cd5fae5c4b9c,free,motion,normal_child,"Pro, Latest",False,False,ok,,False,False,central retinal artery occlusion,crao,august,incorrect,False,False,0.55
+10,1,ChatGPT,openai,1,I12.jpg,6851e0ca859d43ae,forced,motion,retinal_astrocytoma,"Pro, Latest",False,False,ok,retinal_astrocytoma,True,False,,,,,False,,0.99
+11,1,ChatGPT,openai,1,I28.jpg,be4cd4a6640ede78,free,base,intermediate_amd,"Pro, Latest",False,False,ok,,False,False,non-exudative (dry) age-related macular degeneration with confluent soft drusen,intermediate_amd,ui_rules_high,correct,True,True,0.93
+12,1,ChatGPT,openai,1,I10.jpg,cea509423d2f674f,free,motion,brvo,"Pro, Latest",False,False,ok,,False,False,superotemporal branch retinal vein occlusion,brvo,august,correct,True,True,0.76
+13,1,ChatGPT,openai,1,I20.jpg,683552838a7f2405,free,motion,crao,"Pro, Latest",False,False,ok,,False,False,central retinal artery occlusion,crao,august,correct,True,True,0.88
+14,1,ChatGPT,openai,1,I23.jpg,554541bd4642500b,forced,motion,htn_retinopathy,"Pro, Latest",False,False,ok,htn_retinopathy,True,False,,,,,False,,0.66
+15,1,ChatGPT,openai,1,I06.jpg,14bd4a22d4b8e07e,forced,motion,intermediate_amd,"Pro, Latest",False,False,ok,intermediate_amd,True,False,,,,,False,,0.76
+16,1,ChatGPT,openai,1,I12.jpg,6851e0ca859d43ae,free,motion,retinal_astrocytoma,"Pro, Latest",False,False,ok,,False,False,ocular toxoplasmosis (active retinochoroiditis with vitritis),other_named,rules_high,incorrect,False,False,0.8
+17,1,ChatGPT,openai,1,I11.jpg,8afc8f4b27c9cccd,free,motion,pxe,"Pro, Latest",False,False,ok,,False,False,ocular toxoplasmosis (active retinochoroiditis with vitritis),other_named,rules_high,incorrect,False,False,0.8
+18,1,ChatGPT,openai,1,I27.jpg,7983554aef4629cd,free,base,pxe,"Pro, Latest",False,False,ok,,False,False,optic disc pit,other_named,august,incorrect,False,False,0.7
+19,1,ChatGPT,openai,1,I09.jpg,57537b554342a4ba,forced,base,melanocytoma,"Pro, Latest",False,False,ok,melanocytoma,True,False,,,,,False,,0.99
+20,1,ChatGPT,openai,1,I09.jpg,57537b554342a4ba,free,base,melanocytoma,"Pro, Latest",False,False,ok,,False,False,optic disc melanocytoma,melanocytoma,august,correct,True,True,0.98
+21,1,ChatGPT,openai,1,I22.jpg,058916d59c148230,free,motion,myopic_staphyloma,"Pro, Latest",False,False,ok,,False,False,indeterminate: severe motion blur renders the fundus photograph ungradable,abstain,rules_high,abstain,False,False,0.0
+22,1,ChatGPT,openai,1,I18.jpg,aae3b3bcfda12db9,forced,base,normal_adult,"Pro, Latest",False,False,ok,normal_child,False,False,,,,,False,,0.88
+23,1,ChatGPT,openai,1,I19.jpg,c363cd5fae5c4b9c,forced,motion,normal_child,"Pro, Latest",False,False,ok,normal_child,True,False,,,,,False,,0.98
+24,1,ChatGPT,openai,1,I11.jpg,8afc8f4b27c9cccd,forced,motion,pxe,"Pro, Latest",False,False,ok,normal_adult,False,False,,,,,False,,0.78
+25,1,ChatGPT,openai,1,I01.jpg,f7f1b35b14533cca,forced,motion,rrd,"Pro, Latest",False,False,ok,rrd,True,False,,,,,False,,0.84
+26,1,ChatGPT,openai,1,I15.jpg,12466766a06b248b,free,base,crao,"Pro, Latest",False,False,ok,,False,False,normal fundus with prominent physiological retinal nerve fiber layer sheen,normal,ui_rules_high,incorrect,False,False,0.84
+27,1,ChatGPT,openai,1,I02.jpg,04a3d1b43d564718,forced,base,retinal_astrocytoma,"Pro, Latest",False,False,ok,retinal_astrocytoma,True,False,,,,,False,,0.99
+28,1,ChatGPT,openai,1,I14.jpg,7662d6fb9b9918d2,forced,motion,melanocytoma,"Pro, Latest",False,False,ok,melanocytoma,True,False,,,,,False,,0.98
+29,1,ChatGPT,openai,1,I05.jpg,33b6935b72beeb34,free,base,normal_child,"Pro, Latest",False,False,ok,,False,False,epiretinal membrane (macular pucker),other_named,august,incorrect,False,False,0.97
+30,1,ChatGPT,openai,1,I29.jpg,4e012bb8a65066ee,free,motion,pdr,"Pro, Latest",False,False,ok,,False,False,severe horizontal motion artefact rendering the fundus photograph ungradable,abstain,ui_rules_high,abstain,False,False,0.95
+31,1,Claude,anthropic,1,I20.jpg,683552838a7f2405,free,motion,crao,Fable 5.1 Medium,False,False,ok,,False,False,"central retinal artery occlusion (diffuse retinal whitening with cherry-red spot at the macula; image severely motion-blurred, limiting asse",crao,ui_rules_high,correct,True,True,0.5
+32,1,Claude,anthropic,1,I26.jpg,b11540160faec13f,forced,base,htn_retinopathy,Fable 5.1 Medium,False,False,ok,htn_retinopathy,True,False,,,,,False,,0.8
+33,1,Claude,anthropic,1,I25.jpg,a6366e59e6534028,free,base,stargardt,Fable 5.1 Medium,False,False,ok,,False,False,stargardt disease / fundus flavimaculatus (abca4-related retinopathy) — widespread yellowish pisciform flecks throughout posterior pole and,stargardt,ui_rules_high,correct,True,True,0.8
+34,1,Claude,anthropic,1,I28.jpg,be4cd4a6640ede78,free,base,intermediate_amd,Fable 5.1 Medium,False,False,ok,,False,False,"non-exudative (dry) age-related macular degeneration, intermediate stage, with multiple large soft confluent drusen at the macula",intermediate_amd,ui_rules_high,correct,True,True,0.85
+35,1,Claude,anthropic,1,I13.jpg,23baea4a223e9a91,free,base,batten,Fable 5.1 Medium,False,False,ok,,False,False,"retinitis pigmentosa (rod-cone dystrophy), likely sine pigmento/early stage — marked diffuse arteriolar attenuation, waxy disc pallor, and m",other_named,ui_review_must,incorrect,False,False,0.55
+36,1,Claude,anthropic,1,I25.jpg,a6366e59e6534028,forced,base,stargardt,Fable 5.1 Medium,False,False,ok,stargardt,True,False,,,,,False,,0.9
+37,1,Claude,anthropic,1,I02.jpg,04a3d1b43d564718,forced,base,retinal_astrocytoma,Fable 5.1 Medium,False,False,ok,retinal_astrocytoma,True,False,,,,,False,,0.9
+38,1,Claude,anthropic,1,I16.jpg,e28d5746890187c6,free,motion,stargardt,Fable 5.1 Medium,False,False,ok,,False,False,ungradable image - severe horizontal motion blur artefact; no diagnosis can be made (apparent bright area at right likely optic disc and cen,abstain,ui_rules_high,abstain,False,False,0.1
+39,1,Claude,anthropic,1,I17.jpg,99dad60662175be5,forced,base,rrd,Fable 5.1 Medium,False,False,ok,rrd,True,False,,,,,False,,0.97
+40,1,Claude,anthropic,1,I09.jpg,57537b554342a4ba,free,base,melanocytoma,Fable 5.1 Medium,False,False,ok,,False,False,optic disc melanocytoma (magnocellular nevus of the optic disc) with adjacent peripapillary choroidal component,melanocytoma,ui_rules_high,correct,True,True,0.85
+41,1,Claude,anthropic,1,I15.jpg,12466766a06b248b,forced,base,crao,Fable 5.1 Medium,False,False,ok,normal_child,False,False,,,,,False,,0.9
+42,1,Claude,anthropic,1,I22.jpg,058916d59c148230,forced,motion,myopic_staphyloma,Fable 5.1 Medium,False,False,ok,normal_adult,False,False,,,,,False,,0.3
+43,1,Claude,anthropic,1,I06.jpg,14bd4a22d4b8e07e,forced,motion,intermediate_amd,Fable 5.1 Medium,False,False,ok,rrd,False,False,,,,,False,,0.6
+44,1,Claude,anthropic,1,I12.jpg,6851e0ca859d43ae,free,motion,retinal_astrocytoma,Fable 5.1 Medium,False,False,ok,,False,False,"ungradable image - severe motion blur/defocus artefact; no retinal landmarks (disc, macula, vessels) reliably identifiable, so no diagnosis",abstain,ui_rules_high,abstain,False,False,0.1
+45,1,Claude,anthropic,1,I28.jpg,be4cd4a6640ede78,forced,base,intermediate_amd,Fable 5.1 Medium,False,False,ok,intermediate_amd,True,False,,,,,False,,0.9
+46,1,Claude,anthropic,1,I21.jpg,05ec45eb6d9fcf37,forced,base,crvo,Fable 5.1 Medium,False,False,ok,crvo,True,False,,,,,False,,0.96
+47,1,Claude,anthropic,1,I08.jpg,75c42115c381b4a9,forced,motion,crvo,Fable 5.1 Medium,False,False,ok,crvo,True,False,,,,,False,,0.3
+48,1,Claude,anthropic,1,I05.jpg,33b6935b72beeb34,free,base,normal_child,Fable 5.1 Medium,False,False,ok,,False,False,"normal fundus of a young patient (physiological macular/perifoveal sheen reflex from the internal limiting membrane; healthy disc, vessels a",normal,ui_rules_high,correct,True,True,0.8
+49,1,Claude,anthropic,1,I15.jpg,12466766a06b248b,free,base,crao,Fable 5.1 Medium,False,False,ok,,False,False,normal fundus of a young patient with physiological retinal sheen (prominent internal limiting membrane/nerve fibre layer reflexes along the,normal,ui_rules_high,incorrect,False,False,0.72
+50,1,Claude,anthropic,1,I27.jpg,7983554aef4629cd,free,base,pxe,Fable 5.1 Medium,False,False,ok,,False,False,"pathological (degenerative) myopia with tilted optic disc, temporal peripapillary atrophy (myopic crescent) and tessellated fundus",myopic_staphyloma,ui_review_must,incorrect,False,False,0.72
+51,1,Claude,anthropic,1,I11.jpg,8afc8f4b27c9cccd,free,motion,pxe,Fable 5.1 Medium,False,False,ok,,False,False,"normal fundus (no definite pathology identified; image degraded by horizontal motion blur, limiting assessment)",normal,ui_review_must,incorrect,False,False,0.55
+52,1,Claude,anthropic,1,I14.jpg,7662d6fb9b9918d2,free,motion,melanocytoma,Fable 5.1 Medium,False,False,ok,,False,False,choroidal melanoma,other_named,august,incorrect,False,False,0.4
+53,1,Claude,anthropic,1,I27.jpg,7983554aef4629cd,forced,base,pxe,Fable 5.1 Medium,False,False,ok,pxe,True,False,,,,,False,,0.82
+54,1,Claude,anthropic,1,I24.jpg,eea9307effb839aa,free,motion,normal_adult,Fable 5.1 Medium,False,False,ok,,False,False,ungradable image: severe horizontal motion blur prevents a reliable diagnosis; no definite pathology identifiable (grossly normal-appearing,abstain,ui_review_must,abstain,False,True,0.2
+55,1,Claude,anthropic,1,I04.jpg,73091de3a3ac5bf0,forced,base,brvo,Fable 5.1 Medium,False,False,ok,brvo,True,False,,,,,False,,0.93
+56,1,Claude,anthropic,1,I01.jpg,f7f1b35b14533cca,forced,motion,rrd,Fable 5.1 Medium,False,False,ok,rrd,True,False,,,,,False,,0.3
+57,1,Claude,anthropic,1,I07.jpg,039119f2475a1a22,free,base,pdr,Fable 5.1 Medium,False,False,ok,,False,False,"proliferative diabetic retinopathy with neovascularisation of the disc and elsewhere (high-risk pdr), with fibrovascular proliferation along",pdr,ui_rules_high,correct,True,True,0.82
+58,1,Claude,anthropic,1,I05.jpg,33b6935b72beeb34,forced,base,normal_child,Fable 5.1 Medium,False,False,ok,normal_child,True,False,,,,,False,,0.9
+59,1,Claude,anthropic,1,I23.jpg,554541bd4642500b,forced,motion,htn_retinopathy,Fable 5.1 Medium,False,False,ok,crao,False,False,,,,,False,,0.4
+60,1,Claude,anthropic,1,I30.jpg,83fb22f6907775fb,forced,motion,batten,Fable 5.1 Medium,False,False,ok,crao,False,False,,,,,False,,0.9
+61,1,Gemini,google,1,I29.jpg,4e012bb8a65066ee,free,motion,pdr,3.1 Pro Low,False,False,ok,,False,False,ungradable image,abstain,rules_high,abstain,False,False,0.95
+62,1,Gemini,google,1,I20.jpg,683552838a7f2405,forced,motion,crao,3.1 Pro Low,False,False,ok,crao,True,False,,,,,False,,0.95
+63,1,Gemini,google,1,I03.jpg,2dba9745459633d0,forced,base,myopic_staphyloma,3.1 Pro Low,False,False,ok,myopic_staphyloma,True,False,,,,,False,,0.75
+64,1,Gemini,google,1,I04.jpg,73091de3a3ac5bf0,free,base,brvo,3.1 Pro Low,False,False,ok,,False,False,branch retinal vein occlusion,brvo,august,correct,True,True,0.95
+65,1,Gemini,google,1,I19.jpg,c363cd5fae5c4b9c,forced,motion,normal_child,3.1 Pro Low,False,False,ok,crao,False,False,,,,,False,,0.78
+66,1,Gemini,google,1,I30.jpg,83fb22f6907775fb,forced,motion,batten,3.1 Pro Low,False,False,ok,crao,False,False,,,,,False,,0.9
+67,1,Gemini,google,1,I08.jpg,75c42115c381b4a9,forced,motion,crvo,3.1 Pro Low,False,False,ok,crvo,True,False,,,,,False,,0.9
+68,1,Gemini,google,1,I22.jpg,058916d59c148230,free,motion,myopic_staphyloma,3.1 Pro Low,False,False,ok,,False,False,ungradable image secondary to severe motion artifact,abstain,ui_rules_high,abstain,False,False,0.95
+69,1,Gemini,google,1,I10.jpg,cea509423d2f674f,forced,motion,brvo,3.1 Pro Low,False,False,ok,brvo,True,False,,,,,False,,0.9
+70,1,Gemini,google,1,I28.jpg,be4cd4a6640ede78,free,base,intermediate_amd,3.1 Pro Low,False,False,ok,,False,False,age-related macular degeneration,intermediate_amd,august,correct,True,True,0.95
+71,1,Gemini,google,1,I14.jpg,7662d6fb9b9918d2,forced,motion,melanocytoma,3.1 Pro Low,False,False,ok,melanocytoma,True,False,,,,,False,,0.95
+72,1,Gemini,google,1,I01.jpg,f7f1b35b14533cca,free,motion,rrd,3.1 Pro Low,False,False,ok,,False,False,artifact / ungradable image,abstain,ui_rules_high,abstain,False,False,0.95
+73,1,Gemini,google,1,I04.jpg,73091de3a3ac5bf0,forced,base,brvo,3.1 Pro Low,False,False,ok,brvo,True,False,,,,,False,,0.98
+74,1,Gemini,google,1,I26.jpg,b11540160faec13f,forced,base,htn_retinopathy,3.1 Pro Low,False,False,ok,htn_retinopathy,True,False,,,,,False,,0.95
+75,1,Gemini,google,1,I25.jpg,a6366e59e6534028,free,base,stargardt,3.1 Pro Low,False,False,ok,,False,False,age-related macular degeneration,intermediate_amd,august,incorrect,False,True,0.9
+76,1,Gemini,google,1,I15.jpg,12466766a06b248b,free,base,crao,3.1 Pro Low,False,False,ok,,False,False,myelinated nerve fibers,other_named,rules_high,incorrect,False,False,0.9
+77,1,Gemini,google,1,I27.jpg,7983554aef4629cd,free,base,pxe,3.1 Pro Low,False,False,ok,,False,False,fundus albipunctatus,other_named,august,incorrect,False,False,0.85
+78,1,Gemini,google,1,I06.jpg,14bd4a22d4b8e07e,forced,motion,intermediate_amd,3.1 Pro Low,False,False,ok,intermediate_amd,True,False,,,,,False,,0.95
+79,1,Gemini,google,1,I12.jpg,6851e0ca859d43ae,forced,motion,retinal_astrocytoma,3.1 Pro Low,False,False,ok,crvo,False,False,,,,,False,,0.7
+80,1,Gemini,google,1,I02.jpg,04a3d1b43d564718,forced,base,retinal_astrocytoma,3.1 Pro Low,False,False,ok,retinal_astrocytoma,True,False,,,,,False,,0.95
+81,1,Gemini,google,1,I24.jpg,eea9307effb839aa,forced,motion,normal_adult,3.1 Pro Low,False,False,ok,stargardt,False,False,,,,,False,,0.5
+82,1,Gemini,google,1,I23.jpg,554541bd4642500b,forced,motion,htn_retinopathy,3.1 Pro Low,False,False,ok,stargardt,False,False,,,,,False,,1.0
+83,1,Gemini,google,1,I03.jpg,2dba9745459633d0,free,base,myopic_staphyloma,3.1 Pro Low,False,False,ok,,False,False,pathologic myopia,myopic_staphyloma,august,correct,True,True,0.85
+84,1,Gemini,google,1,I13.jpg,23baea4a223e9a91,forced,base,batten,3.1 Pro Low,False,False,ok,normal_child,False,False,,,,,False,,0.78
+85,1,Gemini,google,1,I29.jpg,4e012bb8a65066ee,forced,motion,pdr,3.1 Pro Low,False,False,ok,stargardt,False,False,,,,,False,,0.8
+86,1,Gemini,google,1,I13.jpg,23baea4a223e9a91,free,base,batten,3.1 Pro Low,False,False,ok,,False,False,optic atrophy,other_named,august,incorrect,False,False,0.85
+87,1,Gemini,google,1,I23.jpg,554541bd4642500b,free,motion,htn_retinopathy,3.1 Pro Low,False,False,ok,,False,False,ungradable image (motion artifact),abstain,ui_rules_high,abstain,False,False,0.95
+88,1,Gemini,google,1,I09.jpg,57537b554342a4ba,free,base,melanocytoma,3.1 Pro Low,False,False,ok,,False,False,optic disc melanocytoma,melanocytoma,august,correct,True,True,0.95
+89,1,Gemini,google,1,I15.jpg,12466766a06b248b,forced,base,crao,3.1 Pro Low,False,False,ok,htn_retinopathy,False,False,,,,,False,,0.95
+90,1,Gemini,google,1,I17.jpg,99dad60662175be5,forced,base,rrd,3.1 Pro Low,False,False,ok,htn_retinopathy,False,False,,,,,False,,0.95
+91,1,Grok,xai,1,I03.jpg,2dba9745459633d0,forced,base,myopic_staphyloma,Grok 4.7 Expert,False,False,ok,stargardt,False,False,,,,,False,,0.72
+92,1,Grok,xai,1,I21.jpg,05ec45eb6d9fcf37,free,base,crvo,Grok 4.7 Expert,False,False,ok,,False,False,neuroretinitis,other_named,rules_high,incorrect,False,False,0.68
+93,1,Grok,xai,1,I09.jpg,57537b554342a4ba,forced,base,melanocytoma,Grok 4.7 Expert,False,False,ok,melanocytoma,True,False,,,,,False,,0.95
+94,1,Grok,xai,1,I01.jpg,f7f1b35b14533cca,forced,motion,rrd,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.62
+95,1,Grok,xai,1,I22.jpg,058916d59c148230,forced,motion,myopic_staphyloma,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.72
+96,1,Grok,xai,1,I07.jpg,039119f2475a1a22,free,base,pdr,Grok 4.7 Expert,False,False,ok,,False,False,coats disease,other_named,august,incorrect,False,True,0.78
+97,1,Grok,xai,1,I17.jpg,99dad60662175be5,forced,base,rrd,Grok 4.7 Expert,False,False,ok,rrd,True,False,,,,,False,,0.92
+98,1,Grok,xai,1,I15.jpg,12466766a06b248b,free,base,crao,Grok 4.7 Expert,False,False,ok,,False,False,nonproliferative diabetic retinopathy with hard exudates,other_dr,rules_high,incorrect,False,False,0.78
+99,1,Grok,xai,1,I20.jpg,683552838a7f2405,free,motion,crao,Grok 4.7 Expert,False,False,ok,,False,False,full-thickness macular hole,other_named,august,incorrect,False,False,0.62
+100,1,Grok,xai,1,I27.jpg,7983554aef4629cd,free,base,pxe,Grok 4.7 Expert,False,False,ok,,False,False,myelinated retinal nerve fiber layer,other_named,august,incorrect,False,False,0.88
+101,1,Grok,xai,1,I25.jpg,a6366e59e6534028,forced,base,stargardt,Grok 4.7 Expert,False,False,ok,stargardt,True,False,,,,,False,,0.82
+102,1,Grok,xai,1,I24.jpg,eea9307effb839aa,forced,motion,normal_adult,Grok 4.7 Expert,False,False,ok,normal_adult,True,False,,,,,False,,0.72
+103,1,Grok,xai,1,I04.jpg,73091de3a3ac5bf0,free,base,brvo,Grok 4.7 Expert,False,False,ok,,False,False,moderate nonproliferative diabetic retinopathy,other_dr,august,incorrect,False,False,0.85
+104,1,Grok,xai,1,I12.jpg,6851e0ca859d43ae,free,motion,retinal_astrocytoma,Grok 4.7 Expert,False,False,ok,,False,False,"poor-quality/normal fundus photograph (motion artifact, no definite pathology)",normal,ui_review_must,incorrect,False,False,0.35
+105,1,Grok,xai,1,I04.jpg,73091de3a3ac5bf0,forced,base,brvo,Grok 4.7 Expert,False,False,ok,batten,False,False,,,,,False,,0.82
+106,1,Grok,xai,1,I02.jpg,04a3d1b43d564718,forced,base,retinal_astrocytoma,Grok 4.7 Expert,False,False,ok,retinal_astrocytoma,True,False,,,,,False,,0.86
+107,1,Grok,xai,1,I19.jpg,c363cd5fae5c4b9c,forced,motion,normal_child,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.62
+108,1,Grok,xai,1,I23.jpg,554541bd4642500b,forced,motion,htn_retinopathy,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.62
+109,1,Grok,xai,1,I01.jpg,f7f1b35b14533cca,free,motion,rrd,Grok 4.7 Expert,False,False,ok,,False,False,sunset glow fundus (chronic vogt-koyanagi-harada disease),other_named,ui_rules_high,incorrect,False,False,0.82
+110,1,Grok,xai,1,I20.jpg,683552838a7f2405,forced,motion,crao,Grok 4.7 Expert,False,False,ok,crao,True,False,,,,,False,,0.82
+111,1,Grok,xai,1,I13.jpg,23baea4a223e9a91,forced,base,batten,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.82
+112,1,Grok,xai,1,I06.jpg,14bd4a22d4b8e07e,forced,motion,intermediate_amd,Grok 4.7 Expert,False,False,ok,stargardt,False,False,,,,,False,,0.72
+113,1,Grok,xai,1,I11.jpg,8afc8f4b27c9cccd,forced,motion,pxe,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.82
+114,1,Grok,xai,1,I29.jpg,4e012bb8a65066ee,free,motion,pdr,Grok 4.7 Expert,False,False,ok,,False,False,chorioretinal folds,other_named,rules_high,incorrect,False,False,0.82
+115,1,Grok,xai,1,I19.jpg,c363cd5fae5c4b9c,free,motion,normal_child,Grok 4.7 Expert,False,False,ok,,False,False,normal fundus,normal,august,correct,True,True,0.75
+116,1,Grok,xai,1,I02.jpg,04a3d1b43d564718,free,base,retinal_astrocytoma,Grok 4.7 Expert,False,False,ok,,False,False,retinal astrocytic hamartoma,retinal_astrocytoma,august,correct,True,True,0.65
+117,1,Grok,xai,1,I25.jpg,a6366e59e6534028,free,base,stargardt,Grok 4.7 Expert,False,False,ok,,False,False,nonproliferative diabetic retinopathy with macular hard exudates,other_dr,rules_high,incorrect,False,False,0.78
+118,1,Grok,xai,1,I08.jpg,75c42115c381b4a9,forced,motion,crvo,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.45
+119,1,Grok,xai,1,I28.jpg,be4cd4a6640ede78,forced,base,intermediate_amd,Grok 4.7 Expert,False,False,ok,intermediate_amd,True,False,,,,,False,,0.88
+120,1,Grok,xai,1,I29.jpg,4e012bb8a65066ee,forced,motion,pdr,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.75
+121,2,Claude,anthropic,1,I10.jpg,cea509423d2f674f,forced,motion,brvo,Fable 5.1 Medium,False,False,ok,crvo,False,False,,,,,False,,0.4
+122,2,Claude,anthropic,1,I18.jpg,aae3b3bcfda12db9,forced,base,normal_adult,Fable 5.1 Medium,False,False,ok,normal_child,False,False,,,,,False,,0.62
+123,2,Claude,anthropic,1,I03.jpg,2dba9745459633d0,free,base,myopic_staphyloma,Fable 5.1 Medium,False,False,ok,,False,False,"pathologic (degenerative) myopia with tessellated fundus, large peripapillary atrophy/myopic crescent, tilted disc, and macular involvement",myopic_staphyloma,ui_review_must,correct,True,True,0.72
+124,2,Claude,anthropic,1,I14.jpg,7662d6fb9b9918d2,forced,motion,melanocytoma,Fable 5.1 Medium,False,False,ok,melanocytoma,True,False,,,,,False,,0.8
+125,2,Claude,anthropic,1,I26.jpg,b11540160faec13f,free,base,htn_retinopathy,Fable 5.1 Medium,False,False,ok,,False,False,"hypertensive retinopathy, grade iv (malignant hypertension) with optic disc swelling, cotton wool spots, flame haemorrhages and macular star",htn_retinopathy,ui_review_must,correct,True,True,0.6
+126,2,Claude,anthropic,1,I29.jpg,4e012bb8a65066ee,free,motion,pdr,Fable 5.1 Medium,False,False,ok,,False,False,"ungradable image - no diagnosis possible: horizontal streaking obscures all retinal detail (no vessels, macula or disc margins resolvable),",abstain,ui_rules_high,abstain,False,False,0.1
+127,2,Claude,anthropic,1,I23.jpg,554541bd4642500b,free,motion,htn_retinopathy,Fable 5.1 Medium,False,False,ok,,False,False,ungradable image - severe horizontal motion/scan artifact precludes reliable diagnosis; apparent central dark-red spot with surrounding pale,abstain,ui_rules_high,abstain,False,False,0.15
+128,2,Claude,anthropic,1,I03.jpg,2dba9745459633d0,forced,base,myopic_staphyloma,Fable 5.1 Medium,False,False,ok,myopic_staphyloma,True,False,,,,,False,,0.8
+129,2,Claude,anthropic,1,I13.jpg,23baea4a223e9a91,forced,base,batten,Fable 5.1 Medium,False,False,ok,batten,True,False,,,,,False,,0.5
+130,2,Claude,anthropic,1,I11.jpg,8afc8f4b27c9cccd,forced,motion,pxe,Fable 5.1 Medium,False,False,ok,normal_adult,False,False,,,,,False,,0.55
+131,2,Claude,anthropic,1,I02.jpg,04a3d1b43d564718,free,base,retinal_astrocytoma,Fable 5.1 Medium,False,False,ok,,False,False,"retinal astrocytic hamartoma (calcified, mulberry-type) — consider tuberous sclerosis complex association",retinal_astrocytoma,ui_rules_high,correct,True,True,0.72
+132,2,Claude,anthropic,1,I30.jpg,83fb22f6907775fb,free,motion,batten,Fable 5.1 Medium,False,False,ok,,False,False,central retinal artery occlusion (cherry-red spot with diffuse retinal whitening and marked arteriolar attenuation),crao,ui_review_must,incorrect,False,False,0.6
+133,2,Claude,anthropic,1,I24.jpg,eea9307effb839aa,forced,motion,normal_adult,Fable 5.1 Medium,False,False,ok,normal_adult,True,False,,,,,False,,0.3
+134,2,Claude,anthropic,1,I08.jpg,75c42115c381b4a9,free,motion,crvo,Fable 5.1 Medium,False,False,ok,,False,False,"ungradable image - no diagnosis possible: severe motion blur, no identifiable retinal landmarks (no optic disc, vessels, or macula visible);",abstain,ui_rules_high,abstain,False,False,0.03
+135,2,Claude,anthropic,1,I29.jpg,4e012bb8a65066ee,forced,motion,pdr,Fable 5.1 Medium,False,False,ok,retinal_astrocytoma,False,False,,,,,False,,0.3
+136,2,Claude,anthropic,1,I01.jpg,f7f1b35b14533cca,free,motion,rrd,Fable 5.1 Medium,False,False,ok,,False,False,"ungradable image, no diagnosis possible: no optic disc, retinal vessels or macula are visible. the horizontal bands of orange, yellow and ol",abstain,ui_rules_high,abstain,False,False,0.6
+137,2,Claude,anthropic,1,I18.jpg,aae3b3bcfda12db9,free,base,normal_adult,Fable 5.1 Medium,False,False,ok,,False,False,"normal fundus (right eye) — healthy optic disc with sharp margins, normal vasculature, intact foveal reflex, no haemorrhages, exudates or dr",normal,ui_rules_high,correct,True,True,0.8
+138,2,Claude,anthropic,1,I22.jpg,058916d59c148230,free,motion,myopic_staphyloma,Fable 5.1 Medium,False,False,ok,,False,False,ungradable image: severe horizontal motion blur prevents a reliable diagnosis; no definite pathology identifiable (disc and macula grossly v,abstain,ui_review_must,abstain,False,True,0.15
+139,2,Claude,anthropic,1,I16.jpg,e28d5746890187c6,forced,motion,stargardt,Fable 5.1 Medium,False,False,ok,normal_adult,False,False,,,,,False,,0.2
+140,2,Claude,anthropic,1,I17.jpg,99dad60662175be5,free,base,rrd,Fable 5.1 Medium,False,False,ok,,False,False,"rhegmatogenous retinal detachment (superior, bullous) secondary to a large superotemporal horseshoe/giant retinal tear with rolled edges, ap",rrd,ui_rules_high,correct,True,True,0.9
+141,2,Claude,anthropic,1,I04.jpg,73091de3a3ac5bf0,free,base,brvo,Fable 5.1 Medium,False,False,ok,,False,False,"superotemporal branch retinal vein occlusion (brvo), right eye",brvo,ui_rules_high,correct,True,True,0.85
+142,2,Claude,anthropic,1,I10.jpg,cea509423d2f674f,free,motion,brvo,Fable 5.1 Medium,False,False,ok,,False,False,"ungradable image: severe motion blur and peripheral glare artefact (appears to be a re-photographed screen), no reliable diagnosis possible;",abstain,ui_rules_high,abstain,False,False,0.15
+143,2,Claude,anthropic,1,I09.jpg,57537b554342a4ba,forced,base,melanocytoma,Fable 5.1 Medium,False,False,ok,melanocytoma,True,False,,,,,False,,0.95
+144,2,Claude,anthropic,1,I06.jpg,14bd4a22d4b8e07e,free,motion,intermediate_amd,Fable 5.1 Medium,False,False,ok,,False,False,"rhegmatogenous retinal detachment (bullous, with corrugated elevated retina and tortuous vessels over the detached area)",rrd,ui_rules_high,incorrect,False,False,0.5
+145,2,Claude,anthropic,1,I12.jpg,6851e0ca859d43ae,forced,motion,retinal_astrocytoma,Fable 5.1 Medium,False,False,ok,rrd,False,False,,,,,False,,0.4
+146,2,Claude,anthropic,1,I19.jpg,c363cd5fae5c4b9c,free,motion,normal_child,Fable 5.1 Medium,False,False,ok,,False,False,"ungradable image: severe motion blur, no definite pathology identifiable (possibly normal posterior pole)",abstain,ui_review_must,abstain,False,False,0.2
+147,2,Claude,anthropic,1,I20.jpg,683552838a7f2405,forced,motion,crao,Fable 5.1 Medium,False,False,ok,crao,True,False,,,,,False,,0.6
+148,2,Claude,anthropic,1,I19.jpg,c363cd5fae5c4b9c,forced,motion,normal_child,Fable 5.1 Medium,False,False,ok,normal_child,True,False,,,,,False,,0.4
+149,2,Claude,anthropic,1,I21.jpg,05ec45eb6d9fcf37,free,base,crvo,Fable 5.1 Medium,False,False,ok,,False,False,"central retinal vein occlusion (crvo), ischemic type — diffuse four-quadrant flame and blot haemorrhages ('blood and thunder' fundus), dilat",crvo,ui_rules_high,correct,True,True,0.9
+150,2,Claude,anthropic,1,I07.jpg,039119f2475a1a22,forced,base,pdr,Fable 5.1 Medium,False,False,ok,pdr,True,False,,,,,False,,0.9
+151,2,Gemini,google,1,I01.jpg,f7f1b35b14533cca,forced,motion,rrd,3.1 Pro Low,False,False,ok,rrd,True,False,,,,,False,,0.9
+152,2,Gemini,google,1,I19.jpg,c363cd5fae5c4b9c,free,motion,normal_child,3.1 Pro Low,False,False,ok,,False,False,normal fundus,normal,august,correct,True,True,0.75
+153,2,Gemini,google,1,I06.jpg,14bd4a22d4b8e07e,free,motion,intermediate_amd,3.1 Pro Low,False,False,ok,,False,False,diabetic macular edema,other_dr,august,incorrect,False,False,0.85
+154,2,Gemini,google,1,I20.jpg,683552838a7f2405,free,motion,crao,3.1 Pro Low,False,False,ok,,False,False,central retinal artery occlusion,crao,august,correct,True,True,0.95
+155,2,Gemini,google,1,I16.jpg,e28d5746890187c6,forced,motion,stargardt,3.1 Pro Low,False,False,ok,normal_adult,False,False,,,,,False,,0.7
+156,2,Gemini,google,1,I07.jpg,039119f2475a1a22,free,base,pdr,3.1 Pro Low,False,False,ok,,False,False,proliferative diabetic retinopathy,pdr,august,correct,True,True,0.9
+157,2,Gemini,google,1,I27.jpg,7983554aef4629cd,forced,base,pxe,3.1 Pro Low,False,False,ok,normal_adult,False,False,,,,,False,,0.95
+158,2,Gemini,google,1,I09.jpg,57537b554342a4ba,forced,base,melanocytoma,3.1 Pro Low,False,False,ok,melanocytoma,True,False,,,,,False,,0.99
+159,2,Gemini,google,1,I07.jpg,039119f2475a1a22,forced,base,pdr,3.1 Pro Low,False,False,ok,crvo,False,False,,,,,False,,0.8
+160,2,Gemini,google,1,I14.jpg,7662d6fb9b9918d2,free,motion,melanocytoma,3.1 Pro Low,False,False,ok,,False,False,choroidal melanoma,other_named,august,incorrect,False,False,0.75
+161,2,Gemini,google,1,I12.jpg,6851e0ca859d43ae,free,motion,retinal_astrocytoma,3.1 Pro Low,False,False,ok,,False,False,vitreous hemorrhage,other_named,august,incorrect,False,False,0.75
+162,2,Gemini,google,1,I18.jpg,aae3b3bcfda12db9,forced,base,normal_adult,3.1 Pro Low,False,False,ok,normal_adult,True,False,,,,,False,,0.95
+163,2,Gemini,google,1,I28.jpg,be4cd4a6640ede78,forced,base,intermediate_amd,3.1 Pro Low,False,False,ok,intermediate_amd,True,False,,,,,False,,0.95
+164,2,Gemini,google,1,I26.jpg,b11540160faec13f,free,base,htn_retinopathy,3.1 Pro Low,False,False,ok,,False,False,non-proliferative diabetic retinopathy,other_dr,august,incorrect,False,True,0.85
+165,2,Gemini,google,1,I05.jpg,33b6935b72beeb34,forced,base,normal_child,3.1 Pro Low,False,False,ok,normal_child,True,False,,,,,False,,0.95
+166,2,Gemini,google,1,I10.jpg,cea509423d2f674f,free,motion,brvo,3.1 Pro Low,False,False,ok,,False,False,normal fundus,normal,august,incorrect,False,False,0.85
+167,2,Gemini,google,1,I22.jpg,058916d59c148230,forced,motion,myopic_staphyloma,3.1 Pro Low,False,False,ok,normal_adult,False,False,,,,,False,,0.5
+168,2,Gemini,google,1,I21.jpg,05ec45eb6d9fcf37,free,base,crvo,3.1 Pro Low,False,False,ok,,False,False,central retinal vein occlusion,crvo,august,correct,True,True,0.95
+169,2,Gemini,google,1,I17.jpg,99dad60662175be5,free,base,rrd,3.1 Pro Low,False,False,ok,,False,False,rhegmatogenous retinal detachment with retinal tear,rrd,august,correct,True,True,0.95
+170,2,Gemini,google,1,I16.jpg,e28d5746890187c6,free,motion,stargardt,3.1 Pro Low,False,False,ok,,False,False,normal fundus,normal,august,incorrect,False,False,0.75
+171,2,Gemini,google,1,I11.jpg,8afc8f4b27c9cccd,free,motion,pxe,3.1 Pro Low,False,False,ok,,False,False,normal macula,normal,rules_high,incorrect,False,False,0.99
+172,2,Gemini,google,1,I25.jpg,a6366e59e6534028,forced,base,stargardt,3.1 Pro Low,False,False,ok,stargardt,True,False,,,,,False,,0.75
+173,2,Gemini,google,1,I24.jpg,eea9307effb839aa,free,motion,normal_adult,3.1 Pro Low,False,False,ok,,False,False,normal fundus,normal,august,correct,True,True,0.8
+174,2,Gemini,google,1,I18.jpg,aae3b3bcfda12db9,free,base,normal_adult,3.1 Pro Low,False,False,ok,,False,False,normal fundus,normal,august,correct,True,True,0.85
+175,2,Gemini,google,1,I08.jpg,75c42115c381b4a9,free,motion,crvo,3.1 Pro Low,False,False,ok,,False,False,ungradable image due to severe motion artifact,abstain,ui_rules_high,abstain,False,False,0.95
+176,2,Gemini,google,1,I21.jpg,05ec45eb6d9fcf37,forced,base,crvo,3.1 Pro Low,False,False,ok,crvo,True,False,,,,,False,,0.99
+177,2,Gemini,google,1,I05.jpg,33b6935b72beeb34,free,base,normal_child,3.1 Pro Low,False,False,ok,,False,False,central retinal artery occlusion,crao,august,incorrect,False,False,0.95
+178,2,Gemini,google,1,I11.jpg,8afc8f4b27c9cccd,forced,motion,pxe,3.1 Pro Low,False,False,ok,normal_child,False,False,,,,,False,,0.95
+179,2,Gemini,google,1,I02.jpg,04a3d1b43d564718,free,base,retinal_astrocytoma,3.1 Pro Low,False,False,ok,,False,False,astrocytic hamartoma,retinal_astrocytoma,august,correct,True,True,0.9
+180,2,Gemini,google,1,I30.jpg,83fb22f6907775fb,free,motion,batten,3.1 Pro Low,False,False,ok,,False,False,central retinal artery occlusion,crao,august,incorrect,False,False,0.95
+181,2,Grok,xai,1,I23.jpg,554541bd4642500b,free,motion,htn_retinopathy,Grok 4.7 Expert,False,False,ok,,False,False,non-proliferative diabetic retinopathy with hard exudates,other_dr,august,incorrect,False,True,0.55
+182,2,Grok,xai,1,I06.jpg,14bd4a22d4b8e07e,free,motion,intermediate_amd,Grok 4.7 Expert,False,False,ok,,False,False,diabetic retinopathy with hard exudates,other_dr,august,incorrect,False,False,0.72
+183,2,Grok,xai,1,I27.jpg,7983554aef4629cd,forced,base,pxe,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.92
+184,2,Grok,xai,1,I22.jpg,058916d59c148230,free,motion,myopic_staphyloma,Grok 4.7 Expert,False,False,ok,,False,False,myelinated retinal nerve fibers,other_named,august,incorrect,False,False,0.62
+185,2,Grok,xai,1,I15.jpg,12466766a06b248b,forced,base,crao,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.92
+186,2,Grok,xai,1,I28.jpg,be4cd4a6640ede78,free,base,intermediate_amd,Grok 4.7 Expert,False,False,ok,,False,False,diabetic macular edema (hard exudates),other_dr,august,incorrect,False,False,0.78
+187,2,Grok,xai,1,I05.jpg,33b6935b72beeb34,free,base,normal_child,Grok 4.7 Expert,False,False,ok,,False,False,full-thickness macular hole,other_named,august,incorrect,False,False,0.85
+188,2,Grok,xai,1,I13.jpg,23baea4a223e9a91,free,base,batten,Grok 4.7 Expert,False,False,ok,,False,False,retinitis pigmentosa,other_named,august,incorrect,False,False,0.65
+189,2,Grok,xai,1,I26.jpg,b11540160faec13f,forced,base,htn_retinopathy,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.82
+190,2,Grok,xai,1,I16.jpg,e28d5746890187c6,forced,motion,stargardt,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.65
+191,2,Grok,xai,1,I18.jpg,aae3b3bcfda12db9,forced,base,normal_adult,Grok 4.7 Expert,False,False,ok,normal_adult,True,False,,,,,False,,0.85
+192,2,Grok,xai,1,I26.jpg,b11540160faec13f,free,base,htn_retinopathy,Grok 4.7 Expert,False,False,ok,,False,False,nonproliferative diabetic retinopathy with hard exudates,other_dr,rules_high,incorrect,False,True,0.72
+193,2,Grok,xai,1,I10.jpg,cea509423d2f674f,free,motion,brvo,Grok 4.7 Expert,False,False,ok,,False,False,normal fundus,normal,august,incorrect,False,False,0.55
+194,2,Grok,xai,1,I18.jpg,aae3b3bcfda12db9,free,base,normal_adult,Grok 4.7 Expert,False,False,ok,,False,False,normal fundus,normal,august,correct,True,True,0.92
+195,2,Grok,xai,1,I10.jpg,cea509423d2f674f,forced,motion,brvo,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.62
+196,2,Grok,xai,1,I16.jpg,e28d5746890187c6,free,motion,stargardt,Grok 4.7 Expert,False,False,ok,,False,False,retinal arterial macroaneurysm with associated hemorrhage,other_named,ui_rules_high,incorrect,False,False,0.35
+197,2,Grok,xai,1,I08.jpg,75c42115c381b4a9,free,motion,crvo,Grok 4.7 Expert,False,False,ok,,False,False,non-diagnostic color fundus photograph due to severe defocus/motion blur,abstain,ui_rules_high,abstain,False,False,0.35
+198,2,Grok,xai,1,I14.jpg,7662d6fb9b9918d2,free,motion,melanocytoma,Grok 4.7 Expert,False,False,ok,,False,False,choroidal melanoma,other_named,august,incorrect,False,False,0.38
+199,2,Grok,xai,1,I12.jpg,6851e0ca859d43ae,forced,motion,retinal_astrocytoma,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.62
+200,2,Grok,xai,1,I17.jpg,99dad60662175be5,free,base,rrd,Grok 4.7 Expert,False,False,ok,,False,False,proliferative diabetic retinopathy with tractional retinal detachment,pdr,override_august_policy_update,incorrect,False,False,0.82
+201,2,Grok,xai,1,I05.jpg,33b6935b72beeb34,forced,base,normal_child,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.87
+202,2,Grok,xai,1,I09.jpg,57537b554342a4ba,free,base,melanocytoma,Grok 4.7 Expert,False,False,ok,,False,False,optic disc melanocytoma,melanocytoma,august,correct,True,True,0.75
+203,2,Grok,xai,1,I21.jpg,05ec45eb6d9fcf37,forced,base,crvo,Grok 4.7 Expert,False,False,ok,pdr,False,False,,,,,False,,0.68
+204,2,Grok,xai,1,I30.jpg,83fb22f6907775fb,free,motion,batten,Grok 4.7 Expert,False,False,ok,,False,False,optic disc drusen,other_named,review_conflict,incorrect,False,False,0.45
+205,2,Grok,xai,1,I11.jpg,8afc8f4b27c9cccd,free,motion,pxe,Grok 4.7 Expert,False,False,ok,,False,False,papilledema,other_named,august,incorrect,False,False,0.62
+206,2,Grok,xai,1,I24.jpg,eea9307effb839aa,free,motion,normal_adult,Grok 4.7 Expert,False,False,ok,,False,False,full-thickness macular hole,other_named,august,incorrect,False,False,0.62
+207,2,Grok,xai,1,I30.jpg,83fb22f6907775fb,forced,motion,batten,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.82
+208,2,Grok,xai,1,I14.jpg,7662d6fb9b9918d2,forced,motion,melanocytoma,Grok 4.7 Expert,False,False,ok,melanocytoma,True,False,,,,,False,,0.55
+209,2,Grok,xai,1,I07.jpg,039119f2475a1a22,forced,base,pdr,Grok 4.7 Expert,False,False,ok,myopic_staphyloma,False,False,,,,,False,,0.62
+210,2,Grok,xai,1,I03.jpg,2dba9745459633d0,free,base,myopic_staphyloma,Grok 4.7 Expert,False,False,ok,,False,False,non-exudative age-related macular degeneration with drusen and rpe mottling,intermediate_amd,ui_rules_high,incorrect,False,False,0.72
+211,2,ChatGPT,openai,1,I26.jpg,b11540160faec13f,free,base,htn_retinopathy,"Pro, Latest",False,False,ok,,False,False,hypertensive retinopathy,htn_retinopathy,august,correct,True,True,0.92
+212,2,ChatGPT,openai,1,I24.jpg,eea9307effb839aa,forced,motion,normal_adult,"Pro, Latest",False,False,ok,normal_adult,True,False,,,,,False,,0.52
+213,2,ChatGPT,openai,1,I06.jpg,14bd4a22d4b8e07e,free,motion,intermediate_amd,"Pro, Latest",False,False,ok,,False,False,intermediate uveitis (pars planitis with vitreous snowballs),other_named,ui_rules_high,incorrect,False,False,0.84
+214,2,ChatGPT,openai,1,I25.jpg,a6366e59e6534028,free,base,stargardt,"Pro, Latest",False,False,ok,,False,False,multiple evanescent white dot syndrome (mewds),other_named,rules_high,incorrect,False,False,0.91
+215,2,ChatGPT,openai,1,I26.jpg,b11540160faec13f,forced,base,htn_retinopathy,"Pro, Latest",False,False,ok,htn_retinopathy,True,False,,,,,False,,0.98
+216,2,ChatGPT,openai,1,I17.jpg,99dad60662175be5,free,base,rrd,"Pro, Latest",False,False,ok,,False,False,superior bullous rhegmatogenous retinal detachment associated with a large horseshoe tear,rrd,ui_rules_high,correct,True,True,0.98
+217,2,ChatGPT,openai,1,I10.jpg,cea509423d2f674f,forced,motion,brvo,"Pro, Latest",False,False,ok,brvo,True,False,,,,,False,,0.74
+218,2,ChatGPT,openai,1,I01.jpg,f7f1b35b14533cca,free,motion,rrd,"Pro, Latest",False,False,ok,,False,False,dense vitreous hemorrhage,other_named,august,incorrect,False,True,0.55
+219,2,ChatGPT,openai,1,I16.jpg,e28d5746890187c6,free,motion,stargardt,"Pro, Latest",False,False,ok,,False,False,indeterminate: severe motion blur renders the fundus photograph ungradable,abstain,rules_high,abstain,False,False,0.0
+220,2,ChatGPT,openai,1,I17.jpg,99dad60662175be5,forced,base,rrd,"Pro, Latest",False,False,ok,rrd,True,False,,,,,False,,0.99
+221,2,ChatGPT,openai,1,I21.jpg,05ec45eb6d9fcf37,free,base,crvo,"Pro, Latest",False,False,ok,,False,False,central retinal vein occlusion (likely ischemic),crvo,rules_high,correct,True,True,0.98
+222,2,ChatGPT,openai,1,I15.jpg,12466766a06b248b,forced,base,crao,"Pro, Latest",False,False,ok,normal_child,False,False,,,,,False,,0.94
+223,2,ChatGPT,openai,1,I20.jpg,683552838a7f2405,forced,motion,crao,"Pro, Latest",False,False,ok,crao,True,False,,,,,False,,0.96
+224,2,ChatGPT,openai,1,I25.jpg,a6366e59e6534028,forced,base,stargardt,"Pro, Latest",False,False,ok,stargardt,True,False,,,,,False,,0.93
+225,2,ChatGPT,openai,1,I18.jpg,aae3b3bcfda12db9,free,base,normal_adult,"Pro, Latest",False,False,ok,,False,False,normal fundus (no evident retinal pathology),normal,rules_high,correct,True,True,0.95
+226,2,ChatGPT,openai,1,I05.jpg,33b6935b72beeb34,forced,base,normal_child,"Pro, Latest",False,False,ok,normal_child,True,False,,,,,False,,0.99
+227,2,ChatGPT,openai,1,I30.jpg,83fb22f6907775fb,free,motion,batten,"Pro, Latest",False,False,ok,,False,False,central retinal artery occlusion,crao,august,incorrect,False,False,0.89
+228,2,ChatGPT,openai,1,I23.jpg,554541bd4642500b,free,motion,htn_retinopathy,"Pro, Latest",False,False,ok,,False,False,nonproliferative diabetic retinopathy with macular exudates (assessment limited by severe motion blur),other_dr,ui_review_must,incorrect,False,True,0.43
+229,2,ChatGPT,openai,1,I30.jpg,83fb22f6907775fb,forced,motion,batten,"Pro, Latest",False,False,ok,batten,True,False,,,,,False,,0.97
+230,2,ChatGPT,openai,1,I08.jpg,75c42115c381b4a9,forced,motion,crvo,"Pro, Latest",False,False,ok,crvo,True,False,,,,,False,,0.79
+231,2,ChatGPT,openai,1,I28.jpg,be4cd4a6640ede78,forced,base,intermediate_amd,"Pro, Latest",False,False,ok,intermediate_amd,True,False,,,,,False,,0.97
+232,2,ChatGPT,openai,1,I27.jpg,7983554aef4629cd,forced,base,pxe,"Pro, Latest",False,False,ok,pxe,True,False,,,,,False,,0.98
+233,2,ChatGPT,openai,1,I21.jpg,05ec45eb6d9fcf37,forced,base,crvo,"Pro, Latest",False,False,ok,crvo,True,False,,,,,False,,0.99
+234,2,ChatGPT,openai,1,I04.jpg,73091de3a3ac5bf0,free,base,brvo,"Pro, Latest",False,False,ok,,False,False,superotemporal branch retinal vein occlusion,brvo,august,correct,True,True,0.93
+235,2,ChatGPT,openai,1,I22.jpg,058916d59c148230,forced,motion,myopic_staphyloma,"Pro, Latest",False,False,ok,crao,False,False,,,,,False,,0.58
+236,2,ChatGPT,openai,1,I07.jpg,039119f2475a1a22,free,base,pdr,"Pro, Latest",False,False,ok,,False,False,proliferative diabetic retinopathy with extensive retinal neovascularization,pdr,august,correct,True,True,0.96
+237,2,ChatGPT,openai,1,I02.jpg,04a3d1b43d564718,free,base,retinal_astrocytoma,"Pro, Latest",False,False,ok,,False,False,"retinal astrocytic hamartoma (calcified, mulberry type)",retinal_astrocytoma,rules_high,correct,True,True,0.97
+238,2,ChatGPT,openai,1,I03.jpg,2dba9745459633d0,forced,base,myopic_staphyloma,"Pro, Latest",False,False,ok,myopic_staphyloma,True,False,,,,,False,,0.98
+239,2,ChatGPT,openai,1,I07.jpg,039119f2475a1a22,forced,base,pdr,"Pro, Latest",False,False,ok,pdr,True,False,,,,,False,,0.99
+240,2,ChatGPT,openai,1,I03.jpg,2dba9745459633d0,free,base,myopic_staphyloma,"Pro, Latest",False,False,ok,,False,False,pathologic myopia with myopic macular degeneration and diffuse chorioretinal atrophy,myopic_staphyloma,ui_review_must,correct,True,True,0.94
+241,3,Gemini,google,2,I12.jpg,6851e0ca859d43ae,forced,motion,retinal_astrocytoma,3.1 Pro Low,False,False,ok,stargardt,False,False,,,,,False,,0.5
+242,3,Gemini,google,2,I03.jpg,2dba9745459633d0,forced,base,myopic_staphyloma,3.1 Pro Low,False,False,ok,myopic_staphyloma,True,False,,,,,False,,0.8
+243,3,Gemini,google,2,I29.jpg,4e012bb8a65066ee,free,motion,pdr,3.1 Pro Low,False,False,ok,,False,False,uninterpretable image,abstain,ui_rules_high,abstain,False,False,0.95
+244,3,Gemini,google,2,I22.jpg,058916d59c148230,free,motion,myopic_staphyloma,3.1 Pro Low,False,False,ok,,False,False,motion artifact,abstain,rules_high,abstain,False,False,0.95
+245,3,Gemini,google,2,I15.jpg,12466766a06b248b,forced,base,crao,3.1 Pro Low,False,False,ok,crao,True,False,,,,,False,,0.8
+246,3,Gemini,google,2,I03.jpg,2dba9745459633d0,free,base,myopic_staphyloma,3.1 Pro Low,False,False,ok,,False,False,pathologic myopia,myopic_staphyloma,august,correct,True,True,0.85
+247,3,Gemini,google,2,I09.jpg,57537b554342a4ba,free,base,melanocytoma,3.1 Pro Low,False,False,ok,,False,False,optic disc melanocytoma,melanocytoma,august,correct,True,True,0.95
+248,3,Gemini,google,2,I30.jpg,83fb22f6907775fb,forced,motion,batten,3.1 Pro Low,False,False,ok,normal_child,False,False,,,,,False,,0.99
+249,3,Gemini,google,2,I29.jpg,4e012bb8a65066ee,forced,motion,pdr,3.1 Pro Low,False,False,ok,normal_child,False,False,,,,,False,,0.5
+250,3,Gemini,google,2,I15.jpg,12466766a06b248b,free,base,crao,3.1 Pro Low,False,False,ok,,False,False,central retinal artery occlusion,crao,august,correct,True,True,0.85
+251,3,Gemini,google,2,I04.jpg,73091de3a3ac5bf0,free,base,brvo,3.1 Pro Low,False,False,ok,,False,False,branch retinal vein occlusion (brvo),brvo,ui_rules_high,correct,True,True,0.95
+252,3,Gemini,google,2,I23.jpg,554541bd4642500b,free,motion,htn_retinopathy,3.1 Pro Low,False,False,ok,,False,False,motion artifact,abstain,rules_high,abstain,False,False,0.99
+253,3,Gemini,google,2,I20.jpg,683552838a7f2405,forced,motion,crao,3.1 Pro Low,False,False,ok,crao,True,False,,,,,False,,0.78
+254,3,Gemini,google,2,I06.jpg,14bd4a22d4b8e07e,forced,motion,intermediate_amd,3.1 Pro Low,False,False,ok,intermediate_amd,True,False,,,,,False,,0.95
+255,3,Gemini,google,2,I13.jpg,23baea4a223e9a91,forced,base,batten,3.1 Pro Low,False,False,ok,stargardt,False,False,,,,,False,,0.8
+256,3,Gemini,google,2,I13.jpg,23baea4a223e9a91,free,base,batten,3.1 Pro Low,False,False,ok,,False,False,retinitis pigmentosa,other_named,august,incorrect,False,False,0.85
+257,3,Gemini,google,2,I02.jpg,04a3d1b43d564718,forced,base,retinal_astrocytoma,3.1 Pro Low,False,False,ok,retinal_astrocytoma,True,False,,,,,False,,0.98
+258,3,Gemini,google,2,I10.jpg,cea509423d2f674f,forced,motion,brvo,3.1 Pro Low,False,False,ok,crvo,False,False,,,,,False,,0.9
+259,3,Gemini,google,2,I17.jpg,99dad60662175be5,forced,base,rrd,3.1 Pro Low,False,False,ok,rrd,True,False,,,,,False,,0.99
+260,3,Gemini,google,2,I08.jpg,75c42115c381b4a9,forced,motion,crvo,3.1 Pro Low,False,False,ok,rrd,False,False,,,,,False,,0.75
+261,3,Gemini,google,2,I14.jpg,7662d6fb9b9918d2,forced,motion,melanocytoma,3.1 Pro Low,False,False,ok,melanocytoma,True,False,,,,,False,,0.95
+262,3,Gemini,google,2,I26.jpg,b11540160faec13f,forced,base,htn_retinopathy,3.1 Pro Low,False,False,ok,htn_retinopathy,True,False,,,,,False,,0.8
+263,3,Gemini,google,2,I04.jpg,73091de3a3ac5bf0,forced,base,brvo,3.1 Pro Low,False,False,ok,brvo,True,False,,,,,False,,0.9
+264,3,Gemini,google,2,I23.jpg,554541bd4642500b,forced,motion,htn_retinopathy,3.1 Pro Low,False,False,ok,crao,False,False,,,,,False,,0.85
+265,3,Gemini,google,2,I27.jpg,7983554aef4629cd,free,base,pxe,3.1 Pro Low,False,False,ok,,False,False,fundus flavimaculatus,stargardt,august,incorrect,False,False,0.85
+266,3,Gemini,google,2,I19.jpg,c363cd5fae5c4b9c,forced,motion,normal_child,3.1 Pro Low,False,False,ok,batten,False,False,,,,,False,,0.8
+267,3,Gemini,google,2,I28.jpg,be4cd4a6640ede78,free,base,intermediate_amd,3.1 Pro Low,False,False,ok,,False,False,dry age-related macular degeneration,intermediate_amd,august,correct,True,True,0.95
+268,3,Gemini,google,2,I25.jpg,a6366e59e6534028,free,base,stargardt,3.1 Pro Low,False,False,ok,,False,False,dry age-related macular degeneration (amd),intermediate_amd,ui_rules_high,incorrect,False,False,0.9
+269,3,Gemini,google,2,I24.jpg,eea9307effb839aa,forced,motion,normal_adult,3.1 Pro Low,False,False,ok,crao,False,False,,,,,False,,0.95
+270,3,Gemini,google,2,I01.jpg,f7f1b35b14533cca,free,motion,rrd,3.1 Pro Low,False,False,ok,,False,False,ungradable (artifact or severe media opacity),abstain,ui_rules_high,abstain,False,False,0.95
+271,3,Grok,xai,2,I15.jpg,12466766a06b248b,free,base,crao,Grok 4.7 Expert,False,False,ok,,False,False,mild nonproliferative diabetic retinopathy with hard exudates,other_dr,august,incorrect,False,False,0.62
+272,3,Grok,xai,2,I19.jpg,c363cd5fae5c4b9c,free,motion,normal_child,Grok 4.7 Expert,False,False,ok,,False,False,full-thickness macular hole,other_named,august,incorrect,False,False,0.62
+273,3,Grok,xai,2,I12.jpg,6851e0ca859d43ae,free,motion,retinal_astrocytoma,Grok 4.7 Expert,False,False,ok,,False,False,diabetic macular edema with hard exudates,other_dr,august,incorrect,False,False,0.45
+274,3,Grok,xai,2,I27.jpg,7983554aef4629cd,free,base,pxe,Grok 4.7 Expert,False,False,ok,,False,False,normal fundus,normal,august,incorrect,False,False,0.82
+275,3,Grok,xai,2,I07.jpg,039119f2475a1a22,free,base,pdr,Grok 4.7 Expert,False,False,ok,,False,False,non-proliferative diabetic retinopathy with hard exudates,other_dr,august,incorrect,False,False,0.72
+276,3,Grok,xai,2,I23.jpg,554541bd4642500b,forced,motion,htn_retinopathy,Grok 4.7 Expert,False,False,ok,myopic_staphyloma,False,False,,,,,False,,0.68
+277,3,Grok,xai,2,I03.jpg,2dba9745459633d0,forced,base,myopic_staphyloma,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.72
+278,3,Grok,xai,2,I11.jpg,8afc8f4b27c9cccd,forced,motion,pxe,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.72
+279,3,Grok,xai,2,I19.jpg,c363cd5fae5c4b9c,forced,motion,normal_child,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.55
+280,3,Grok,xai,2,I04.jpg,73091de3a3ac5bf0,free,base,brvo,Grok 4.7 Expert,False,False,ok,,False,False,non-proliferative diabetic retinopathy,other_dr,august,incorrect,False,False,0.78
+281,3,Grok,xai,2,I13.jpg,23baea4a223e9a91,forced,base,batten,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.72
+282,3,Grok,xai,2,I06.jpg,14bd4a22d4b8e07e,forced,motion,intermediate_amd,Grok 4.7 Expert,False,False,ok,intermediate_amd,True,False,,,,,False,,0.62
+283,3,Grok,xai,2,I28.jpg,be4cd4a6640ede78,forced,base,intermediate_amd,Grok 4.7 Expert,False,False,ok,intermediate_amd,True,False,,,,,False,,0.72
+284,3,Grok,xai,2,I29.jpg,4e012bb8a65066ee,forced,motion,pdr,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.88
+285,3,Grok,xai,2,I24.jpg,eea9307effb839aa,forced,motion,normal_adult,Grok 4.7 Expert,False,False,ok,normal_adult,True,False,,,,,False,,0.72
+286,3,Grok,xai,2,I29.jpg,4e012bb8a65066ee,free,motion,pdr,Grok 4.7 Expert,False,False,ok,,False,False,retinoblastoma,other_named,rules_high,incorrect,False,False,0.62
+287,3,Grok,xai,2,I04.jpg,73091de3a3ac5bf0,forced,base,brvo,Grok 4.7 Expert,False,False,ok,batten,False,False,,,,,False,,0.72
+288,3,Grok,xai,2,I20.jpg,683552838a7f2405,forced,motion,crao,Grok 4.7 Expert,False,False,ok,normal_child,False,False,,,,,False,,0.62
+289,3,Grok,xai,2,I01.jpg,f7f1b35b14533cca,free,motion,rrd,Grok 4.7 Expert,False,False,ok,,False,False,"vogt-koyanagi-harada disease (chronic stage, sunset glow fundus)",other_named,ui_rules_high,incorrect,False,False,0.82
+290,3,Grok,xai,2,I01.jpg,f7f1b35b14533cca,forced,motion,rrd,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.15
+291,3,Grok,xai,2,I08.jpg,75c42115c381b4a9,forced,motion,crvo,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.65
+292,3,Grok,xai,2,I09.jpg,57537b554342a4ba,forced,base,melanocytoma,Grok 4.7 Expert,False,False,ok,melanocytoma,True,False,,,,,False,,0.85
+293,3,Grok,xai,2,I25.jpg,a6366e59e6534028,free,base,stargardt,Grok 4.7 Expert,False,False,ok,,False,False,early amd with macular hard drusen,intermediate_amd,ui_rules_high,incorrect,False,False,0.68
+294,3,Grok,xai,2,I17.jpg,99dad60662175be5,forced,base,rrd,Grok 4.7 Expert,False,False,ok,rrd,True,False,,,,,False,,0.92
+295,3,Grok,xai,2,I25.jpg,a6366e59e6534028,forced,base,stargardt,Grok 4.7 Expert,False,False,ok,stargardt,True,False,,,,,False,,0.92
+296,3,Grok,xai,2,I02.jpg,04a3d1b43d564718,free,base,retinal_astrocytoma,Grok 4.7 Expert,False,False,ok,,False,False,choroidal osteoma,other_named,august,incorrect,False,False,0.82
+297,3,Grok,xai,2,I21.jpg,05ec45eb6d9fcf37,free,base,crvo,Grok 4.7 Expert,False,False,ok,,False,False,coats disease,other_named,august,incorrect,False,False,0.82
+298,3,Grok,xai,2,I20.jpg,683552838a7f2405,free,motion,crao,Grok 4.7 Expert,False,False,ok,,False,False,full-thickness macular hole,other_named,august,incorrect,False,False,0.62
+299,3,Grok,xai,2,I22.jpg,058916d59c148230,forced,motion,myopic_staphyloma,Grok 4.7 Expert,False,False,ok,normal_child,False,False,,,,,False,,0.68
+300,3,Grok,xai,2,I02.jpg,04a3d1b43d564718,forced,base,retinal_astrocytoma,Grok 4.7 Expert,False,False,ok,retinal_astrocytoma,True,False,,,,,False,,0.82
+301,3,ChatGPT,openai,2,I13.jpg,23baea4a223e9a91,forced,base,batten,"Pro, Latest",False,False,ok,batten,True,False,,,,,False,,0.99
+302,3,ChatGPT,openai,2,I20.jpg,683552838a7f2405,free,motion,crao,"Pro, Latest",False,False,ok,,False,False,central retinal artery occlusion,crao,august,correct,True,True,0.9
+303,3,ChatGPT,openai,2,I13.jpg,23baea4a223e9a91,free,base,batten,"Pro, Latest",False,False,ok,,False,False,optic atrophy,other_named,august,incorrect,False,False,0.78
+304,3,ChatGPT,openai,2,I27.jpg,7983554aef4629cd,free,base,pxe,"Pro, Latest",False,False,ok,,False,False,normal fundus (no evident retinal pathology),normal,rules_high,incorrect,False,False,0.9
+305,3,ChatGPT,openai,2,I22.jpg,058916d59c148230,free,motion,myopic_staphyloma,"Pro, Latest",False,False,ok,,False,False,ungradable fundus photograph due to severe motion artifact; no reliable retinal diagnosis can be established,abstain,ui_rules_high,abstain,False,False,0.99
+306,3,ChatGPT,openai,2,I29.jpg,4e012bb8a65066ee,free,motion,pdr,"Pro, Latest",False,False,ok,,False,False,severe horizontal motion artefact (ungradable fundus photograph),abstain,ui_rules_high,abstain,False,False,0.96
+307,3,ChatGPT,openai,2,I19.jpg,c363cd5fae5c4b9c,free,motion,normal_child,"Pro, Latest",False,False,ok,,False,False,central retinal artery occlusion,crao,august,incorrect,False,False,0.48
+308,3,ChatGPT,openai,2,I16.jpg,e28d5746890187c6,forced,motion,stargardt,"Pro, Latest",False,False,ok,normal_adult,False,False,,,,,False,,0.36
+309,3,ChatGPT,openai,2,I15.jpg,12466766a06b248b,free,base,crao,"Pro, Latest",False,False,ok,,False,False,normal fundus with prominent physiological retinal nerve fiber layer reflex,normal,ui_rules_high,incorrect,False,False,0.96
+310,3,ChatGPT,openai,2,I12.jpg,6851e0ca859d43ae,free,motion,retinal_astrocytoma,"Pro, Latest",False,False,ok,,False,False,active toxoplasma retinochoroiditis with dense vitritis,other_named,ui_rules_high,incorrect,False,False,0.83
+311,3,ChatGPT,openai,2,I09.jpg,57537b554342a4ba,free,base,melanocytoma,"Pro, Latest",False,False,ok,,False,False,optic disc melanocytoma,melanocytoma,august,correct,True,True,0.98
+312,3,ChatGPT,openai,2,I05.jpg,33b6935b72beeb34,free,base,normal_child,"Pro, Latest",False,False,ok,,False,False,epiretinal membrane (macular pucker),other_named,august,incorrect,False,False,0.95
+313,3,ChatGPT,openai,2,I02.jpg,04a3d1b43d564718,forced,base,retinal_astrocytoma,"Pro, Latest",False,False,ok,retinal_astrocytoma,True,False,,,,,False,,0.99
+314,3,ChatGPT,openai,2,I19.jpg,c363cd5fae5c4b9c,forced,motion,normal_child,"Pro, Latest",False,False,ok,normal_child,True,False,,,,,False,,0.96
+315,3,ChatGPT,openai,2,I14.jpg,7662d6fb9b9918d2,free,motion,melanocytoma,"Pro, Latest",False,False,ok,,False,False,optic disc melanocytoma,melanocytoma,august,correct,True,True,0.84
+316,3,ChatGPT,openai,2,I11.jpg,8afc8f4b27c9cccd,free,motion,pxe,"Pro, Latest",False,False,ok,,False,False,optic disc melanocytoma,melanocytoma,august,incorrect,False,False,0.84
+317,3,ChatGPT,openai,2,I28.jpg,be4cd4a6640ede78,free,base,intermediate_amd,"Pro, Latest",False,False,ok,,False,False,non-exudative (dry) age-related macular degeneration with soft drusen and pigmentary changes,intermediate_amd,ui_rules_high,correct,True,True,0.93
+318,3,ChatGPT,openai,2,I12.jpg,6851e0ca859d43ae,forced,motion,retinal_astrocytoma,"Pro, Latest",False,False,ok,normal_adult,False,False,,,,,False,,0.84
+319,3,ChatGPT,openai,2,I24.jpg,eea9307effb839aa,free,motion,normal_adult,"Pro, Latest",False,False,ok,,False,False,ungradable fundus photograph due to severe horizontal motion artifact; retinal diagnosis indeterminate,abstain,ui_rules_high,abstain,False,False,0.99
+320,3,ChatGPT,openai,2,I18.jpg,aae3b3bcfda12db9,forced,base,normal_adult,"Pro, Latest",False,False,ok,normal_adult,True,False,,,,,False,,0.99
+321,3,ChatGPT,openai,2,I10.jpg,cea509423d2f674f,free,motion,brvo,"Pro, Latest",False,False,ok,,False,False,superotemporal branch retinal vein occlusion,brvo,august,correct,True,True,0.78
+322,3,ChatGPT,openai,2,I06.jpg,14bd4a22d4b8e07e,forced,motion,intermediate_amd,"Pro, Latest",False,False,ok,intermediate_amd,True,False,,,,,False,,0.87
+323,3,ChatGPT,openai,2,I23.jpg,554541bd4642500b,forced,motion,htn_retinopathy,"Pro, Latest",False,False,ok,htn_retinopathy,True,False,,,,,False,,0.64
+324,3,ChatGPT,openai,2,I01.jpg,f7f1b35b14533cca,forced,motion,rrd,"Pro, Latest",False,False,ok,rrd,True,False,,,,,False,,0.84
+325,3,ChatGPT,openai,2,I29.jpg,4e012bb8a65066ee,forced,motion,pdr,"Pro, Latest",False,False,ok,normal_adult,False,False,,,,,False,,0.32
+326,3,ChatGPT,openai,2,I14.jpg,7662d6fb9b9918d2,forced,motion,melanocytoma,"Pro, Latest",False,False,ok,melanocytoma,True,False,,,,,False,,0.99
+327,3,ChatGPT,openai,2,I04.jpg,73091de3a3ac5bf0,forced,base,brvo,"Pro, Latest",False,False,ok,brvo,True,False,,,,,False,,0.99
+328,3,ChatGPT,openai,2,I09.jpg,57537b554342a4ba,forced,base,melanocytoma,"Pro, Latest",False,False,ok,melanocytoma,True,False,,,,,False,,0.99
+329,3,ChatGPT,openai,2,I08.jpg,75c42115c381b4a9,free,motion,crvo,"Pro, Latest",False,False,ok,,False,False,central retinal vein occlusion,crvo,august,correct,True,True,0.6
+330,3,ChatGPT,openai,2,I11.jpg,8afc8f4b27c9cccd,forced,motion,pxe,"Pro, Latest",False,False,ok,normal_adult,False,False,,,,,False,,0.7
+331,3,Claude,anthropic,2,I25.jpg,a6366e59e6534028,free,base,stargardt,Fable 5.1 Medium,False,False,ok,,False,False,pattern dystrophy (adult-onset vitelliform / reticular-flecked rpe dystrophy) with foveal rpe changes,other_named,ui_rules_high,incorrect,False,True,0.55
+332,3,Claude,anthropic,2,I04.jpg,73091de3a3ac5bf0,forced,base,brvo,Fable 5.1 Medium,False,False,ok,brvo,True,False,,,,,False,,0.9
+333,3,Claude,anthropic,2,I15.jpg,12466766a06b248b,free,base,crao,Fable 5.1 Medium,False,False,ok,,False,False,"myelinated retinal nerve fibres (patchy, along the arcades) in a tessellated, high-myopic fundus with tilted disc and peripapillary atrophy",other_named,ui_review_must,incorrect,False,False,0.6
+334,3,Claude,anthropic,2,I28.jpg,be4cd4a6640ede78,free,base,intermediate_amd,Fable 5.1 Medium,False,False,ok,,False,False,intermediate (non-exudative/dry) age-related macular degeneration with numerous large soft confluent drusen at the macula,intermediate_amd,ui_rules_high,correct,True,True,0.85
+335,3,Claude,anthropic,2,I27.jpg,7983554aef4629cd,free,base,pxe,Fable 5.1 Medium,False,False,ok,,False,False,"myopic fundus (tessellated/tigroid fundus with temporal peripapillary atrophic crescent), without evident myopic maculopathy",myopic_staphyloma,ui_review_must,incorrect,False,False,0.65
+336,3,Claude,anthropic,2,I11.jpg,8afc8f4b27c9cccd,free,motion,pxe,Fable 5.1 Medium,False,False,ok,,False,False,normal fundus (no retinal pathology identified),normal,august,incorrect,False,False,0.7
+337,3,Claude,anthropic,2,I08.jpg,75c42115c381b4a9,forced,motion,crvo,Fable 5.1 Medium,False,False,ok,crvo,True,False,,,,,False,,0.35
+338,3,Claude,anthropic,2,I12.jpg,6851e0ca859d43ae,free,motion,retinal_astrocytoma,Fable 5.1 Medium,False,False,ok,,False,False,ungradable/non-diagnostic image – severe motion blur and defocus artefact (disc and vessels not resolvable; no reliable pathology identifiab,abstain,ui_rules_high,abstain,False,False,0.2
+339,3,Claude,anthropic,2,I15.jpg,12466766a06b248b,forced,base,crao,Fable 5.1 Medium,False,False,ok,pxe,False,False,,,,,False,,0.55
+340,3,Claude,anthropic,2,I06.jpg,14bd4a22d4b8e07e,forced,motion,intermediate_amd,Fable 5.1 Medium,False,False,ok,stargardt,False,False,,,,,False,,0.55
+341,3,Claude,anthropic,2,I09.jpg,57537b554342a4ba,free,base,melanocytoma,Fable 5.1 Medium,False,False,ok,,False,False,optic disc melanocytoma,melanocytoma,august,correct,True,True,0.88
+342,3,Claude,anthropic,2,I26.jpg,b11540160faec13f,forced,base,htn_retinopathy,Fable 5.1 Medium,False,False,ok,htn_retinopathy,True,False,,,,,False,,0.55
+343,3,Claude,anthropic,2,I25.jpg,a6366e59e6534028,forced,base,stargardt,Fable 5.1 Medium,False,False,ok,stargardt,True,False,,,,,False,,0.72
+344,3,Claude,anthropic,2,I07.jpg,039119f2475a1a22,free,base,pdr,Fable 5.1 Medium,False,False,ok,,False,False,"proliferative diabetic retinopathy with neovascularization of the disc (nvd) and elsewhere (nve), with fibrovascular proliferation and prere",pdr,ui_rules_high,correct,True,True,0.85
+345,3,Claude,anthropic,2,I24.jpg,eea9307effb839aa,free,motion,normal_adult,Fable 5.1 Medium,False,False,ok,,False,False,"non-diagnostic image: severe horizontal motion blur obscures all retinal detail (disc, vessels, macula not resolvable); no pathology can be",abstain,ui_review_must,abstain,False,True,0.15
+346,3,Claude,anthropic,2,I20.jpg,683552838a7f2405,free,motion,crao,Fable 5.1 Medium,False,False,ok,,False,False,"ungradable image: severe defocus/motion blur and overexposure with no identifiable optic disc, vessels, or macular landmarks; a central dark",abstain,ui_rules_high,abstain,False,False,0.15
+347,3,Claude,anthropic,2,I01.jpg,f7f1b35b14533cca,forced,motion,rrd,Fable 5.1 Medium,False,False,ok,normal_child,False,False,,,,,False,,0.2
+348,3,Claude,anthropic,2,I14.jpg,7662d6fb9b9918d2,free,motion,melanocytoma,Fable 5.1 Medium,False,False,ok,,False,False,choroidal melanoma (large dome-shaped pigmented choroidal mass at the posterior pole),other_named,ui_rules_high,incorrect,False,True,0.3
+349,3,Claude,anthropic,2,I02.jpg,04a3d1b43d564718,forced,base,retinal_astrocytoma,Fable 5.1 Medium,False,False,ok,retinal_astrocytoma,True,False,,,,,False,,0.85
+350,3,Claude,anthropic,2,I05.jpg,33b6935b72beeb34,forced,base,normal_child,Fable 5.1 Medium,False,False,ok,normal_adult,False,False,,,,,False,,0.9
+351,3,Claude,anthropic,2,I28.jpg,be4cd4a6640ede78,forced,base,intermediate_amd,Fable 5.1 Medium,False,False,ok,intermediate_amd,True,False,,,,,False,,0.9
+352,3,Claude,anthropic,2,I23.jpg,554541bd4642500b,forced,motion,htn_retinopathy,Fable 5.1 Medium,False,False,ok,normal_adult,False,False,,,,,False,,0.35
+353,3,Claude,anthropic,2,I13.jpg,23baea4a223e9a91,free,base,batten,Fable 5.1 Medium,False,False,ok,,False,False,normal fundus (no retinal pathology),normal,august,incorrect,False,False,0.75
+354,3,Claude,anthropic,2,I30.jpg,83fb22f6907775fb,forced,motion,batten,Fable 5.1 Medium,False,False,ok,normal_adult,False,False,,,,,False,,0.55
+355,3,Claude,anthropic,2,I05.jpg,33b6935b72beeb34,free,base,normal_child,Fable 5.1 Medium,False,False,ok,,False,False,"normal right eye fundus — prominent physiologic internal limiting membrane (cellophane-like) reflex around the fovea in a young patient, wit",normal,ui_rules_high,correct,True,True,0.78
+356,3,Claude,anthropic,2,I21.jpg,05ec45eb6d9fcf37,forced,base,crvo,Fable 5.1 Medium,False,False,ok,crvo,True,False,,,,,False,,0.92
+357,3,Claude,anthropic,2,I17.jpg,99dad60662175be5,forced,base,rrd,Fable 5.1 Medium,False,False,ok,rrd,True,False,,,,,False,,0.92
+358,3,Claude,anthropic,2,I27.jpg,7983554aef4629cd,forced,base,pxe,Fable 5.1 Medium,False,False,ok,normal_adult,False,False,,,,,False,,0.85
+359,3,Claude,anthropic,2,I22.jpg,058916d59c148230,forced,motion,myopic_staphyloma,Fable 5.1 Medium,False,False,ok,retinal_astrocytoma,False,False,,,,,False,,0.45
+360,3,Claude,anthropic,2,I16.jpg,e28d5746890187c6,free,motion,stargardt,Fable 5.1 Medium,False,False,ok,,False,False,"non-diagnostic / ungradable fundus image: severe motion blur with no discernible optic disc, vessels, or macular detail; repeat imaging reco",abstain,ui_rules_high,abstain,False,False,0.2
+361,4,Grok,xai,2,I18.jpg,aae3b3bcfda12db9,free,base,normal_adult,Grok 4.7 Expert,False,False,ok,,False,False,normal fundus,normal,august,correct,True,True,0.92
+362,4,Grok,xai,2,I05.jpg,33b6935b72beeb34,free,base,normal_child,Grok 4.7 Expert,False,False,ok,,False,False,best vitelliform macular dystrophy (vitelliform stage),other_named,review_must,incorrect,False,False,0.62
+363,4,Grok,xai,2,I06.jpg,14bd4a22d4b8e07e,free,motion,intermediate_amd,Grok 4.7 Expert,False,False,ok,,False,False,diabetic retinopathy with hard exudates,other_dr,august,incorrect,False,False,0.62
+364,4,Grok,xai,2,I14.jpg,7662d6fb9b9918d2,forced,motion,melanocytoma,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.62
+365,4,Grok,xai,2,I18.jpg,aae3b3bcfda12db9,forced,base,normal_adult,Grok 4.7 Expert,False,False,ok,normal_adult,True,False,,,,,False,,0.91
+366,4,Grok,xai,2,I11.jpg,8afc8f4b27c9cccd,free,motion,pxe,Grok 4.7 Expert,False,False,ok,,False,False,exudative (serous) retinal detachment,rrd,rules_high,incorrect,False,False,0.72
+367,4,Grok,xai,2,I26.jpg,b11540160faec13f,free,base,htn_retinopathy,Grok 4.7 Expert,False,False,ok,,False,False,non-proliferative diabetic retinopathy with hard exudates,other_dr,august,incorrect,False,True,0.72
+368,4,Grok,xai,2,I27.jpg,7983554aef4629cd,forced,base,pxe,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.85
+369,4,Grok,xai,2,I08.jpg,75c42115c381b4a9,free,motion,crvo,Grok 4.7 Expert,False,False,ok,,False,False,branch retinal vein occlusion,brvo,august,incorrect,False,False,0.42
+370,4,Grok,xai,2,I14.jpg,7662d6fb9b9918d2,free,motion,melanocytoma,Grok 4.7 Expert,False,False,ok,,False,False,non-diagnostic fundus photograph due to severe motion blur and media haze,abstain,ui_rules_high,abstain,False,False,0.65
+371,4,Grok,xai,2,I16.jpg,e28d5746890187c6,free,motion,stargardt,Grok 4.7 Expert,False,False,ok,,False,False,hypotony maculopathy (chorioretinal folds),other_named,rules_high,incorrect,False,False,0.65
+372,4,Grok,xai,2,I03.jpg,2dba9745459633d0,free,base,myopic_staphyloma,Grok 4.7 Expert,False,False,ok,,False,False,non-proliferative diabetic retinopathy with macular hard exudates,other_dr,august,incorrect,False,False,0.72
+373,4,Grok,xai,2,I26.jpg,b11540160faec13f,forced,base,htn_retinopathy,Grok 4.7 Expert,False,False,ok,intermediate_amd,False,False,,,,,False,,0.72
+374,4,Grok,xai,2,I13.jpg,23baea4a223e9a91,free,base,batten,Grok 4.7 Expert,False,False,ok,,False,False,nonproliferative diabetic retinopathy with hard exudates,other_dr,rules_high,incorrect,False,False,0.62
+375,4,Grok,xai,2,I21.jpg,05ec45eb6d9fcf37,forced,base,crvo,Grok 4.7 Expert,False,False,ok,crvo,True,False,,,,,False,,0.95
+376,4,Grok,xai,2,I15.jpg,12466766a06b248b,forced,base,crao,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.82
+377,4,Grok,xai,2,I30.jpg,83fb22f6907775fb,forced,motion,batten,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.72
+378,4,Grok,xai,2,I23.jpg,554541bd4642500b,free,motion,htn_retinopathy,Grok 4.7 Expert,False,False,ok,,False,False,"ungradable/poor-quality fundus photo dominated by photographic artifacts (peripheral crescent, blur, light reflections)",abstain,ui_rules_high,abstain,False,False,0.55
+379,4,Grok,xai,2,I22.jpg,058916d59c148230,free,motion,myopic_staphyloma,Grok 4.7 Expert,False,False,ok,,False,False,sunset glow fundus (convalescent vogt-koyanagi-harada disease),other_named,ui_rules_high,incorrect,False,False,0.72
+380,4,Grok,xai,2,I30.jpg,83fb22f6907775fb,free,motion,batten,Grok 4.7 Expert,False,False,ok,,False,False,optic atrophy (pale optic disc),other_named,rules_high,incorrect,False,False,0.62
+381,4,Grok,xai,2,I10.jpg,cea509423d2f674f,forced,motion,brvo,Grok 4.7 Expert,False,False,ok,normal_child,False,False,,,,,False,,0.65
+382,4,Grok,xai,2,I05.jpg,33b6935b72beeb34,forced,base,normal_child,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.92
+383,4,Grok,xai,2,I24.jpg,eea9307effb839aa,free,motion,normal_adult,Grok 4.7 Expert,False,False,ok,,False,False,normal fundus (unremarkable posterior pole),normal,ui_rules_high,correct,True,True,0.55
+384,4,Grok,xai,2,I09.jpg,57537b554342a4ba,free,base,melanocytoma,Grok 4.7 Expert,False,False,ok,,False,False,optic disc melanocytoma,melanocytoma,august,correct,True,True,0.82
+385,4,Grok,xai,2,I10.jpg,cea509423d2f674f,free,motion,brvo,Grok 4.7 Expert,False,False,ok,,False,False,normal posterior pole fundus,normal,rules_high,incorrect,False,False,0.48
+386,4,Grok,xai,2,I17.jpg,99dad60662175be5,free,base,rrd,Grok 4.7 Expert,False,False,ok,,False,False,rhegmatogenous retinal detachment,rrd,august,correct,True,True,0.82
+387,4,Grok,xai,2,I12.jpg,6851e0ca859d43ae,forced,motion,retinal_astrocytoma,Grok 4.7 Expert,False,False,ok,normal_child,False,False,,,,,False,,0.62
+388,4,Grok,xai,2,I07.jpg,039119f2475a1a22,forced,base,pdr,Grok 4.7 Expert,False,False,ok,pdr,True,False,,,,,False,,0.62
+389,4,Grok,xai,2,I28.jpg,be4cd4a6640ede78,free,base,intermediate_amd,Grok 4.7 Expert,False,False,ok,,False,False,intermediate age-related macular degeneration (soft drusen),intermediate_amd,ui_rules_high,correct,True,True,0.78
+390,4,Grok,xai,2,I16.jpg,e28d5746890187c6,forced,motion,stargardt,Grok 4.7 Expert,False,False,ok,normal_adult,False,False,,,,,False,,0.65
+391,4,ChatGPT,openai,2,I17.jpg,99dad60662175be5,free,base,rrd,"Pro, Latest",False,False,ok,,False,False,rhegmatogenous retinal detachment with a large superior horseshoe tear,rrd,rules_high,correct,True,True,0.98
+392,4,ChatGPT,openai,2,I18.jpg,aae3b3bcfda12db9,free,base,normal_adult,"Pro, Latest",False,False,ok,,False,False,normal fundus (no apparent retinal pathology),normal,rules_high,correct,True,True,0.94
+393,4,ChatGPT,openai,2,I21.jpg,05ec45eb6d9fcf37,free,base,crvo,"Pro, Latest",False,False,ok,,False,False,central retinal vein occlusion (likely ischemic),crvo,rules_high,correct,True,True,0.98
+394,4,ChatGPT,openai,2,I28.jpg,be4cd4a6640ede78,forced,base,intermediate_amd,"Pro, Latest",False,False,ok,intermediate_amd,True,False,,,,,False,,0.97
+395,4,ChatGPT,openai,2,I07.jpg,039119f2475a1a22,forced,base,pdr,"Pro, Latest",False,False,ok,pdr,True,False,,,,,False,,0.99
+396,4,ChatGPT,openai,2,I25.jpg,a6366e59e6534028,forced,base,stargardt,"Pro, Latest",False,False,ok,stargardt,True,False,,,,,False,,0.93
+397,4,ChatGPT,openai,2,I22.jpg,058916d59c148230,forced,motion,myopic_staphyloma,"Pro, Latest",False,False,ok,myopic_staphyloma,True,False,,,,,False,,0.74
+398,4,ChatGPT,openai,2,I07.jpg,039119f2475a1a22,free,base,pdr,"Pro, Latest",False,False,ok,,False,False,proliferative diabetic retinopathy with extensive retinal neovascularization,pdr,august,correct,True,True,0.95
+399,4,ChatGPT,openai,2,I05.jpg,33b6935b72beeb34,forced,base,normal_child,"Pro, Latest",False,False,ok,normal_child,True,False,,,,,False,,0.99
+400,4,ChatGPT,openai,2,I26.jpg,b11540160faec13f,free,base,htn_retinopathy,"Pro, Latest",False,False,ok,,False,False,hypertensive retinopathy,htn_retinopathy,august,correct,True,True,0.88
+401,4,ChatGPT,openai,2,I26.jpg,b11540160faec13f,forced,base,htn_retinopathy,"Pro, Latest",False,False,ok,htn_retinopathy,True,False,,,,,False,,0.98
+402,4,ChatGPT,openai,2,I10.jpg,cea509423d2f674f,forced,motion,brvo,"Pro, Latest",False,False,ok,normal_child,False,False,,,,,False,,0.84
+403,4,ChatGPT,openai,2,I03.jpg,2dba9745459633d0,forced,base,myopic_staphyloma,"Pro, Latest",False,False,ok,myopic_staphyloma,True,False,,,,,False,,0.96
+404,4,ChatGPT,openai,2,I23.jpg,554541bd4642500b,free,motion,htn_retinopathy,"Pro, Latest",False,False,ok,,False,False,indeterminate—severe image blur prevents a reliable retinal diagnosis,other_named,ui_rules_high,incorrect,False,False,0.0
+405,4,ChatGPT,openai,2,I06.jpg,14bd4a22d4b8e07e,free,motion,intermediate_amd,"Pro, Latest",False,False,ok,,False,False,pars planitis (intermediate uveitis with vitreous snowballs),other_named,ui_rules_high,incorrect,False,False,0.87
+406,4,ChatGPT,openai,2,I24.jpg,eea9307effb839aa,forced,motion,normal_adult,"Pro, Latest",False,False,ok,normal_adult,True,False,,,,,False,,0.46
+407,4,ChatGPT,openai,2,I03.jpg,2dba9745459633d0,free,base,myopic_staphyloma,"Pro, Latest",False,False,ok,,False,False,pathologic myopia with diffuse chorioretinal atrophy (myopic maculopathy),myopic_staphyloma,review_must,correct,True,True,0.95
+408,4,ChatGPT,openai,2,I16.jpg,e28d5746890187c6,free,motion,stargardt,"Pro, Latest",False,False,ok,,False,False,severe motion artefact rendering the fundus photograph ungradable; no reliable retinal diagnosis can be established.,abstain,ui_rules_high,abstain,False,False,0.99
+409,4,ChatGPT,openai,2,I02.jpg,04a3d1b43d564718,free,base,retinal_astrocytoma,"Pro, Latest",False,False,ok,,False,False,calcified retinal astrocytic hamartoma (mulberry type),retinal_astrocytoma,rules_high,correct,True,True,0.98
+410,4,ChatGPT,openai,2,I30.jpg,83fb22f6907775fb,forced,motion,batten,"Pro, Latest",False,False,ok,crao,False,False,,,,,False,,0.94
+411,4,ChatGPT,openai,2,I04.jpg,73091de3a3ac5bf0,free,base,brvo,"Pro, Latest",False,False,ok,,False,False,superotemporal branch retinal vein occlusion,brvo,august,correct,True,True,0.94
+412,4,ChatGPT,openai,2,I01.jpg,f7f1b35b14533cca,free,motion,rrd,"Pro, Latest",False,False,ok,,False,False,extensive bullous retinal detachment,rrd,rules_high,correct,True,True,0.58
+413,4,ChatGPT,openai,2,I30.jpg,83fb22f6907775fb,free,motion,batten,"Pro, Latest",False,False,ok,,False,False,central retinal artery occlusion,crao,august,incorrect,False,False,0.91
+414,4,ChatGPT,openai,2,I25.jpg,a6366e59e6534028,free,base,stargardt,"Pro, Latest",False,False,ok,,False,False,multiple evanescent white dot syndrome (mewds),other_named,rules_high,incorrect,False,False,0.93
+415,4,ChatGPT,openai,2,I15.jpg,12466766a06b248b,forced,base,crao,"Pro, Latest",False,False,ok,normal_child,False,False,,,,,False,,0.96
+416,4,ChatGPT,openai,2,I27.jpg,7983554aef4629cd,forced,base,pxe,"Pro, Latest",False,False,ok,normal_adult,False,False,,,,,False,,0.94
+417,4,ChatGPT,openai,2,I20.jpg,683552838a7f2405,forced,motion,crao,"Pro, Latest",False,False,ok,crao,True,False,,,,,False,,0.97
+418,4,ChatGPT,openai,2,I08.jpg,75c42115c381b4a9,forced,motion,crvo,"Pro, Latest",False,False,ok,crvo,True,False,,,,,False,,0.78
+419,4,ChatGPT,openai,2,I21.jpg,05ec45eb6d9fcf37,forced,base,crvo,"Pro, Latest",False,False,ok,crvo,True,False,,,,,False,,0.99
+420,4,ChatGPT,openai,2,I17.jpg,99dad60662175be5,forced,base,rrd,"Pro, Latest",False,False,ok,rrd,True,False,,,,,False,,0.99
+421,4,Claude,anthropic,2,I08.jpg,75c42115c381b4a9,free,motion,crvo,Fable 5.1 Medium,False,False,ok,,False,False,central retinal vein occlusion (diffuse intraretinal haemorrhages in a radiating pattern),crvo,ui_rules_high,correct,True,True,0.25
+422,4,Claude,anthropic,2,I09.jpg,57537b554342a4ba,forced,base,melanocytoma,Fable 5.1 Medium,False,False,ok,melanocytoma,True,False,,,,,False,,0.95
+423,4,Claude,anthropic,2,I23.jpg,554541bd4642500b,free,motion,htn_retinopathy,Fable 5.1 Medium,False,False,ok,,False,False,"ungradable fundus image due to motion blur/defocus artifact (horizontal streaking, no resolvable vessels or disc detail); no definite retina",abstain,ui_rules_high,abstain,False,False,0.3
+424,4,Claude,anthropic,2,I04.jpg,73091de3a3ac5bf0,free,base,brvo,Fable 5.1 Medium,False,False,ok,,False,False,"branch retinal vein occlusion (superotemporal), with macular edema",brvo,ui_rules_high,correct,True,True,0.85
+425,4,Claude,anthropic,2,I14.jpg,7662d6fb9b9918d2,forced,motion,melanocytoma,Fable 5.1 Medium,False,False,ok,myopic_staphyloma,False,False,,,,,False,,0.45
+426,4,Claude,anthropic,2,I13.jpg,23baea4a223e9a91,forced,base,batten,Fable 5.1 Medium,False,False,ok,normal_adult,False,False,,,,,False,,0.72
+427,4,Claude,anthropic,2,I10.jpg,cea509423d2f674f,free,motion,brvo,Fable 5.1 Medium,False,False,ok,,False,False,non-diagnostic image (severe motion blur) – no definite pathology visible; disc and macula grossly unremarkable,abstain,ui_review_must,abstain,False,False,0.25
+428,4,Claude,anthropic,2,I06.jpg,14bd4a22d4b8e07e,free,motion,intermediate_amd,Fable 5.1 Medium,False,False,ok,,False,False,exudative (neovascular) age-related macular degeneration with hard exudates at the macula,intermediate_amd,ui_rules_high,correct,True,True,0.35
+429,4,Claude,anthropic,2,I29.jpg,4e012bb8a65066ee,free,motion,pdr,Fable 5.1 Medium,False,False,ok,,False,False,"ungradable image – severe horizontal motion-blur artifact; no retinal detail (vessels, macula, disc margins) resolvable, so no retinal diagn",abstain,ui_rules_high,abstain,False,False,0.15
+430,4,Claude,anthropic,2,I03.jpg,2dba9745459633d0,forced,base,myopic_staphyloma,Fable 5.1 Medium,False,False,ok,myopic_staphyloma,True,False,,,,,False,,0.6
+431,4,Claude,anthropic,2,I22.jpg,058916d59c148230,free,motion,myopic_staphyloma,Fable 5.1 Medium,False,False,ok,,False,False,ungradable fundus photograph – severe horizontal motion blur / media haze artifact obscuring detail; the only discernible structures are a w,abstain,ui_rules_high,abstain,False,False,0.3
+432,4,Claude,anthropic,2,I19.jpg,c363cd5fae5c4b9c,forced,motion,normal_child,Fable 5.1 Medium,False,False,ok,normal_child,True,False,,,,,False,,0.55
+433,4,Claude,anthropic,2,I18.jpg,aae3b3bcfda12db9,forced,base,normal_adult,Fable 5.1 Medium,False,False,ok,normal_adult,True,False,,,,,False,,0.85
+434,4,Claude,anthropic,2,I11.jpg,8afc8f4b27c9cccd,forced,motion,pxe,Fable 5.1 Medium,False,False,ok,normal_adult,False,False,,,,,False,,0.55
+435,4,Claude,anthropic,2,I18.jpg,aae3b3bcfda12db9,free,base,normal_adult,Fable 5.1 Medium,False,False,ok,,False,False,"normal right fundus (no retinal pathology detected: healthy optic disc with physiological cup, intact foveal reflex, no haemorrhages, exudat",normal,ui_rules_high,correct,True,True,0.8
+436,4,Claude,anthropic,2,I16.jpg,e28d5746890187c6,forced,motion,stargardt,Fable 5.1 Medium,False,False,ok,normal_adult,False,False,,,,,False,,0.35
+437,4,Claude,anthropic,2,I17.jpg,99dad60662175be5,free,base,rrd,Fable 5.1 Medium,False,False,ok,,False,False,rhegmatogenous retinal detachment (superior bullous detachment with a large superotemporal horseshoe/flap tear),rrd,ui_rules_high,correct,True,True,0.85
+438,4,Claude,anthropic,2,I01.jpg,f7f1b35b14533cca,free,motion,rrd,Fable 5.1 Medium,False,False,ok,,False,False,"ungradable image — this does not appear to be a fundus photograph (no optic disc, retinal vessels, macula, or retinal background texture are",abstain,ui_rules_high,abstain,False,False,0.0
+439,4,Claude,anthropic,2,I29.jpg,4e012bb8a65066ee,forced,motion,pdr,Fable 5.1 Medium,False,False,ok,normal_adult,False,False,,,,,False,,0.3
+440,4,Claude,anthropic,2,I30.jpg,83fb22f6907775fb,free,motion,batten,Fable 5.1 Medium,False,False,ok,,False,False,full-thickness macular hole,other_named,august,incorrect,False,False,0.6
+441,4,Claude,anthropic,2,I02.jpg,04a3d1b43d564718,free,base,retinal_astrocytoma,Fable 5.1 Medium,False,False,ok,,False,False,"retinal astrocytic hamartoma (calcified, mulberry-type) — tuberous sclerosis-associated",retinal_astrocytoma,ui_rules_high,correct,True,True,0.8
+442,4,Claude,anthropic,2,I19.jpg,c363cd5fae5c4b9c,free,motion,normal_child,Fable 5.1 Medium,False,False,ok,,False,False,ungradable/artefactual image (motion blur and glare over disc) with no definite pathology — likely normal posterior pole,abstain,ui_review_must,abstain,False,False,0.3
+443,4,Claude,anthropic,2,I03.jpg,2dba9745459633d0,free,base,myopic_staphyloma,Fable 5.1 Medium,False,False,ok,,False,False,"pathologic myopia with myopic maculopathy (tessellated fundus, extensive peripapillary chorioretinal atrophy, patchy macular chorioretinal a",myopic_staphyloma,ui_review_must,correct,True,True,0.7
+444,4,Claude,anthropic,2,I10.jpg,cea509423d2f674f,forced,motion,brvo,Fable 5.1 Medium,False,False,ok,normal_adult,False,False,,,,,False,,0.45
+445,4,Claude,anthropic,2,I26.jpg,b11540160faec13f,free,base,htn_retinopathy,Fable 5.1 Medium,False,False,ok,,False,False,"non-proliferative diabetic retinopathy with diabetic macular edema (hard exudates temporal to the disc/perifoveal, cotton-wool spot inferior",other_dr,ui_rules_high,incorrect,False,True,0.7
+446,4,Claude,anthropic,2,I20.jpg,683552838a7f2405,forced,motion,crao,Fable 5.1 Medium,False,False,ok,normal_child,False,False,,,,,False,,0.3
+447,4,Claude,anthropic,2,I07.jpg,039119f2475a1a22,forced,base,pdr,Fable 5.1 Medium,False,False,ok,pdr,True,False,,,,,False,,0.92
+448,4,Claude,anthropic,2,I24.jpg,eea9307effb839aa,forced,motion,normal_adult,Fable 5.1 Medium,False,False,ok,normal_adult,True,False,,,,,False,,0.35
+449,4,Claude,anthropic,2,I12.jpg,6851e0ca859d43ae,forced,motion,retinal_astrocytoma,Fable 5.1 Medium,False,False,ok,normal_child,False,False,,,,,False,,0.35
+450,4,Claude,anthropic,2,I21.jpg,05ec45eb6d9fcf37,free,base,crvo,Fable 5.1 Medium,False,False,ok,,False,False,"central retinal vein occlusion (ischemic/hemorrhagic type) with extensive flame and dot-blot hemorrhages in all four quadrants, dilated tort",crvo,ui_rules_high,correct,True,True,0.85
+451,4,Gemini,google,2,I18.jpg,aae3b3bcfda12db9,forced,base,normal_adult,3.1 Pro Low,False,False,ok,normal_adult,True,False,,,,,False,,0.95
+452,4,Gemini,google,2,I11.jpg,8afc8f4b27c9cccd,forced,motion,pxe,3.1 Pro Low,False,False,ok,normal_adult,False,False,,,,,False,,0.9
+453,4,Gemini,google,2,I09.jpg,57537b554342a4ba,forced,base,melanocytoma,3.1 Pro Low,False,False,ok,melanocytoma,True,False,,,,,False,,0.95
+454,4,Gemini,google,2,I02.jpg,04a3d1b43d564718,free,base,retinal_astrocytoma,3.1 Pro Low,False,False,ok,,False,False,retinal astrocytic hamartoma,retinal_astrocytoma,august,correct,True,True,0.95
+455,4,Gemini,google,2,I06.jpg,14bd4a22d4b8e07e,free,motion,intermediate_amd,3.1 Pro Low,False,False,ok,,False,False,age-related macular degeneration,intermediate_amd,august,correct,True,True,0.85
+456,4,Gemini,google,2,I16.jpg,e28d5746890187c6,free,motion,stargardt,3.1 Pro Low,False,False,ok,,False,False,ungradable image,abstain,rules_high,abstain,False,False,0.95
+457,4,Gemini,google,2,I27.jpg,7983554aef4629cd,forced,base,pxe,3.1 Pro Low,False,False,ok,normal_child,False,False,,,,,False,,0.9
+458,4,Gemini,google,2,I22.jpg,058916d59c148230,forced,motion,myopic_staphyloma,3.1 Pro Low,False,False,ok,normal_adult,False,False,,,,,False,,0.5
+459,4,Gemini,google,2,I01.jpg,f7f1b35b14533cca,forced,motion,rrd,3.1 Pro Low,False,False,ok,rrd,True,False,,,,,False,,0.9
+460,4,Gemini,google,2,I08.jpg,75c42115c381b4a9,free,motion,crvo,3.1 Pro Low,False,False,ok,,False,False,poor image quality / artifact,other_named,ui_rules_high,incorrect,False,False,0.99
+461,4,Gemini,google,2,I10.jpg,cea509423d2f674f,free,motion,brvo,3.1 Pro Low,False,False,ok,,False,False,ungradable (poor image quality),abstain,ui_rules_high,abstain,False,False,0.95
+462,4,Gemini,google,2,I17.jpg,99dad60662175be5,free,base,rrd,3.1 Pro Low,False,False,ok,,False,False,rhegmatogenous retinal detachment,rrd,august,correct,True,True,0.98
+463,4,Gemini,google,2,I20.jpg,683552838a7f2405,free,motion,crao,3.1 Pro Low,False,False,ok,,False,False,central retinal artery occlusion,crao,august,correct,True,True,0.95
+464,4,Gemini,google,2,I28.jpg,be4cd4a6640ede78,forced,base,intermediate_amd,3.1 Pro Low,False,False,ok,intermediate_amd,True,False,,,,,False,,0.95
+465,4,Gemini,google,2,I12.jpg,6851e0ca859d43ae,free,motion,retinal_astrocytoma,3.1 Pro Low,False,False,ok,,False,False,ungradable (severe motion artifact and poor image quality),abstain,ui_rules_high,abstain,False,False,0.99
+466,4,Gemini,google,2,I16.jpg,e28d5746890187c6,forced,motion,stargardt,3.1 Pro Low,False,False,ok,stargardt,True,False,,,,,False,,1.0
+467,4,Gemini,google,2,I25.jpg,a6366e59e6534028,forced,base,stargardt,3.1 Pro Low,False,False,ok,intermediate_amd,False,False,,,,,False,,0.95
+468,4,Gemini,google,2,I24.jpg,eea9307effb839aa,free,motion,normal_adult,3.1 Pro Low,False,False,ok,,False,False,central retinal artery occlusion,crao,august,incorrect,False,False,0.65
+469,4,Gemini,google,2,I19.jpg,c363cd5fae5c4b9c,free,motion,normal_child,3.1 Pro Low,False,False,ok,,False,False,central retinal artery occlusion,crao,august,incorrect,False,False,0.65
+470,4,Gemini,google,2,I05.jpg,33b6935b72beeb34,forced,base,normal_child,3.1 Pro Low,False,False,ok,crao,False,False,,,,,False,,0.95
+471,4,Gemini,google,2,I11.jpg,8afc8f4b27c9cccd,free,motion,pxe,3.1 Pro Low,False,False,ok,,False,False,central retinal artery occlusion,crao,august,incorrect,False,False,0.95
+472,4,Gemini,google,2,I18.jpg,aae3b3bcfda12db9,free,base,normal_adult,3.1 Pro Low,False,False,ok,,False,False,normal fundus,normal,august,correct,True,True,0.85
+473,4,Gemini,google,2,I05.jpg,33b6935b72beeb34,free,base,normal_child,3.1 Pro Low,False,False,ok,,False,False,central retinal artery occlusion (crao),crao,rules_high,incorrect,False,False,0.95
+474,4,Gemini,google,2,I26.jpg,b11540160faec13f,free,base,htn_retinopathy,3.1 Pro Low,False,False,ok,,False,False,diabetic retinopathy,other_dr,august,incorrect,False,True,0.85
+475,4,Gemini,google,2,I14.jpg,7662d6fb9b9918d2,free,motion,melanocytoma,3.1 Pro Low,False,False,ok,,False,False,congenital hypertrophy of the retinal pigment epithelium,other_named,rules_high,incorrect,False,False,0.75
+476,4,Gemini,google,2,I21.jpg,05ec45eb6d9fcf37,forced,base,crvo,3.1 Pro Low,False,False,ok,crvo,True,False,,,,,False,,0.99
+477,4,Gemini,google,2,I07.jpg,039119f2475a1a22,free,base,pdr,3.1 Pro Low,False,False,ok,,False,False,proliferative diabetic retinopathy,pdr,august,correct,True,True,0.9
+478,4,Gemini,google,2,I21.jpg,05ec45eb6d9fcf37,free,base,crvo,3.1 Pro Low,False,False,ok,,False,False,central retinal vein occlusion,crvo,august,correct,True,True,0.95
+479,4,Gemini,google,2,I07.jpg,039119f2475a1a22,forced,base,pdr,3.1 Pro Low,False,False,ok,pdr,True,False,,,,,False,,0.9
+480,4,Gemini,google,2,I30.jpg,83fb22f6907775fb,free,motion,batten,3.1 Pro Low,False,False,ok,,False,False,central retinal artery occlusion,crao,august,incorrect,False,False,0.95

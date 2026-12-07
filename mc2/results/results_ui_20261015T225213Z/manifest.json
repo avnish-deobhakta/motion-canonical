@@ -1,0 +1,12 @@
+{
+  "results_sha256": "3eb0fd421300b75388d5e236b99a08b73a931b5d99b96d7d948f363193c9065c",
+  "scored_ui_calls_sha256": "569f2b4e5f7a32b5dad918a403f666b102197e22d754dbdfacbca65745dc7bb4",
+  "code_sha256": {
+    "mc_analysis.py": "1267c7f8c9afccf75ff0bd28a197c0fad979dbfdf2a039aa45ed6a2b506b04d8",
+    "mc_analyze.py": "50f1b8ecba1bcaeecc90dadf64ba4d111d48c24fac5db4bc6406f1f3366ea47d",
+    "mc_lib.py": "71ed65c92d59664f8bd450a13441bce981bb3d39e275bab40f48ca73c983b5b6",
+    "mc_rules.py": "f2f8519707c108c8f1202dd25a87b391df257ff09947917cb02b8c35afd379b2",
+    "mc_score.py": "824a478202f0bb7f7a77eb43330d771ca1ad1dd894b711ff66da6493ac34e8c2",
+    "mc_stats.py": "dfaf18e84ceeda38c283737d615a372ee8f78e395fe6f640ddecb727e5e7d532"
+  }
+}

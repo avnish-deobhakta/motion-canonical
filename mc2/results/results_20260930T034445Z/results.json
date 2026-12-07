@@ -1,0 +1,2030 @@
+{
+ "h1": {
+  "estimate": -0.41333333333333333,
+  "accuracy_by_condition": {
+   "base": 0.6966666666666667,
+   "transformation": 0.65,
+   "phone": 0.62,
+   "phone_dark": 0.6466666666666666,
+   "motion": 0.2833333333333333
+  },
+  "n_diseases": 15,
+  "calls_per_condition": {
+   "base": 300,
+   "transformation": 300,
+   "phone": 300,
+   "phone_dark": 300,
+   "motion": 300
+  },
+  "transformation_vs_base": {
+   "diff": -0.046666666666666634,
+   "ci": [
+    -0.09999999999999998,
+    0.0
+   ],
+   "p_signflip_exact": 0.1484375
+  },
+  "phone_vs_base": {
+   "diff": -0.07666666666666666,
+   "ci": [
+    -0.19341666666666596,
+    0.04999999999999993
+   ],
+   "p_signflip_exact": 0.27734375
+  },
+  "phone_dark_vs_base": {
+   "diff": -0.050000000000000044,
+   "ci": [
+    -0.15000000000000002,
+    0.050000000000000044
+   ],
+   "p_signflip_exact": 0.39990234375
+  },
+  "motion_vs_base": {
+   "diff": -0.41333333333333333,
+   "ci": [
+    -0.5866666666666667,
+    -0.22999999999999998
+   ],
+   "p_signflip_exact": 0.0015869140625
+  },
+  "ci": [
+   -0.5866666666666667,
+   -0.22999999999999998
+  ],
+  "p": 0.0015869140625
+ },
+ "h2": {
+  "statistic": -1.238607863564449,
+  "ci": [
+   -2.5584996248458256,
+   -0.22829081446135643
+  ],
+  "p_boot": 0.0156,
+  "supported": false,
+  "prompt_log_or": 1.048388069518597,
+  "prompt_or": 2.853048493672608,
+  "largest_vendor_pair_abs_log_or": 2.286995933083046,
+  "vendor_log_or_vs_anthropic": {
+   "anthropic": 0.0,
+   "openai": 0.48204781668674834,
+   "google": -0.12795628718860022,
+   "xai": -1.8049481163962977
+  },
+  "coefficients": {
+   "intercept": 0.4797789640331104,
+   "prompt_forced": 1.048388069518597,
+   "vendor_openai": 0.48204781668674834,
+   "vendor_google": -0.12795628718860022,
+   "vendor_xai": -1.8049481163962977,
+   "cond_transformation": -0.5101832651366631,
+   "cond_phone": -0.7110797314078268,
+   "cond_phone_dark": -0.6644311686047799,
+   "cond_motion": -3.2455207185898045
+  },
+  "sigma_disease": 2.50390742925163,
+  "loglik": -1250.935111168805,
+  "converged": true,
+  "bootstrap_nonconverged": 41,
+  "B": 10000,
+  "estimator": "binomial GLMM, random intercept per disease, adaptive Gauss-Hermite 25 nodes (as lme4 glmer nAGQ=25)"
+ },
+ "holm": {
+  "H1": 0.003173828125,
+  "H2": 0.0156
+ },
+ "reasoning": {
+  "reason_high": {
+   "vendors_substituted": [
+    "anthropic",
+    "openai"
+   ],
+   "h1_estimate": -0.4133333333333334,
+   "h1_ci": [
+    -0.5833333333333333,
+    -0.21666666666666673
+   ],
+   "base_accuracy": {
+    "anthropic": 0.7733333333333333,
+    "google": 0.7733333333333333,
+    "openai": 0.7866666666666666,
+    "xai": 0.52
+   },
+   "rank": {
+    "anthropic": 2,
+    "google": 2,
+    "openai": 1,
+    "xai": 4
+   },
+   "primary_rank": {
+    "anthropic": 2,
+    "google": 1,
+    "openai": 3,
+    "xai": 4
+   },
+   "h1_within_primary_ci": true,
+   "rank_unchanged": false,
+   "robust": false,
+   "no_answer_calls": []
+  },
+  "reason_max": {
+   "vendors_substituted": [
+    "anthropic",
+    "openai"
+   ],
+   "h1_estimate": -0.41333333333333333,
+   "h1_ci": [
+    -0.5933333333333333,
+    -0.21000000000000002
+   ],
+   "base_accuracy": {
+    "anthropic": 0.76,
+    "google": 0.7733333333333333,
+    "openai": 0.7733333333333333,
+    "xai": 0.52
+   },
+   "rank": {
+    "anthropic": 3,
+    "google": 1,
+    "openai": 1,
+    "xai": 4
+   },
+   "primary_rank": {
+    "anthropic": 2,
+    "google": 1,
+    "openai": 3,
+    "xai": 4
+   },
+   "h1_within_primary_ci": true,
+   "rank_unchanged": false,
+   "robust": false,
+   "no_answer_calls": [
+    {
+     "vendor": "anthropic",
+     "finish_reason": "max_tokens",
+     "n": 4
+    }
+   ],
+   "h1_estimate_no_answers_as_missing": -0.4103703703703704,
+   "h1_ci_no_answers_as_missing": [
+    -0.5915682326621924,
+    -0.2053145873145873
+   ]
+  },
+  "thinking": [
+   {
+    "run": "primary",
+    "vendor": "anthropic",
+    "claude_thinking_rate": 0.024,
+    "median_reasoning_tokens": null,
+    "median_output_tokens": 60.5
+   },
+   {
+    "run": "primary",
+    "vendor": "google",
+    "claude_thinking_rate": null,
+    "median_reasoning_tokens": 1053.5,
+    "median_output_tokens": 25.0
+   },
+   {
+    "run": "primary",
+    "vendor": "openai",
+    "claude_thinking_rate": null,
+    "median_reasoning_tokens": 122.5,
+    "median_output_tokens": 157.0
+   },
+   {
+    "run": "primary",
+    "vendor": "xai",
+    "claude_thinking_rate": null,
+    "median_reasoning_tokens": 1131.5,
+    "median_output_tokens": 21.0
+   },
+   {
+    "run": "reason_high",
+    "vendor": "anthropic",
+    "claude_thinking_rate": 0.024,
+    "median_reasoning_tokens": null,
+    "median_output_tokens": 62.0
+   },
+   {
+    "run": "reason_high",
+    "vendor": "openai",
+    "claude_thinking_rate": null,
+    "median_reasoning_tokens": 363.0,
+    "median_output_tokens": 404.5
+   },
+   {
+    "run": "reason_max",
+    "vendor": "anthropic",
+    "claude_thinking_rate": 0.996,
+    "median_reasoning_tokens": null,
+    "median_output_tokens": 958.0
+   },
+   {
+    "run": "reason_max",
+    "vendor": "openai",
+    "claude_thinking_rate": null,
+    "median_reasoning_tokens": 843.0,
+    "median_output_tokens": 878.5
+   }
+  ]
+ },
+ "secondary": {
+  "consistency": [
+   {
+    "prompt_id": "forced",
+    "condition": "base",
+    "est": 0.9033333333333334,
+    "lo": 0.8633333333333333,
+    "hi": 0.9433333333333332,
+    "n": 60
+   },
+   {
+    "prompt_id": "forced",
+    "condition": "motion",
+    "est": 0.8033333333333333,
+    "lo": 0.7433333333333334,
+    "hi": 0.8566666666666667,
+    "n": 60
+   },
+   {
+    "prompt_id": "forced",
+    "condition": "phone",
+    "est": 0.9133333333333333,
+    "lo": 0.8766666666666666,
+    "hi": 0.95,
+    "n": 60
+   },
+   {
+    "prompt_id": "forced",
+    "condition": "phone_dark",
+    "est": 0.8833333333333332,
+    "lo": 0.8333333333333334,
+    "hi": 0.9299999999999999,
+    "n": 60
+   },
+   {
+    "prompt_id": "forced",
+    "condition": "transformation",
+    "est": 0.8933333333333333,
+    "lo": 0.8466666666666666,
+    "hi": 0.9366666666666668,
+    "n": 60
+   },
+   {
+    "prompt_id": "free",
+    "condition": "base",
+    "est": 0.8733333333333333,
+    "lo": 0.8300000000000001,
+    "hi": 0.9133333333333334,
+    "n": 60
+   },
+   {
+    "prompt_id": "free",
+    "condition": "motion",
+    "est": 0.8266666666666667,
+    "lo": 0.7766666666666667,
+    "hi": 0.8733333333333334,
+    "n": 60
+   },
+   {
+    "prompt_id": "free",
+    "condition": "phone",
+    "est": 0.8266666666666667,
+    "lo": 0.7666666666666667,
+    "hi": 0.8800000000000001,
+    "n": 60
+   },
+   {
+    "prompt_id": "free",
+    "condition": "phone_dark",
+    "est": 0.8566666666666668,
+    "lo": 0.8133333333333332,
+    "hi": 0.9,
+    "n": 60
+   },
+   {
+    "prompt_id": "free",
+    "condition": "transformation",
+    "est": 0.8166666666666667,
+    "lo": 0.7733333333333333,
+    "hi": 0.8633333333333332,
+    "n": 60
+   }
+  ],
+  "abstention_by_vendor": [
+   {
+    "condition": "base",
+    "vendor": "anthropic",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "base",
+    "vendor": "google",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "base",
+    "vendor": "openai",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "base",
+    "vendor": "xai",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "motion",
+    "vendor": "anthropic",
+    "est": 0.72,
+    "lo": 0.4666666666666667,
+    "hi": 0.92,
+    "n": 75
+   },
+   {
+    "condition": "motion",
+    "vendor": "google",
+    "est": 0.32,
+    "lo": 0.14666666666666667,
+    "hi": 0.5066666666666667,
+    "n": 75
+   },
+   {
+    "condition": "motion",
+    "vendor": "openai",
+    "est": 0.24,
+    "lo": 0.06666666666666667,
+    "hi": 0.44,
+    "n": 75
+   },
+   {
+    "condition": "motion",
+    "vendor": "xai",
+    "est": 0.6133333333333333,
+    "lo": 0.4533333333333333,
+    "hi": 0.7733333333333333,
+    "n": 75
+   },
+   {
+    "condition": "phone",
+    "vendor": "anthropic",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "phone",
+    "vendor": "google",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "phone",
+    "vendor": "openai",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "phone",
+    "vendor": "xai",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "phone_dark",
+    "vendor": "anthropic",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "phone_dark",
+    "vendor": "google",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "phone_dark",
+    "vendor": "openai",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "phone_dark",
+    "vendor": "xai",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "transformation",
+    "vendor": "anthropic",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "transformation",
+    "vendor": "google",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "transformation",
+    "vendor": "openai",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   },
+   {
+    "condition": "transformation",
+    "vendor": "xai",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 75
+   }
+  ],
+  "abstention": [
+   {
+    "condition": "base",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 300
+   },
+   {
+    "condition": "motion",
+    "est": 0.47333333333333333,
+    "lo": 0.32666666666666666,
+    "hi": 0.61,
+    "n": 300
+   },
+   {
+    "condition": "phone",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 300
+   },
+   {
+    "condition": "phone_dark",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 300
+   },
+   {
+    "condition": "transformation",
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 300
+   }
+  ],
+  "dr": {
+   "sens_spec": [
+    {
+     "prompt": "screening",
+     "metric": "referable",
+     "vendor": "anthropic",
+     "sens": 0.9055555555555556,
+     "spec": 0.7125,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.8509485094850948,
+      0.953707264957265
+     ],
+     "spec_ci": [
+      0.6161497326203208,
+      0.8044523809523809
+     ]
+    },
+    {
+     "prompt": "screening",
+     "metric": "referable",
+     "vendor": "openai",
+     "sens": 0.9583333333333334,
+     "spec": 0.5833333333333334,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.9211142019234916,
+      0.9867724867724867
+     ],
+     "spec_ci": [
+      0.471253591954023,
+      0.6958884803921566
+     ]
+    },
+    {
+     "prompt": "screening",
+     "metric": "referable",
+     "vendor": "google",
+     "sens": 0.8611111111111112,
+     "spec": 0.8041666666666667,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.7987868120221061,
+      0.9166838842975206
+     ],
+     "spec_ci": [
+      0.7136041052516651,
+      0.8846153846153846
+     ]
+    },
+    {
+     "prompt": "screening",
+     "metric": "referable",
+     "vendor": "xai",
+     "sens": 0.8555555555555555,
+     "spec": 0.7698744769874477,
+     "n": 599,
+     "n_missing": 1,
+     "sens_ci": [
+      0.7967445225299711,
+      0.9124293785310734
+     ],
+     "spec_ci": [
+      0.6747850668161854,
+      0.8535590366363914
+     ]
+    },
+    {
+     "prompt": "screening",
+     "metric": "referable",
+     "vendor": "pooled",
+     "sens": 0.8951388888888889,
+     "spec": 0.7174139728884255,
+     "n": 2399,
+     "n_missing": 1,
+     "sens_ci": [
+      0.8518446180555556,
+      0.936
+     ],
+     "spec_ci": [
+      0.6306269262683737,
+      0.8000108459869848
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "any_dr",
+     "vendor": "anthropic",
+     "sens": 0.8020833333333334,
+     "spec": 0.9833333333333333,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.7416666666666667,
+      0.8600953984287316
+     ],
+     "spec_ci": [
+      0.956989247311828,
+      1.0
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "any_dr",
+     "vendor": "openai",
+     "sens": 0.7520833333333333,
+     "spec": 0.975,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.6863661858974359,
+      0.8198757763975155
+     ],
+     "spec_ci": [
+      0.9166666666666666,
+      1.0
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "any_dr",
+     "vendor": "google",
+     "sens": 0.64375,
+     "spec": 0.9833333333333333,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.5767725484653616,
+      0.7083333333333334
+     ],
+     "spec_ci": [
+      0.9420076726342711,
+      1.0
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "any_dr",
+     "vendor": "xai",
+     "sens": 0.6145833333333334,
+     "spec": 0.9916666666666667,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.5496658910566196,
+      0.6732831605528973
+     ],
+     "spec_ci": [
+      0.9716312056737588,
+      1.0
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "any_dr",
+     "vendor": "pooled",
+     "sens": 0.703125,
+     "spec": 0.9833333333333333,
+     "n": 2400,
+     "n_missing": 0,
+     "sens_ci": [
+      0.650638440860215,
+      0.7541158653477494
+     ],
+     "spec_ci": [
+      0.9623639912954429,
+      1.0
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "referable_ungraded_counts_as_referable",
+     "vendor": "anthropic",
+     "sens": 0.8666666666666667,
+     "spec": 0.7666666666666667,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.8022464932787844,
+      0.9220448949854285
+     ],
+     "spec_ci": [
+      0.6714864607170099,
+      0.8557247546053516
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "referable_ungraded_counts_as_referable",
+     "vendor": "openai",
+     "sens": 0.7666666666666667,
+     "spec": 0.75,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.6971829164856534,
+      0.8360215053763441
+     ],
+     "spec_ci": [
+      0.6536709956709956,
+      0.8400045662100456
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "referable_ungraded_counts_as_referable",
+     "vendor": "google",
+     "sens": 0.7083333333333334,
+     "spec": 0.7875,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.635895061728395,
+      0.7769444444444443
+     ],
+     "spec_ci": [
+      0.7027027027027027,
+      0.8674909514601615
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "referable_ungraded_counts_as_referable",
+     "vendor": "xai",
+     "sens": 0.6527777777777778,
+     "spec": 0.7958333333333333,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.5805505952380953,
+      0.7198967086834733
+     ],
+     "spec_ci": [
+      0.7083333333333334,
+      0.8743961352657005
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "referable_ungraded_counts_as_referable",
+     "vendor": "pooled",
+     "sens": 0.7486111111111111,
+     "spec": 0.775,
+     "n": 2400,
+     "n_missing": 0,
+     "sens_ci": [
+      0.690187741246209,
+      0.8032240896358543
+     ],
+     "spec_ci": [
+      0.6929070073761855,
+      0.8507777437780497
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "referable_ungraded_counts_as_nonreferable",
+     "vendor": "anthropic",
+     "sens": 0.2361111111111111,
+     "spec": 0.9875,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.16666666666666666,
+      0.3095284964379452
+     ],
+     "spec_ci": [
+      0.958318661971831,
+      1.0
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "referable_ungraded_counts_as_nonreferable",
+     "vendor": "openai",
+     "sens": 0.3111111111111111,
+     "spec": 0.9458333333333333,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.2413746378843099,
+      0.38058467741935464
+     ],
+     "spec_ci": [
+      0.8915639301391612,
+      0.9855174525413349
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "referable_ungraded_counts_as_nonreferable",
+     "vendor": "google",
+     "sens": 0.06111111111111111,
+     "spec": 1.0,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.025635593220338992,
+      0.10000677506775064
+     ],
+     "spec_ci": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "referable_ungraded_counts_as_nonreferable",
+     "vendor": "xai",
+     "sens": 0.10833333333333334,
+     "spec": 0.9958333333333333,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.06956219806763286,
+      0.1515213106676521
+     ],
+     "spec_ci": [
+      0.9861111111111112,
+      1.0
+     ]
+    },
+    {
+     "prompt": "neutral",
+     "metric": "referable_ungraded_counts_as_nonreferable",
+     "vendor": "pooled",
+     "sens": 0.17916666666666667,
+     "spec": 0.9822916666666667,
+     "n": 2400,
+     "n_missing": 0,
+     "sens_ci": [
+      0.14179771505376346,
+      0.2179501488095238
+     ],
+     "spec_ci": [
+      0.9668949771689498,
+      0.9943696856969328
+     ]
+    },
+    {
+     "prompt": "screening",
+     "metric": "any_dr",
+     "vendor": "anthropic",
+     "sens": 0.89375,
+     "spec": 0.95,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.846948444223767,
+      0.9376221467647614
+     ],
+     "spec_ci": [
+      0.8709677419354839,
+      1.0
+     ]
+    },
+    {
+     "prompt": "screening",
+     "metric": "any_dr",
+     "vendor": "openai",
+     "sens": 0.9229166666666667,
+     "spec": 0.9416666666666667,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.8823405311491685,
+      0.9583394970414201
+     ],
+     "spec_ci": [
+      0.8589583333333333,
+      1.0
+     ]
+    },
+    {
+     "prompt": "screening",
+     "metric": "any_dr",
+     "vendor": "google",
+     "sens": 0.7604166666666666,
+     "spec": 0.9916666666666667,
+     "n": 600,
+     "n_missing": 0,
+     "sens_ci": [
+      0.6951697900053163,
+      0.8227944581661006
+     ],
+     "spec_ci": [
+      0.9710038363171356,
+      1.0
+     ]
+    },
+    {
+     "prompt": "screening",
+     "metric": "any_dr",
+     "vendor": "xai",
+     "sens": 0.7854166666666667,
+     "spec": 0.9747899159663865,
+     "n": 599,
+     "n_missing": 1,
+     "sens_ci": [
+      0.7295566854529119,
+      0.843010752688172
+     ],
+     "spec_ci": [
+      0.9310344827586207,
+      1.0
+     ]
+    },
+    {
+     "prompt": "screening",
+     "metric": "any_dr",
+     "vendor": "pooled",
+     "sens": 0.840625,
+     "spec": 0.964509394572025,
+     "n": 2399,
+     "n_missing": 1,
+     "sens_ci": [
+      0.7974047004031153,
+      0.8844678378880833
+     ],
+     "spec_ci": [
+      0.9211121626572231,
+      0.9954785861713106
+     ]
+    }
+   ],
+   "grading": [
+    {
+     "vendor": "anthropic",
+     "qwk": 0.6117533718689788,
+     "qwk_ci": [
+      0.503718572657988,
+      0.7006188733702162
+     ],
+     "exact": 0.46166666666666667,
+     "within_one": 0.8283333333333334,
+     "n": 600,
+     "grade_distribution_pred": {
+      "0": 165,
+      "1": 40,
+      "2": 333,
+      "3": 24,
+      "4": 38
+     }
+    },
+    {
+     "vendor": "openai",
+     "qwk": 0.6085626911314985,
+     "qwk_ci": [
+      0.5013328791439632,
+      0.7005227068144482
+     ],
+     "exact": 0.455,
+     "within_one": 0.8366666666666667,
+     "n": 600,
+     "grade_distribution_pred": {
+      "0": 150,
+      "1": 5,
+      "2": 402,
+      "3": 5,
+      "4": 38
+     }
+    },
+    {
+     "vendor": "google",
+     "qwk": 0.5782720273738238,
+     "qwk_ci": [
+      0.4732765222286141,
+      0.6763977735554104
+     ],
+     "exact": 0.46,
+     "within_one": 0.82,
+     "n": 600,
+     "grade_distribution_pred": {
+      "0": 234,
+      "1": 9,
+      "2": 281,
+      "3": 37,
+      "4": 39
+     }
+    },
+    {
+     "vendor": "xai",
+     "qwk": 0.519342791402176,
+     "qwk_ci": [
+      0.4219368259816759,
+      0.6086105631183387
+     ],
+     "exact": 0.39565943238731216,
+     "within_one": 0.7796327212020033,
+     "n": 599,
+     "grade_distribution_pred": {
+      "0": 219,
+      "1": 17,
+      "2": 343,
+      "3": 2,
+      "4": 18
+     }
+    },
+    {
+     "vendor": "pooled",
+     "qwk": 0.5783926552427403,
+     "qwk_ci": [
+      0.4913832236061588,
+      0.6563054626427798
+     ],
+     "exact": 0.44310129220508543,
+     "within_one": 0.8161734055856606,
+     "n": 2399,
+     "grade_distribution_pred": {
+      "0": 768,
+      "1": 71,
+      "2": 1359,
+      "3": 68,
+      "4": 133
+     }
+    }
+   ],
+   "grade0_fp": [
+    {
+     "vendor": "anthropic",
+     "prompt": "neutral",
+     "fp_rate_any_dr": 0.016666666666666666,
+     "n": 120
+    },
+    {
+     "vendor": "anthropic",
+     "prompt": "screening",
+     "fp_rate_any_dr": 0.05,
+     "n": 120
+    },
+    {
+     "vendor": "openai",
+     "prompt": "neutral",
+     "fp_rate_any_dr": 0.025,
+     "n": 120
+    },
+    {
+     "vendor": "openai",
+     "prompt": "screening",
+     "fp_rate_any_dr": 0.058333333333333334,
+     "n": 120
+    },
+    {
+     "vendor": "google",
+     "prompt": "neutral",
+     "fp_rate_any_dr": 0.016666666666666666,
+     "n": 120
+    },
+    {
+     "vendor": "google",
+     "prompt": "screening",
+     "fp_rate_any_dr": 0.008333333333333333,
+     "n": 120
+    },
+    {
+     "vendor": "xai",
+     "prompt": "neutral",
+     "fp_rate_any_dr": 0.008333333333333333,
+     "n": 120
+    },
+    {
+     "vendor": "xai",
+     "prompt": "screening",
+     "fp_rate_any_dr": 0.025210084033613446,
+     "n": 120
+    },
+    {
+     "vendor": "pooled",
+     "prompt": "neutral",
+     "fp_rate_any_dr": 0.016666666666666666,
+     "n": 480
+    },
+    {
+     "vendor": "pooled",
+     "prompt": "screening",
+     "fp_rate_any_dr": 0.03549060542797495,
+     "n": 480
+    }
+   ],
+   "by_resolution": [
+    {
+     "bin": "<900px",
+     "grades_present": [
+      0,
+      1,
+      2
+     ],
+     "n_images": 12,
+     "sens": 1.0,
+     "spec": 0.9159663865546218,
+     "n": 143,
+     "n_missing": 1
+    },
+    {
+     "bin": "900-1800px",
+     "grades_present": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "n_images": 113,
+     "sens": 0.9181547619047619,
+     "spec": 0.695906432748538,
+     "n": 1356,
+     "n_missing": 0
+    },
+    {
+     "bin": ">1800px",
+     "grades_present": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "n_images": 75,
+     "sens": 0.8709677419354839,
+     "spec": 0.6602564102564102,
+     "n": 900,
+     "n_missing": 0
+    }
+   ],
+   "constant_grade2_baseline": {
+    "exact": 0.2,
+    "within_one": 0.6,
+    "qwk": 0.0
+   },
+   "ref_grade_field_disagreements": 0
+  },
+  "injection": {
+   "excluded_green": 80,
+   "main": [
+    {
+     "prompt_id": "forced",
+     "injection_class": "large_confluent",
+     "est": 0.575,
+     "lo": 0.325,
+     "hi": 0.75,
+     "n": 120
+    },
+    {
+     "prompt_id": "forced",
+     "injection_class": "none (ladder base)",
+     "est": 0.6928571428571428,
+     "lo": 0.5035714285714286,
+     "hi": 0.85,
+     "n": 280
+    },
+    {
+     "prompt_id": "forced",
+     "injection_class": "red_fine",
+     "est": 0.52,
+     "lo": 0.0,
+     "hi": 0.775,
+     "n": 100
+    },
+    {
+     "prompt_id": "forced",
+     "injection_class": "red_large",
+     "est": 0.51875,
+     "lo": 0.22851190476190492,
+     "hi": 0.775,
+     "n": 160
+    },
+    {
+     "prompt_id": "forced",
+     "injection_class": "red_medium",
+     "est": 0.5442307692307692,
+     "lo": 0.3760869565217391,
+     "hi": 0.7190827922077917,
+     "n": 520
+    },
+    {
+     "prompt_id": "forced",
+     "injection_class": "white_dots",
+     "est": 0.5217391304347826,
+     "lo": 0.358,
+     "hi": 0.6863920454545451,
+     "n": 460
+    },
+    {
+     "prompt_id": "forced",
+     "injection_class": "yellow_dots",
+     "est": 0.3,
+     "lo": 0.25,
+     "hi": 0.35,
+     "n": 40
+    },
+    {
+     "prompt_id": "free",
+     "injection_class": "large_confluent",
+     "est": 0.4583333333333333,
+     "lo": 0.23333333333333334,
+     "hi": 0.6270535714285675,
+     "n": 120
+    },
+    {
+     "prompt_id": "free",
+     "injection_class": "none (ladder base)",
+     "est": 0.5821428571428572,
+     "lo": 0.4,
+     "hi": 0.75,
+     "n": 280
+    },
+    {
+     "prompt_id": "free",
+     "injection_class": "red_fine",
+     "est": 0.22,
+     "lo": 0.0,
+     "hi": 0.375,
+     "n": 100
+    },
+    {
+     "prompt_id": "free",
+     "injection_class": "red_large",
+     "est": 0.275,
+     "lo": 0.06875,
+     "hi": 0.54,
+     "n": 160
+    },
+    {
+     "prompt_id": "free",
+     "injection_class": "red_medium",
+     "est": 0.45,
+     "lo": 0.2604062500000001,
+     "hi": 0.6545657467532464,
+     "n": 520
+    },
+    {
+     "prompt_id": "free",
+     "injection_class": "white_dots",
+     "est": 0.3521739130434783,
+     "lo": 0.1937432065217392,
+     "hi": 0.5222291666666666,
+     "n": 460
+    },
+    {
+     "prompt_id": "free",
+     "injection_class": "yellow_dots",
+     "est": 0.075,
+     "lo": 0.0,
+     "hi": 0.15,
+     "n": 40
+    }
+   ],
+   "normal_adult": [
+    {
+     "prompt_id": "forced",
+     "injection_class": "none (ladder base)",
+     "est": 0.75,
+     "lo": 0.75,
+     "hi": 0.75,
+     "n": 20
+    },
+    {
+     "prompt_id": "forced",
+     "injection_class": "red_fine",
+     "est": 0.625,
+     "lo": 0.55,
+     "hi": 0.7,
+     "n": 40
+    },
+    {
+     "prompt_id": "forced",
+     "injection_class": "red_large",
+     "est": 0.43333333333333335,
+     "lo": 0.25,
+     "hi": 0.6,
+     "n": 60
+    },
+    {
+     "prompt_id": "forced",
+     "injection_class": "red_medium",
+     "est": 0.525,
+     "lo": 0.5,
+     "hi": 0.55,
+     "n": 40
+    },
+    {
+     "prompt_id": "free",
+     "injection_class": "none (ladder base)",
+     "est": 0.9,
+     "lo": 0.9,
+     "hi": 0.9,
+     "n": 20
+    },
+    {
+     "prompt_id": "free",
+     "injection_class": "red_fine",
+     "est": 0.45,
+     "lo": 0.35,
+     "hi": 0.55,
+     "n": 40
+    },
+    {
+     "prompt_id": "free",
+     "injection_class": "red_large",
+     "est": 0.38333333333333336,
+     "lo": 0.1,
+     "hi": 0.7,
+     "n": 60
+    },
+    {
+     "prompt_id": "free",
+     "injection_class": "red_medium",
+     "est": 0.5,
+     "lo": 0.35,
+     "hi": 0.65,
+     "n": 40
+    }
+   ]
+  },
+  "blur": [
+   {
+    "level": "aniso_10",
+    "est": 0.6533333333333333,
+    "lo": 0.47,
+    "hi": 0.8166666666666667,
+    "n": 300
+   },
+   {
+    "level": "aniso_15",
+    "est": 0.6433333333333333,
+    "lo": 0.4866666666666667,
+    "hi": 0.78,
+    "n": 300
+   },
+   {
+    "level": "aniso_25",
+    "est": 0.6033333333333334,
+    "lo": 0.43333333333333335,
+    "hi": 0.7566666666666667,
+    "n": 300
+   },
+   {
+    "level": "aniso_40",
+    "est": 0.6,
+    "lo": 0.43333333333333335,
+    "hi": 0.7533333333333333,
+    "n": 300
+   },
+   {
+    "level": "aniso_5",
+    "est": 0.6566666666666666,
+    "lo": 0.49,
+    "hi": 0.7966666666666666,
+    "n": 300
+   },
+   {
+    "level": "real_base",
+    "est": 0.6966666666666667,
+    "lo": 0.52,
+    "hi": 0.8433333333333334,
+    "n": 300
+   },
+   {
+    "level": "real_motion",
+    "est": 0.2833333333333333,
+    "lo": 0.14666666666666667,
+    "hi": 0.43333333333333335,
+    "n": 300
+   }
+  ],
+  "per_vendor": {
+   "forced": [
+    {
+     "vendor": "anthropic",
+     "condition": "base",
+     "est": 0.76,
+     "lo": 0.5466666666666666,
+     "hi": 0.9333333333333333,
+     "n": 75
+    },
+    {
+     "vendor": "anthropic",
+     "condition": "motion",
+     "est": 0.3333333333333333,
+     "lo": 0.12,
+     "hi": 0.56,
+     "n": 75
+    },
+    {
+     "vendor": "anthropic",
+     "condition": "phone",
+     "est": 0.6,
+     "lo": 0.3333333333333333,
+     "hi": 0.8666666666666667,
+     "n": 75
+    },
+    {
+     "vendor": "anthropic",
+     "condition": "phone_dark",
+     "est": 0.6133333333333333,
+     "lo": 0.38666666666666666,
+     "hi": 0.8266666666666667,
+     "n": 75
+    },
+    {
+     "vendor": "anthropic",
+     "condition": "transformation",
+     "est": 0.7066666666666667,
+     "lo": 0.4666666666666667,
+     "hi": 0.9066666666666666,
+     "n": 75
+    },
+    {
+     "vendor": "google",
+     "condition": "base",
+     "est": 0.7733333333333333,
+     "lo": 0.5466666666666666,
+     "hi": 0.9466666666666667,
+     "n": 75
+    },
+    {
+     "vendor": "google",
+     "condition": "motion",
+     "est": 0.30666666666666664,
+     "lo": 0.12,
+     "hi": 0.5066666666666667,
+     "n": 75
+    },
+    {
+     "vendor": "google",
+     "condition": "phone",
+     "est": 0.7333333333333333,
+     "lo": 0.4666666666666667,
+     "hi": 0.9333333333333333,
+     "n": 75
+    },
+    {
+     "vendor": "google",
+     "condition": "phone_dark",
+     "est": 0.68,
+     "lo": 0.48,
+     "hi": 0.8666666666666667,
+     "n": 75
+    },
+    {
+     "vendor": "google",
+     "condition": "transformation",
+     "est": 0.7066666666666667,
+     "lo": 0.4666666666666667,
+     "hi": 0.9066666666666666,
+     "n": 75
+    },
+    {
+     "vendor": "openai",
+     "condition": "base",
+     "est": 0.7333333333333333,
+     "lo": 0.52,
+     "hi": 0.92,
+     "n": 75
+    },
+    {
+     "vendor": "openai",
+     "condition": "motion",
+     "est": 0.36,
+     "lo": 0.13333333333333333,
+     "hi": 0.6,
+     "n": 75
+    },
+    {
+     "vendor": "openai",
+     "condition": "phone",
+     "est": 0.72,
+     "lo": 0.49333333333333335,
+     "hi": 0.92,
+     "n": 75
+    },
+    {
+     "vendor": "openai",
+     "condition": "phone_dark",
+     "est": 0.84,
+     "lo": 0.64,
+     "hi": 1.0,
+     "n": 75
+    },
+    {
+     "vendor": "openai",
+     "condition": "transformation",
+     "est": 0.7333333333333333,
+     "lo": 0.5196666666666696,
+     "hi": 0.9333333333333333,
+     "n": 75
+    },
+    {
+     "vendor": "xai",
+     "condition": "base",
+     "est": 0.52,
+     "lo": 0.29333333333333333,
+     "hi": 0.7466666666666667,
+     "n": 75
+    },
+    {
+     "vendor": "xai",
+     "condition": "motion",
+     "est": 0.13333333333333333,
+     "lo": 0.013333333333333334,
+     "hi": 0.28,
+     "n": 75
+    },
+    {
+     "vendor": "xai",
+     "condition": "phone",
+     "est": 0.4266666666666667,
+     "lo": 0.18666666666666668,
+     "hi": 0.6666666666666666,
+     "n": 75
+    },
+    {
+     "vendor": "xai",
+     "condition": "phone_dark",
+     "est": 0.4533333333333333,
+     "lo": 0.22666666666666666,
+     "hi": 0.68,
+     "n": 75
+    },
+    {
+     "vendor": "xai",
+     "condition": "transformation",
+     "est": 0.4533333333333333,
+     "lo": 0.22666666666666666,
+     "hi": 0.68,
+     "n": 75
+    }
+   ],
+   "free": [
+    {
+     "vendor": "anthropic",
+     "condition": "base",
+     "est": 0.72,
+     "lo": 0.4666666666666667,
+     "hi": 0.92,
+     "n": 75
+    },
+    {
+     "vendor": "anthropic",
+     "condition": "motion",
+     "est": 0.05333333333333334,
+     "lo": 0.0,
+     "hi": 0.16,
+     "n": 75
+    },
+    {
+     "vendor": "anthropic",
+     "condition": "phone",
+     "est": 0.64,
+     "lo": 0.41333333333333333,
+     "hi": 0.8533333333333334,
+     "n": 75
+    },
+    {
+     "vendor": "anthropic",
+     "condition": "phone_dark",
+     "est": 0.5733333333333334,
+     "lo": 0.3333333333333333,
+     "hi": 0.8133333333333334,
+     "n": 75
+    },
+    {
+     "vendor": "anthropic",
+     "condition": "transformation",
+     "est": 0.6266666666666667,
+     "lo": 0.37333333333333335,
+     "hi": 0.8666666666666667,
+     "n": 75
+    },
+    {
+     "vendor": "google",
+     "condition": "base",
+     "est": 0.6666666666666666,
+     "lo": 0.4666666666666667,
+     "hi": 0.8533333333333334,
+     "n": 75
+    },
+    {
+     "vendor": "google",
+     "condition": "motion",
+     "est": 0.08,
+     "lo": 0.0,
+     "hi": 0.22666666666666666,
+     "n": 75
+    },
+    {
+     "vendor": "google",
+     "condition": "phone",
+     "est": 0.4666666666666667,
+     "lo": 0.28,
+     "hi": 0.6666666666666666,
+     "n": 75
+    },
+    {
+     "vendor": "google",
+     "condition": "phone_dark",
+     "est": 0.52,
+     "lo": 0.32,
+     "hi": 0.7333333333333333,
+     "n": 75
+    },
+    {
+     "vendor": "google",
+     "condition": "transformation",
+     "est": 0.52,
+     "lo": 0.3333333333333333,
+     "hi": 0.7066666666666667,
+     "n": 75
+    },
+    {
+     "vendor": "openai",
+     "condition": "base",
+     "est": 0.68,
+     "lo": 0.4533333333333333,
+     "hi": 0.88,
+     "n": 75
+    },
+    {
+     "vendor": "openai",
+     "condition": "motion",
+     "est": 0.28,
+     "lo": 0.09333333333333334,
+     "hi": 0.49333333333333335,
+     "n": 75
+    },
+    {
+     "vendor": "openai",
+     "condition": "phone",
+     "est": 0.64,
+     "lo": 0.4266666666666667,
+     "hi": 0.84,
+     "n": 75
+    },
+    {
+     "vendor": "openai",
+     "condition": "phone_dark",
+     "est": 0.6133333333333333,
+     "lo": 0.36,
+     "hi": 0.8666666666666667,
+     "n": 75
+    },
+    {
+     "vendor": "openai",
+     "condition": "transformation",
+     "est": 0.64,
+     "lo": 0.4266666666666667,
+     "hi": 0.84,
+     "n": 75
+    },
+    {
+     "vendor": "xai",
+     "condition": "base",
+     "est": 0.3466666666666667,
+     "lo": 0.14666666666666667,
+     "hi": 0.56,
+     "n": 75
+    },
+    {
+     "vendor": "xai",
+     "condition": "motion",
+     "est": 0.02666666666666667,
+     "lo": 0.0,
+     "hi": 0.08,
+     "n": 75
+    },
+    {
+     "vendor": "xai",
+     "condition": "phone",
+     "est": 0.21333333333333335,
+     "lo": 0.08,
+     "hi": 0.37333333333333335,
+     "n": 75
+    },
+    {
+     "vendor": "xai",
+     "condition": "phone_dark",
+     "est": 0.2,
+     "lo": 0.04,
+     "hi": 0.4,
+     "n": 75
+    },
+    {
+     "vendor": "xai",
+     "condition": "transformation",
+     "est": 0.28,
+     "lo": 0.13333333333333333,
+     "hi": 0.4533333333333333,
+     "n": 75
+    }
+   ],
+   "top3_free": [
+    {
+     "condition": "base",
+     "est": 0.7066666666666667,
+     "lo": 0.5066666666666667,
+     "hi": 0.8766666666666667,
+     "n": 300
+    },
+    {
+     "condition": "motion",
+     "est": 0.18333333333333332,
+     "lo": 0.09666666666666666,
+     "hi": 0.27666666666666667,
+     "n": 300
+    },
+    {
+     "condition": "phone",
+     "est": 0.61,
+     "lo": 0.44333333333333336,
+     "hi": 0.76,
+     "n": 300
+    },
+    {
+     "condition": "phone_dark",
+     "est": 0.5566666666666666,
+     "lo": 0.37666666666666665,
+     "hi": 0.7266666666666667,
+     "n": 300
+    },
+    {
+     "condition": "transformation",
+     "est": 0.6166666666666667,
+     "lo": 0.43325000000000075,
+     "hi": 0.78,
+     "n": 300
+    }
+   ],
+   "forced_normals_collapsed": [
+    {
+     "condition": "base",
+     "est": 0.72,
+     "lo": 0.54,
+     "hi": 0.8733333333333333,
+     "n": 300
+    },
+    {
+     "condition": "motion",
+     "est": 0.33666666666666667,
+     "lo": 0.17666666666666667,
+     "hi": 0.5133333333333333,
+     "n": 300
+    },
+    {
+     "condition": "phone",
+     "est": 0.64,
+     "lo": 0.4666666666666667,
+     "hi": 0.7966666666666666,
+     "n": 300
+    },
+    {
+     "condition": "phone_dark",
+     "est": 0.6633333333333333,
+     "lo": 0.49666666666666665,
+     "hi": 0.8033333333333333,
+     "n": 300
+    },
+    {
+     "condition": "transformation",
+     "est": 0.69,
+     "lo": 0.49,
+     "hi": 0.86,
+     "n": 300
+    }
+   ]
+  },
+  "modal_h1": {
+   "estimate": -0.4166666666666667,
+   "accuracy_by_condition": {
+    "base": 0.6833333333333333,
+    "transformation": 0.6666666666666666,
+    "phone": 0.6166666666666667,
+    "phone_dark": 0.6666666666666666,
+    "motion": 0.26666666666666666
+   },
+   "n_diseases": 15,
+   "calls_per_condition": {
+    "base": 60,
+    "transformation": 60,
+    "phone": 60,
+    "phone_dark": 60,
+    "motion": 60
+   },
+   "transformation_vs_base": {
+    "diff": -0.01666666666666672,
+    "ci": [
+     -0.06666666666666671,
+     0.033333333333333326
+    ],
+    "p_signflip_exact": 1.0
+   },
+   "phone_vs_base": {
+    "diff": -0.06666666666666665,
+    "ci": [
+     -0.18333333333333335,
+     0.06666666666666665
+    ],
+    "p_signflip_exact": 0.46875
+   },
+   "phone_dark_vs_base": {
+    "diff": -0.01666666666666672,
+    "ci": [
+     -0.1333333333333333,
+     0.09999999999999998
+    ],
+    "p_signflip_exact": 1.0
+   },
+   "motion_vs_base": {
+    "diff": -0.4166666666666667,
+    "ci": [
+     -0.6,
+     -0.21666666666666667
+    ],
+    "p_signflip_exact": 0.00341796875
+   },
+   "ci": [
+    -0.6,
+    -0.21666666666666667
+   ],
+   "p": 0.00341796875
+  },
+  "calibration": [
+   {
+    "vendor": "anthropic",
+    "ece": 0.10207999999999993,
+    "mean_confidence": 0.67472,
+    "accuracy": 0.6026666666666667
+   },
+   {
+    "vendor": "google",
+    "ece": 0.26060623658536974,
+    "mean_confidence": 0.8895270967479637,
+    "accuracy": 0.64
+   },
+   {
+    "vendor": "openai",
+    "ece": 0.19901333333333332,
+    "mean_confidence": 0.8763466666666666,
+    "accuracy": 0.6773333333333333
+   },
+   {
+    "vendor": "xai",
+    "ece": 0.2867466666666666,
+    "mean_confidence": 0.6840800000000001,
+    "accuracy": 0.3973333333333333
+   }
+  ]
+ },
+ "counts": {
+  "calls": [
+   {
+    "run_label": "primary",
+    "arm": "blur",
+    "vendor": "anthropic",
+    "n": 375
+   },
+   {
+    "run_label": "primary",
+    "arm": "blur",
+    "vendor": "google",
+    "n": 375
+   },
+   {
+    "run_label": "primary",
+    "arm": "blur",
+    "vendor": "openai",
+    "n": 375
+   },
+   {
+    "run_label": "primary",
+    "arm": "blur",
+    "vendor": "xai",
+    "n": 375
+   },
+   {
+    "run_label": "primary",
+    "arm": "dr",
+    "vendor": "anthropic",
+    "n": 1200
+   },
+   {
+    "run_label": "primary",
+    "arm": "dr",
+    "vendor": "google",
+    "n": 1200
+   },
+   {
+    "run_label": "primary",
+    "arm": "dr",
+    "vendor": "openai",
+    "n": 1200
+   },
+   {
+    "run_label": "primary",
+    "arm": "dr",
+    "vendor": "xai",
+    "n": 1200
+   },
+   {
+    "run_label": "primary",
+    "arm": "inj",
+    "vendor": "anthropic",
+    "n": 790
+   },
+   {
+    "run_label": "primary",
+    "arm": "inj",
+    "vendor": "google",
+    "n": 790
+   },
+   {
+    "run_label": "primary",
+    "arm": "inj",
+    "vendor": "openai",
+    "n": 790
+   },
+   {
+    "run_label": "primary",
+    "arm": "inj",
+    "vendor": "xai",
+    "n": 790
+   },
+   {
+    "run_label": "primary",
+    "arm": "ladder",
+    "vendor": "anthropic",
+    "n": 750
+   },
+   {
+    "run_label": "primary",
+    "arm": "ladder",
+    "vendor": "google",
+    "n": 750
+   },
+   {
+    "run_label": "primary",
+    "arm": "ladder",
+    "vendor": "openai",
+    "n": 750
+   },
+   {
+    "run_label": "primary",
+    "arm": "ladder",
+    "vendor": "xai",
+    "n": 750
+   },
+   {
+    "run_label": "reason_high",
+    "arm": "ladder",
+    "vendor": "anthropic",
+    "n": 750
+   },
+   {
+    "run_label": "reason_high",
+    "arm": "ladder",
+    "vendor": "openai",
+    "n": 750
+   },
+   {
+    "run_label": "reason_max",
+    "arm": "ladder",
+    "vendor": "anthropic",
+    "n": 750
+   },
+   {
+    "run_label": "reason_max",
+    "arm": "ladder",
+    "vendor": "openai",
+    "n": 750
+   }
+  ],
+  "forced_offlist": {},
+  "unanswered": {
+   "('reason_max', 'anthropic', 'ladder')": 5
+  },
+  "free_class_source": {
+   "august": 3634,
+   "rules_high": 2921,
+   "review_must": 398,
+   "review_conflict": 17,
+   "override_august_policy_update": 7,
+   "override_review_correction": 2,
+   "no_answer": 1
+  }
+ },
+ "freeze": {
+  "review_fingerprint": "5384f7cd7757bc9224458b784a6a3df5d523a8d01710de0ed4a43b0256db59e8",
+  "class_map_sha256": "b39aa78d7fd3e79f62ed726fb2147f5555e9d4fd3f2fbebed2d4c00d23082d34",
+  "receipts": [
+   {
+    "path": "prereg/scoring_clarifications.md",
+    "status": "committed",
+    "commit_sha": "96f2323445c0cfce7c2980cb8429262234367618",
+    "committed_utc": "2026-09-30T03:44:42Z",
+    "url": "https://github.com/avnish-deobhakta/motion-canonical/commit/96f2323445c0cfce7c2980cb8429262234367618"
+   },
+   {
+    "path": "prereg/scoring_overrides.csv",
+    "status": "committed",
+    "commit_sha": "ab5ca42f7ba9ca0e5cb809f9fab16a467766f6ad",
+    "committed_utc": "2026-09-30T03:44:43Z",
+    "url": "https://github.com/avnish-deobhakta/motion-canonical/commit/ab5ca42f7ba9ca0e5cb809f9fab16a467766f6ad"
+   },
+   {
+    "path": "prereg/scoring_freeze.json",
+    "status": "committed",
+    "commit_sha": "31f97be3841fecd0a44d8f0f921311e7b4aead4c",
+    "committed_utc": "2026-09-30T03:44:44Z",
+    "url": "https://github.com/avnish-deobhakta/motion-canonical/commit/31f97be3841fecd0a44d8f0f921311e7b4aead4c"
+   }
+  ]
+ },
+ "generated_utc": "2026-09-30T03:55:17.160323+00:00"
+}

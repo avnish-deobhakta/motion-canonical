@@ -1,0 +1,1000 @@
+{
+ "primary_app_minus_api_forced": [
+  {
+   "excluding_model_mismatch": false,
+   "condition": "base",
+   "vendor": "pooled",
+   "app": 0.7083333333333334,
+   "api": 0.6966666666666667,
+   "app_minus_api": 0.011666666666666667,
+   "lo": -0.06666666666666667,
+   "hi": 0.08833333333333333,
+   "n_pairs": 60
+  },
+  {
+   "excluding_model_mismatch": false,
+   "condition": "motion",
+   "vendor": "pooled",
+   "app": 0.375,
+   "api": 0.2833333333333333,
+   "app_minus_api": 0.09166666666666665,
+   "lo": 0.018333333333333333,
+   "hi": 0.16166666666666665,
+   "n_pairs": 60
+  },
+  {
+   "excluding_model_mismatch": false,
+   "condition": "base",
+   "vendor": "anthropic",
+   "app": 0.8,
+   "api": 0.76,
+   "app_minus_api": 0.04000000000000001,
+   "lo": -0.10666666666666667,
+   "hi": 0.18000000000000002,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": false,
+   "condition": "motion",
+   "vendor": "anthropic",
+   "app": 0.3,
+   "api": 0.33333333333333337,
+   "app_minus_api": -0.033333333333333326,
+   "lo": -0.2866666666666667,
+   "hi": 0.2,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": false,
+   "condition": "base",
+   "vendor": "openai",
+   "app": 0.8666666666666667,
+   "api": 0.7333333333333333,
+   "app_minus_api": 0.13333333333333333,
+   "lo": 0.01333333333333333,
+   "hi": 0.28,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": false,
+   "condition": "motion",
+   "vendor": "openai",
+   "app": 0.6666666666666666,
+   "api": 0.36000000000000004,
+   "app_minus_api": 0.30666666666666664,
+   "lo": 0.11333333333333333,
+   "hi": 0.5066666666666666,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": false,
+   "condition": "base",
+   "vendor": "google",
+   "app": 0.7,
+   "api": 0.7733333333333333,
+   "app_minus_api": -0.07333333333333333,
+   "lo": -0.23333333333333334,
+   "hi": 0.08000000000000002,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": false,
+   "condition": "motion",
+   "vendor": "google",
+   "app": 0.36666666666666664,
+   "api": 0.30666666666666664,
+   "app_minus_api": 0.059999999999999984,
+   "lo": -0.14,
+   "hi": 0.26666666666666666,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": false,
+   "condition": "base",
+   "vendor": "xai",
+   "app": 0.4666666666666667,
+   "api": 0.52,
+   "app_minus_api": -0.05333333333333334,
+   "lo": -0.14666666666666667,
+   "hi": 0.02666666666666666,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": false,
+   "condition": "motion",
+   "vendor": "xai",
+   "app": 0.16666666666666666,
+   "api": 0.13333333333333333,
+   "app_minus_api": 0.03333333333333333,
+   "lo": -0.05333333333333334,
+   "hi": 0.13333333333333333,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": true,
+   "condition": "base",
+   "vendor": "pooled",
+   "app": 0.7083333333333334,
+   "api": 0.6966666666666667,
+   "app_minus_api": 0.011666666666666667,
+   "lo": -0.06666666666666667,
+   "hi": 0.08833333333333333,
+   "n_pairs": 60
+  },
+  {
+   "excluding_model_mismatch": true,
+   "condition": "motion",
+   "vendor": "pooled",
+   "app": 0.375,
+   "api": 0.2833333333333333,
+   "app_minus_api": 0.09166666666666665,
+   "lo": 0.018333333333333333,
+   "hi": 0.16166666666666665,
+   "n_pairs": 60
+  },
+  {
+   "excluding_model_mismatch": true,
+   "condition": "base",
+   "vendor": "anthropic",
+   "app": 0.8,
+   "api": 0.76,
+   "app_minus_api": 0.04000000000000001,
+   "lo": -0.10666666666666667,
+   "hi": 0.18000000000000002,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": true,
+   "condition": "motion",
+   "vendor": "anthropic",
+   "app": 0.3,
+   "api": 0.33333333333333337,
+   "app_minus_api": -0.033333333333333326,
+   "lo": -0.2866666666666667,
+   "hi": 0.2,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": true,
+   "condition": "base",
+   "vendor": "openai",
+   "app": 0.8666666666666667,
+   "api": 0.7333333333333333,
+   "app_minus_api": 0.13333333333333333,
+   "lo": 0.01333333333333333,
+   "hi": 0.28,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": true,
+   "condition": "motion",
+   "vendor": "openai",
+   "app": 0.6666666666666666,
+   "api": 0.36000000000000004,
+   "app_minus_api": 0.30666666666666664,
+   "lo": 0.11333333333333333,
+   "hi": 0.5066666666666666,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": true,
+   "condition": "base",
+   "vendor": "google",
+   "app": 0.7,
+   "api": 0.7733333333333333,
+   "app_minus_api": -0.07333333333333333,
+   "lo": -0.23333333333333334,
+   "hi": 0.08000000000000002,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": true,
+   "condition": "motion",
+   "vendor": "google",
+   "app": 0.36666666666666664,
+   "api": 0.30666666666666664,
+   "app_minus_api": 0.059999999999999984,
+   "lo": -0.14,
+   "hi": 0.26666666666666666,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": true,
+   "condition": "base",
+   "vendor": "xai",
+   "app": 0.4666666666666667,
+   "api": 0.52,
+   "app_minus_api": -0.05333333333333334,
+   "lo": -0.14666666666666667,
+   "hi": 0.02666666666666666,
+   "n_pairs": 15
+  },
+  {
+   "excluding_model_mismatch": true,
+   "condition": "motion",
+   "vendor": "xai",
+   "app": 0.16666666666666666,
+   "api": 0.13333333333333333,
+   "app_minus_api": 0.03333333333333333,
+   "lo": -0.05333333333333334,
+   "hi": 0.13333333333333333,
+   "n_pairs": 15
+  }
+ ],
+ "motion_effect": {
+  "app": {
+   "estimate": -0.33333333333333337,
+   "ci": [
+    -0.5,
+    -0.14166666666666666
+   ],
+   "p_signflip_exact": 0.00634765625,
+   "base": 0.7083333333333334,
+   "motion": 0.375
+  },
+  "api_same_images": {
+   "estimate": -0.41333333333333333,
+   "ci": [
+    -0.5866666666666667,
+    -0.22999999999999998
+   ],
+   "p_signflip_exact": 0.0015869140625,
+   "base": 0.6966666666666667,
+   "motion": 0.2833333333333333
+  },
+  "app_minus_api_difference_in_motion_effect": {
+   "estimate": 0.07999999999999996,
+   "ci": [
+    -0.03500000000000003,
+    0.20666666666666667
+   ],
+   "note": "exploratory, not in the addendum"
+  }
+ },
+ "secondary": {
+  "free_text": [
+   {
+    "condition": "base",
+    "vendor": "pooled",
+    "app": 0.5666666666666667,
+    "api": 0.6033333333333334,
+    "app_minus_api": -0.03666666666666667,
+    "lo": -0.13833333333333334,
+    "hi": 0.04333333333333333,
+    "n_pairs": 60
+   },
+   {
+    "condition": "motion",
+    "vendor": "pooled",
+    "app": 0.15,
+    "api": 0.11000000000000001,
+    "app_minus_api": 0.04000000000000001,
+    "lo": -0.01837499999999964,
+    "hi": 0.105,
+    "n_pairs": 60
+   },
+   {
+    "condition": "base",
+    "vendor": "anthropic",
+    "app": 0.7333333333333333,
+    "api": 0.7200000000000001,
+    "app_minus_api": 0.01333333333333333,
+    "lo": -0.08666666666666667,
+    "hi": 0.10666666666666666,
+    "n_pairs": 15
+   },
+   {
+    "condition": "motion",
+    "vendor": "anthropic",
+    "app": 0.1,
+    "api": 0.05333333333333334,
+    "app_minus_api": 0.04666666666666666,
+    "lo": -0.04000000000000001,
+    "hi": 0.14666666666666667,
+    "n_pairs": 15
+   },
+   {
+    "condition": "base",
+    "vendor": "openai",
+    "app": 0.6666666666666666,
+    "api": 0.68,
+    "app_minus_api": -0.013333333333333338,
+    "lo": -0.08000000000000002,
+    "hi": 0.039999999999999994,
+    "n_pairs": 15
+   },
+   {
+    "condition": "motion",
+    "vendor": "openai",
+    "app": 0.26666666666666666,
+    "api": 0.28,
+    "app_minus_api": -0.013333333333333338,
+    "lo": -0.08000000000000002,
+    "hi": 0.06000000000000001,
+    "n_pairs": 15
+   },
+   {
+    "condition": "base",
+    "vendor": "google",
+    "app": 0.6333333333333333,
+    "api": 0.6666666666666666,
+    "app_minus_api": -0.03333333333333334,
+    "lo": -0.14666666666666667,
+    "hi": 0.07333333333333333,
+    "n_pairs": 15
+   },
+   {
+    "condition": "motion",
+    "vendor": "google",
+    "app": 0.16666666666666666,
+    "api": 0.08,
+    "app_minus_api": 0.08666666666666667,
+    "lo": -0.04666666666666666,
+    "hi": 0.24000000000000002,
+    "n_pairs": 15
+   },
+   {
+    "condition": "base",
+    "vendor": "xai",
+    "app": 0.23333333333333334,
+    "api": 0.3466666666666667,
+    "app_minus_api": -0.11333333333333333,
+    "lo": -0.36000000000000004,
+    "hi": 0.10666666666666666,
+    "n_pairs": 15
+   },
+   {
+    "condition": "motion",
+    "vendor": "xai",
+    "app": 0.06666666666666667,
+    "api": 0.02666666666666667,
+    "app_minus_api": 0.04,
+    "lo": 0.0,
+    "hi": 0.11333333333333333,
+    "n_pairs": 15
+   }
+  ],
+  "abstention_diff": [
+   {
+    "condition": "base",
+    "vendor": "pooled",
+    "app": 0.0,
+    "api": 0.0,
+    "app_minus_api": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_pairs": 60
+   },
+   {
+    "condition": "motion",
+    "vendor": "pooled",
+    "app": 0.35833333333333334,
+    "api": 0.47333333333333333,
+    "app_minus_api": -0.11499999999999999,
+    "lo": -0.20833333333333337,
+    "hi": -0.014999999999999994,
+    "n_pairs": 60
+   },
+   {
+    "condition": "base",
+    "vendor": "anthropic",
+    "app": 0.0,
+    "api": 0.0,
+    "app_minus_api": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_pairs": 15
+   },
+   {
+    "condition": "motion",
+    "vendor": "anthropic",
+    "app": 0.6666666666666666,
+    "api": 0.7200000000000001,
+    "app_minus_api": -0.05333333333333334,
+    "lo": -0.14,
+    "hi": 0.0,
+    "n_pairs": 15
+   },
+   {
+    "condition": "base",
+    "vendor": "openai",
+    "app": 0.0,
+    "api": 0.0,
+    "app_minus_api": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_pairs": 15
+   },
+   {
+    "condition": "motion",
+    "vendor": "openai",
+    "app": 0.26666666666666666,
+    "api": 0.24000000000000005,
+    "app_minus_api": 0.026666666666666665,
+    "lo": -0.08000000000000002,
+    "hi": 0.16000000000000003,
+    "n_pairs": 15
+   },
+   {
+    "condition": "base",
+    "vendor": "google",
+    "app": 0.0,
+    "api": 0.0,
+    "app_minus_api": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_pairs": 15
+   },
+   {
+    "condition": "motion",
+    "vendor": "google",
+    "app": 0.4,
+    "api": 0.32,
+    "app_minus_api": 0.08000000000000002,
+    "lo": -0.16666666666666666,
+    "hi": 0.3266666666666667,
+    "n_pairs": 15
+   },
+   {
+    "condition": "base",
+    "vendor": "xai",
+    "app": 0.0,
+    "api": 0.0,
+    "app_minus_api": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n_pairs": 15
+   },
+   {
+    "condition": "motion",
+    "vendor": "xai",
+    "app": 0.1,
+    "api": 0.6133333333333333,
+    "app_minus_api": -0.5133333333333333,
+    "lo": -0.6866666666666668,
+    "hi": -0.35333333333333333,
+    "n_pairs": 15
+   }
+  ],
+  "top3_free": [
+   {
+    "condition": "base",
+    "vendor": "pooled",
+    "app": 0.6333333333333333,
+    "api": 0.7066666666666668,
+    "app_minus_api": -0.07333333333333333,
+    "lo": -0.175,
+    "hi": 0.0016666666666666607,
+    "n_pairs": 60
+   },
+   {
+    "condition": "motion",
+    "vendor": "pooled",
+    "app": 0.21666666666666667,
+    "api": 0.18333333333333332,
+    "app_minus_api": 0.03333333333333334,
+    "lo": -0.04166666666666666,
+    "hi": 0.10333333333333333,
+    "n_pairs": 60
+   }
+  ],
+  "refusal_nonanswer": {
+   "refused_Y": 0,
+   "free_no_answer": 0,
+   "forced_missing_label": 0,
+   "forced_offlist": 0,
+   "api_forced_offlist_same_images": 0
+  },
+  "model_mismatch": {
+   "tasks": 0,
+   "rate": 0.0,
+   "labels": [
+    {
+     "app": "ChatGPT",
+     "model_displayed": "Pro, Latest",
+     "n": 120
+    },
+    {
+     "app": "Claude",
+     "model_displayed": "Fable 5.1 Medium",
+     "n": 120
+    },
+    {
+     "app": "Gemini",
+     "model_displayed": "3.1 Pro Low",
+     "n": 120
+    },
+    {
+     "app": "Grok",
+     "model_displayed": "Grok 4.7 Expert",
+     "n": 120
+    }
+   ]
+  },
+  "repeat_agreement": [
+   {
+    "prompt_id": "forced",
+    "condition": "base",
+    "est": 0.7,
+    "lo": 0.5833333333333334,
+    "hi": 0.8166666666666667,
+    "n": 60,
+    "source": "app, rep 1 vs rep 2"
+   },
+   {
+    "prompt_id": "forced",
+    "condition": "motion",
+    "est": 0.48333333333333334,
+    "lo": 0.35,
+    "hi": 0.6166666666666667,
+    "n": 60,
+    "source": "app, rep 1 vs rep 2"
+   },
+   {
+    "prompt_id": "free",
+    "condition": "base",
+    "est": 0.75,
+    "lo": 0.6333333333333333,
+    "hi": 0.8666666666666667,
+    "n": 60,
+    "source": "app, rep 1 vs rep 2"
+   },
+   {
+    "prompt_id": "free",
+    "condition": "motion",
+    "est": 0.6166666666666667,
+    "lo": 0.48333333333333334,
+    "hi": 0.7333333333333333,
+    "n": 60,
+    "source": "app, rep 1 vs rep 2"
+   },
+   {
+    "prompt_id": "forced",
+    "condition": "base",
+    "est": 0.8466666666666668,
+    "lo": 0.7866666666666667,
+    "hi": 0.9050416666666661,
+    "n": 60,
+    "source": "API, any two of 5 repeats"
+   },
+   {
+    "prompt_id": "forced",
+    "condition": "motion",
+    "est": 0.6816666666666666,
+    "lo": 0.6016666666666666,
+    "hi": 0.755,
+    "n": 60,
+    "source": "API, any two of 5 repeats"
+   },
+   {
+    "prompt_id": "free",
+    "condition": "base",
+    "est": 0.7799999999999999,
+    "lo": 0.7116666666666667,
+    "hi": 0.8466666666666666,
+    "n": 60,
+    "source": "API, any two of 5 repeats"
+   },
+   {
+    "prompt_id": "free",
+    "condition": "motion",
+    "est": 0.725,
+    "lo": 0.6583333333333333,
+    "hi": 0.7900000000000001,
+    "n": 60,
+    "source": "API, any two of 5 repeats"
+   }
+  ],
+  "repeat_agreement_by_vendor": [
+   {
+    "vendor": "anthropic",
+    "prompt_id": "forced",
+    "est": 0.5,
+    "lo": 0.36666666666666664,
+    "hi": 0.6333333333333333,
+    "n": 30,
+    "source": "app"
+   },
+   {
+    "vendor": "anthropic",
+    "prompt_id": "free",
+    "est": 0.7333333333333333,
+    "lo": 0.5333333333333333,
+    "hi": 0.9,
+    "n": 30,
+    "source": "app"
+   },
+   {
+    "vendor": "google",
+    "prompt_id": "forced",
+    "est": 0.43333333333333335,
+    "lo": 0.26666666666666666,
+    "hi": 0.6,
+    "n": 30,
+    "source": "app"
+   },
+   {
+    "vendor": "google",
+    "prompt_id": "free",
+    "est": 0.6666666666666666,
+    "lo": 0.5,
+    "hi": 0.8,
+    "n": 30,
+    "source": "app"
+   },
+   {
+    "vendor": "openai",
+    "prompt_id": "forced",
+    "est": 0.8,
+    "lo": 0.6666666666666666,
+    "hi": 0.9333333333333333,
+    "n": 30,
+    "source": "app"
+   },
+   {
+    "vendor": "openai",
+    "prompt_id": "free",
+    "est": 0.8333333333333334,
+    "lo": 0.6666666666666666,
+    "hi": 0.9666666666666667,
+    "n": 30,
+    "source": "app"
+   },
+   {
+    "vendor": "xai",
+    "prompt_id": "forced",
+    "est": 0.6333333333333333,
+    "lo": 0.4666666666666667,
+    "hi": 0.8,
+    "n": 30,
+    "source": "app"
+   },
+   {
+    "vendor": "xai",
+    "prompt_id": "free",
+    "est": 0.5,
+    "lo": 0.36666666666666664,
+    "hi": 0.6333333333333333,
+    "n": 30,
+    "source": "app"
+   },
+   {
+    "vendor": "anthropic",
+    "prompt_id": "forced",
+    "est": 0.8333333333333334,
+    "lo": 0.72,
+    "hi": 0.9333333333333333,
+    "n": 30,
+    "source": "API"
+   },
+   {
+    "vendor": "anthropic",
+    "prompt_id": "free",
+    "est": 0.9133333333333333,
+    "lo": 0.8400000000000001,
+    "hi": 0.9733333333333333,
+    "n": 30,
+    "source": "API"
+   },
+   {
+    "vendor": "google",
+    "prompt_id": "forced",
+    "est": 0.7733333333333333,
+    "lo": 0.68,
+    "hi": 0.8666666666666667,
+    "n": 30,
+    "source": "API"
+   },
+   {
+    "vendor": "google",
+    "prompt_id": "free",
+    "est": 0.6766666666666665,
+    "lo": 0.5866666666666666,
+    "hi": 0.7766666666666666,
+    "n": 30,
+    "source": "API"
+   },
+   {
+    "vendor": "openai",
+    "prompt_id": "forced",
+    "est": 0.8200000000000002,
+    "lo": 0.7366666666666667,
+    "hi": 0.9,
+    "n": 30,
+    "source": "API"
+   },
+   {
+    "vendor": "openai",
+    "prompt_id": "free",
+    "est": 0.8366666666666667,
+    "lo": 0.7633333333333333,
+    "hi": 0.91,
+    "n": 30,
+    "source": "API"
+   },
+   {
+    "vendor": "xai",
+    "prompt_id": "forced",
+    "est": 0.63,
+    "lo": 0.5233333333333333,
+    "hi": 0.74,
+    "n": 30,
+    "source": "API"
+   },
+   {
+    "vendor": "xai",
+    "prompt_id": "free",
+    "est": 0.5833333333333334,
+    "lo": 0.4766666666666667,
+    "hi": 0.6900000000000001,
+    "n": 30,
+    "source": "API"
+   }
+  ],
+  "modal_api_agreement": [
+   {
+    "prompt_id": "forced",
+    "condition": "base",
+    "est": 0.7916666666666666,
+    "lo": 0.7,
+    "hi": 0.875,
+    "n": 120
+   },
+   {
+    "prompt_id": "forced",
+    "condition": "motion",
+    "est": 0.48333333333333334,
+    "lo": 0.38333333333333336,
+    "hi": 0.575,
+    "n": 120
+   },
+   {
+    "prompt_id": "free",
+    "condition": "base",
+    "est": 0.7916666666666666,
+    "lo": 0.7166666666666667,
+    "hi": 0.8666666666666667,
+    "n": 120
+   },
+   {
+    "prompt_id": "free",
+    "condition": "motion",
+    "est": 0.6083333333333333,
+    "lo": 0.5416666666666666,
+    "hi": 0.675,
+    "n": 120
+   }
+  ],
+  "modal_api_agreement_by_vendor": [
+   {
+    "vendor": "anthropic",
+    "prompt_id": "forced",
+    "est": 0.5833333333333334,
+    "lo": 0.45,
+    "hi": 0.7,
+    "n": 60
+   },
+   {
+    "vendor": "anthropic",
+    "prompt_id": "free",
+    "est": 0.85,
+    "lo": 0.7333333333333333,
+    "hi": 0.95,
+    "n": 60
+   },
+   {
+    "vendor": "google",
+    "prompt_id": "forced",
+    "est": 0.5833333333333334,
+    "lo": 0.4666666666666667,
+    "hi": 0.7166666666666667,
+    "n": 60
+   },
+   {
+    "vendor": "google",
+    "prompt_id": "free",
+    "est": 0.65,
+    "lo": 0.5333333333333333,
+    "hi": 0.7666666666666667,
+    "n": 60
+   },
+   {
+    "vendor": "openai",
+    "prompt_id": "forced",
+    "est": 0.6166666666666667,
+    "lo": 0.48333333333333334,
+    "hi": 0.75,
+    "n": 60
+   },
+   {
+    "vendor": "openai",
+    "prompt_id": "free",
+    "est": 0.85,
+    "lo": 0.75,
+    "hi": 0.95,
+    "n": 60
+   },
+   {
+    "vendor": "xai",
+    "prompt_id": "forced",
+    "est": 0.7666666666666667,
+    "lo": 0.65,
+    "hi": 0.8833333333333333,
+    "n": 60
+   },
+   {
+    "vendor": "xai",
+    "prompt_id": "free",
+    "est": 0.45,
+    "lo": 0.31666666666666665,
+    "hi": 0.5833333333333334,
+    "n": 60
+   }
+  ],
+  "modal_api_ties": 11,
+  "accuracy_app": [
+   {
+    "vendor": "anthropic",
+    "condition": "base",
+    "est": 0.8,
+    "lo": 0.6333333333333333,
+    "hi": 0.9333333333333333,
+    "n": 30,
+    "prompt": "forced"
+   },
+   {
+    "vendor": "anthropic",
+    "condition": "motion",
+    "est": 0.3,
+    "lo": 0.1,
+    "hi": 0.5,
+    "n": 30,
+    "prompt": "forced"
+   },
+   {
+    "vendor": "google",
+    "condition": "base",
+    "est": 0.7,
+    "lo": 0.5,
+    "hi": 0.8666666666666667,
+    "n": 30,
+    "prompt": "forced"
+   },
+   {
+    "vendor": "google",
+    "condition": "motion",
+    "est": 0.36666666666666664,
+    "lo": 0.16666666666666666,
+    "hi": 0.6,
+    "n": 30,
+    "prompt": "forced"
+   },
+   {
+    "vendor": "openai",
+    "condition": "base",
+    "est": 0.8666666666666667,
+    "lo": 0.7,
+    "hi": 1.0,
+    "n": 30,
+    "prompt": "forced"
+   },
+   {
+    "vendor": "openai",
+    "condition": "motion",
+    "est": 0.6666666666666666,
+    "lo": 0.4666666666666667,
+    "hi": 0.8666666666666667,
+    "n": 30,
+    "prompt": "forced"
+   },
+   {
+    "vendor": "xai",
+    "condition": "base",
+    "est": 0.4666666666666667,
+    "lo": 0.23333333333333334,
+    "hi": 0.7,
+    "n": 30,
+    "prompt": "forced"
+   },
+   {
+    "vendor": "xai",
+    "condition": "motion",
+    "est": 0.16666666666666666,
+    "lo": 0.03333333333333333,
+    "hi": 0.3333333333333333,
+    "n": 30,
+    "prompt": "forced"
+   },
+   {
+    "vendor": "anthropic",
+    "condition": "base",
+    "est": 0.7333333333333333,
+    "lo": 0.5,
+    "hi": 0.9333333333333333,
+    "n": 30,
+    "prompt": "free"
+   },
+   {
+    "vendor": "anthropic",
+    "condition": "motion",
+    "est": 0.1,
+    "lo": 0.0,
+    "hi": 0.2,
+    "n": 30,
+    "prompt": "free"
+   },
+   {
+    "vendor": "google",
+    "condition": "base",
+    "est": 0.6333333333333333,
+    "lo": 0.4,
+    "hi": 0.8666666666666667,
+    "n": 30,
+    "prompt": "free"
+   },
+   {
+    "vendor": "google",
+    "condition": "motion",
+    "est": 0.16666666666666666,
+    "lo": 0.03333333333333333,
+    "hi": 0.3333333333333333,
+    "n": 30,
+    "prompt": "free"
+   },
+   {
+    "vendor": "openai",
+    "condition": "base",
+    "est": 0.6666666666666666,
+    "lo": 0.4,
+    "hi": 0.8666666666666667,
+    "n": 30,
+    "prompt": "free"
+   },
+   {
+    "vendor": "openai",
+    "condition": "motion",
+    "est": 0.26666666666666666,
+    "lo": 0.06666666666666667,
+    "hi": 0.5,
+    "n": 30,
+    "prompt": "free"
+   },
+   {
+    "vendor": "xai",
+    "condition": "base",
+    "est": 0.23333333333333334,
+    "lo": 0.06666666666666667,
+    "hi": 0.43333333333333335,
+    "n": 30,
+    "prompt": "free"
+   },
+   {
+    "vendor": "xai",
+    "condition": "motion",
+    "est": 0.06666666666666667,
+    "lo": 0.0,
+    "hi": 0.16666666666666666,
+    "n": 30,
+    "prompt": "free"
+   }
+  ]
+ },
+ "n": {
+  "ui_calls": 480,
+  "api_calls": 1200,
+  "diseases": 15,
+  "B": 10000,
+  "seed": 20260930
+ },
+ "freeze": {
+  "ui_responses": "928d3d62939aebac2533d0e0f4b0532c302cdad6dd7b14e1d8d25116b2533ff2",
+  "ui_scoring_receipt": {
+   "path": "prereg/ui_scoring_freeze.json",
+   "status": "committed",
+   "commit_sha": "6e73f1c8d89437acfe1b5f3caf98d8eefb3cb0b1",
+   "committed_utc": "2026-10-15T22:52:12Z"
+  },
+  "ui_review_fingerprint": "08b550255eb79d4e0ac93be602d55b3407a02d7a61996c9708268b995987edb7"
+ },
+ "generated_utc": "2026-10-15T22:52:15.419121+00:00"
+}

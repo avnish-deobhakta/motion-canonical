@@ -1,0 +1,27 @@
+{
+  "utc": "2026-09-28T05:15:02.215657+00:00",
+  "models": {
+    "anthropic": "claude-fable-5-1",
+    "openai": "gpt-6-astra",
+    "google": "gemini-3.1-pro-preview",
+    "xai": "grok-4.7"
+  },
+  "served_at_smoke": {
+    "anthropic": [
+      "claude-fable-5-1"
+    ],
+    "google": [
+      "gemini-3.1-pro-preview"
+    ],
+    "openai": [
+      "gpt-6-astra"
+    ],
+    "xai": [
+      "grok-4.7"
+    ]
+  },
+  "tier_rule": "highest-capability GA multimodal API model per vendor on run date, excluding compute-scaled variants (pro, multi-agent, heavy); preview only if no GA model at that tier",
+  "tier_note": "google: no GA model in the current Pro tier; gemini-3.1-pro-preview selected over GA gemini-3.8-flash because Flash is Google's cost tier (parallel to OpenAI Sol/Luna) and public composites disagree on which is stronger (BenchLM favours 3.8 Flash with overlapping intervals; OrcaRouter favours 3.1 Pro).",
+  "max_output_tokens": 16000,
+  "sampling": "vendor defaults (no temperature, no reasoning-effort override)"
+}
