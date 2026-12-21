@@ -1,0 +1,173 @@
+{
+ "bootstrap_resamples": 2000,
+ "build_counts": {
+  "core": 177,
+  "core_idrid": 81,
+  "exudate_check_images": 38,
+  "label": 150,
+  "mask_requests": 15,
+  "per_model_total": 17425,
+  "primary_requests": 231,
+  "reread_images": 38,
+  "reread_requests": 10,
+  "synthetic": 187,
+  "tiles": 2048
+ },
+ "code_sha256": {
+  "code/leaf_lib.py": "00ab1c29532175b2f273b6fa4da5766ab41f9cce60b9d489f8e1c3f4a9ab4a7e",
+  "code/leaf_read.py": "12a9639b3341393e0d2343964e9b7be03446a8c141c3ba693a43ff85a2393efb",
+  "code/leaf_rules.py": "f8fd28cef1ba8e4f4b72db87b467b5c23ea36f6f4a1c9d6739ecc929e2950a0b",
+  "code/leaf_run.py": "0a1d2036f7c609543eca340cd7b2408af8427867ec6336ddad341d0483bc4200",
+  "code/leaf_score.py": "64439a05ce272769104689e27d39af60d1e6b4ee7e7b0fe29b8f8f4592bedb0f",
+  "code/leaf_study.py": "faaeab7b81d1d30dfe32708881c70920b4218d4057a53b97f125c37d37f7ff94",
+  "code/leaf_sustech.py": "256084566e2a883fde8ec8f71230742ad3a8417a5efa821ed9ffeff18146176f"
+ },
+ "companion_library": {
+  "sha256": "e42db9f21b455ec743d0bf7ef31331d2f228ff18a1a6c7356358e18dc1744153",
+  "version": "dr6-lib-0.3.1"
+ },
+ "contrast_thresholds": {
+  "bright": {
+   "threshold": 0.0958
+  },
+  "dark": {
+   "threshold": 0.0414
+  }
+ },
+ "locked_utc": "2026-12-21T04:21:50.537054+00:00",
+ "models_sha256": "f6e6c29b30701934b81ca27e28b22b6feaaa0278ee737c7dd3f63e1cd8ec1428",
+ "permutations": 10000,
+ "plan_sha256": "b8a3db5d12257ce8518b0e5de1cc97e394e5340d1abff5880713952dd68d8622",
+ "planned_calls": {
+  "by_tier": {
+   "core": 177,
+   "label": 150
+  },
+  "four_api_models_total": 69700,
+  "images": 327,
+  "per_model": {
+   "exudate_check": 228,
+   "image": 10791,
+   "text_own_findings": 981,
+   "text_reference_findings": 768,
+   "text_synthetic": 561,
+   "tile": 4096
+  },
+  "per_model_total": 17425,
+  "tiles": 2048
+ },
+ "prompts_sha256": "312bf579540b23eeae9b7fbedb3d189eab74e36a96250c2671393f555092cb41",
+ "registries_sha256": {
+  "prereg/registry_core.csv": "e222cbcd6b0b8879d9c8cdeb8e215bff5e2adcb188f9ede4c5cbe0400cd52d1e",
+  "prereg/registry_exudate_check.csv": "7c29dc59940ad3423dac75433013dd430f9ce730494e54485e0d8702ed90cd2c",
+  "prereg/registry_label_tier.csv": "81a2535e3ee10b158c40d85589db31319b75cd74db4e5074fa80c287e85852de",
+  "prereg/registry_tiles_v3.csv": "fd1c640ed7f5bcbf8b485cd8e62b394e5da4db8fdeb7ff8ea695315170e658c5"
+ },
+ "rehearsal": {
+  "scheduled": {
+   "image": 1320,
+   "text": 2568,
+   "tile": 768
+  },
+  "unanswered": {
+   "image": 0,
+   "text": 0,
+   "tile": 0
+  }
+ },
+ "sealed_files_sha256": {
+  "_KEY_DO_NOT_SHIP/key_label.csv": "8702e4e1c3f2a8ff8b41332b7260abd2e613ca75e7165cdf79605875d2e6619f",
+  "_KEY_DO_NOT_SHIP/key_leaf.csv": "1f5e73242028d3695cfa38cc849b7e41a0563daf6bd1e6086d13f4728d27b4f6",
+  "_KEY_DO_NOT_SHIP/key_leaf_extra.csv": "71c4917320d88ee9c0fddfb687a1e29b157877c1929f209d8a5a008aa5115dde",
+  "_KEY_DO_NOT_SHIP/key_reread.csv": "4c3855331bf9b9797d6f34e357aad8acccf3bc589dae6dddd16eb6690aa865a7",
+  "_KEY_DO_NOT_SHIP/key_sustech.csv": "0dccd61eebcfef2043ffccaa0108ded4f973fbfa217eaeb489ce6ec66ae0e447",
+  "_KEY_DO_NOT_SHIP/key_tiles.csv": "37ef14db58a488c12a2539c5a962195eef24be8df9dd27d90cd0c065a4a67054",
+  "_KEY_DO_NOT_SHIP/key_tiles_v2.csv": "2a506310e3e98aede8c28144c9b9f98b4861fd737079463c37207d8f9468ae14",
+  "_KEY_DO_NOT_SHIP/key_tiles_v3.csv": "9cbd90436c32d82745c87bc65bbcfe9dbeac59e42b9e1c503e4d484ba8e41a15",
+  "_KEY_DO_NOT_SHIP/text_ref_requests.jsonl": "5734af5f4fd7d8a3b1372a0856ab11148cee31964674b1d852b4d594b69a812e",
+  "review/leaf_read_sheet.csv": "00db2adc8fae2f79724de46f7383e13f8ca73006059c0bdfae159e643808ede7",
+  "review/leaf_read_sheet_v2.csv": "1810a4058fba25bbe6a74c02f41b5dcd5540a7c4cbec93143a16ad546b30c921",
+  "review/leaf_reread_sheet.csv": "4beb16f8a74240b3fc6e74ced5389d7d796d437e9ebbb95633f650eefd9e36af",
+  "review/reread_fullres/images/r111a5d51f15e.jpg": "b6c8faed5be676d02f52d9ae6d62dbb9f898e8adbf588f35be112d99f7f251e4",
+  "review/reread_fullres/images/r14225f36bcd4.jpg": "27142b1a48ae7e1fea09fef73e19f2813e2de632871bbff714c2137b69592294",
+  "review/reread_fullres/images/r17ad4c727cd3.jpg": "61e098d40ede0b47131e3508b4dd7ce1b329cd96de095f76997c9b315bc2938c",
+  "review/reread_fullres/images/r207e37babf65.jpg": "3e10c9e85bc5fa582c2095b2bb2dae9194172b91661c0f0e3b2db4e56b1544a8",
+  "review/reread_fullres/images/r383d45fcbd54.jpg": "894cca9c2b97af05efb4b1114a2eff8e556810e18622090014ee0d3143c9bec1",
+  "review/reread_fullres/images/r412ee957b622.jpg": "6c7b0c640a915fdc0ca2f0ead48818f9700edeafea87b1a0d3d5881b917ce56e",
+  "review/reread_fullres/images/r47009a4c8b35.jpg": "8c8adfeb1bb8449e2d5c36d4e65627b899a5a4d7375f6977d359fae2c910dbe6",
+  "review/reread_fullres/images/r4fa5d0b221a6.jpg": "0263ae4345b0e9b188993976b426296a3b8cdcf4deddd8955fe01bca26638d7c",
+  "review/reread_fullres/images/r523f9014a4c7.jpg": "06ee3a9b96004deb8dd30a96465dc6d110ef33e373e6ee63f05bcb2b4a5f86d7",
+  "review/reread_fullres/images/r54b9aff3c4d6.jpg": "38ea61d76f9c40c31b62526c3b956189b19b113a4a8043079e0b7d94ca2b7d48",
+  "review/reread_fullres/images/r5510e9d2b6e6.jpg": "dc370053caa325b53b55088baee077a27b3ba982ede7b578c7feab69ee79dff8",
+  "review/reread_fullres/images/r759622cb8f7d.jpg": "333b49f4a9001278d524986483cea4352df067fea425fdb8b65b8c0e7139942a",
+  "review/reread_fullres/images/r795459d6fbaa.jpg": "e7d7279e4d7cccb4710997ab5acac55dc1b6d2d4ad36d30a4be55e82d05cfe6a",
+  "review/reread_fullres/images/r7edf40f9e4e9.jpg": "8a537fe083beb52bc0550c3d18ec602815be543ea8c40c5905fcdc5baa154342",
+  "review/reread_fullres/images/r801cce5106b7.jpg": "4e028591b7b8ce062c64a06d94ca4b997ea0c889fde9d3d738967f7f2cff82d0",
+  "review/reread_fullres/images/r8a4c38ba7394.jpg": "cde9c441fa138f9361cbfe00e8f0286cd6d2f5e1add69743311f746b04089f65",
+  "review/reread_fullres/images/r8fdaf384af84.jpg": "325ec54d48b7e0019bf51fa8f9fcd21504f5122e79a2340e54098dd17c023548",
+  "review/reread_fullres/images/ra5fdde16352b.jpg": "ea384dbed9226b6029a5be0914ab7201b95312cdbb8c1963f361d122d93d70b0",
+  "review/reread_fullres/images/rabc476edced8.jpg": "8f1279fdeb7af0885cc0d274894450e6410520baf49cf650cd9615aeeeb05637",
+  "review/reread_fullres/images/rae52fa336328.jpg": "35399cee1505b1f7f7d4d4b3015eeeb59b96fd31e13a817f85bb83a980d9b546",
+  "review/reread_fullres/images/rb1f7474fca3a.jpg": "c3934877903e04845e4be9023901125e82a98a08c768d080380ada1bef2beb09",
+  "review/reread_fullres/images/rbe81dbfaca18.jpg": "46564b1f14e22310fcf0bc9031f58f3adf018d78ee47def2573c05d3208246a7",
+  "review/reread_fullres/images/rc21f09fe1848.jpg": "eabb524ef9bc7b0b064ce487670454f2997695355a1407eca3dc6885f4e63cd8",
+  "review/reread_fullres/images/rc41f0140367f.jpg": "a5515e82389738ef19d8b91db9a63d82130650cdf7d00df37a8329ba5d0aa993",
+  "review/reread_fullres/images/rc43704671669.jpg": "30ca74919038885672bedf9583ae3f3c458df1b3c2429c5fd574a0fe9358db52",
+  "review/reread_fullres/images/rc74a8445916b.jpg": "c2562ce86d3487dc813f48a3cdde812f6ea3b3fb161d6313dab1e075be71e406",
+  "review/reread_fullres/images/rd28a23fcc865.jpg": "7bdf3e5961d57c8d60deae27cef14ba4961f2b260ff8eead7d6805ba7a26ba8f",
+  "review/reread_fullres/images/rd474999d2e98.jpg": "b53e71ecdfa6d7f928ad115a23f45b9cee29b1b905751c2a3289a761ddfbaede",
+  "review/reread_fullres/images/rd6034649ee38.jpg": "3b4d343913dccd9f9ab986f77ebbd6c3f0aabb3b9af5e3e437ab2228e4a124c1",
+  "review/reread_fullres/images/rd9006bded67d.jpg": "618d0505e02c1bf27ca11258f3f9ad725a7d0e832e44e6372820319248aba233",
+  "review/reread_fullres/images/rdc26667282e9.jpg": "b069b11c04fae309aa72f577a81c033f5d203c14857c5c3a48f66b4bcb29805d",
+  "review/reread_fullres/images/rdde99e33751f.jpg": "3917dc777230734d263b49f3b81e90602fd119e5b37323d03cbcfbd1538d7664",
+  "review/reread_fullres/images/re302c5218377.jpg": "3d20a70752955cb26aaa3473d50253b98e785cb5e221bc62015e3e405fa5d628",
+  "review/reread_fullres/images/re8e8306d6e3d.jpg": "fa1cb01ef2aa884288e8b777497118be54d0f5d3b399265a11d9e5928ef509c5",
+  "review/reread_fullres/images/ree49a51d30a1.jpg": "b1e646cb2156990f4d829fe4eba68e366454356fca5c30822831f1dfaa8fbaa9",
+  "review/reread_fullres/images/rf0d93a5596e2.jpg": "cea2561ba6a20dc8b01091be10c39ea3fce4f053a73939f162c38863f7a33c2d",
+  "review/reread_fullres/images/rf71fd641c3ef.jpg": "da5e961c6c5399b33d83437c69348c2dbef0f3a82b8ebebf4a2eb2a5da03dc65",
+  "review/reread_fullres/images/rfd7ae19e2ca6.jpg": "ed3c45d9c5228f6d2f235ca24fbfab838658306425f91370017b040f1a8e39ed"
+ },
+ "sealed_text_requests": {
+  "requests": {
+   "mask": 15,
+   "ref": 231,
+   "reread": 10
+  },
+  "reread_images": 38,
+  "sha256": "5734af5f4fd7d8a3b1372a0856ab11148cee31964674b1d852b4d594b69a812e"
+ },
+ "seeds": {
+  "core_build": 20261219,
+  "label_tier_and_run": 20261220,
+  "scoring": 20261220
+ },
+ "sets": {
+  "also_in_dr6": {
+   "core_ddr": 9,
+   "core_idrid": 1,
+   "label_idrid": 10,
+   "label_sustech": 10
+  },
+  "duplicate_ids": 0,
+  "duplicate_prepared_images": 0,
+  "duplicate_subsets": [],
+  "images": {
+   "core_ddr": 96,
+   "core_idrid": 81,
+   "label_aptos": 30,
+   "label_ddr": 30,
+   "label_eyepacs": 30,
+   "label_idrid": 30,
+   "label_sustech": 30,
+   "pilot": 10
+  }
+ },
+ "versions": {
+  "lib": "leaf-lib-0.3.1",
+  "rules": "leaf-rules-0.3.2",
+  "run": "leaf-run-0.3.5",
+  "score": "leaf-score-0.3.1",
+  "study": "leaf-study-1.0.0",
+  "sustech": "leaf-sustech-0.1.1"
+ }
+}
