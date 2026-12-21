@@ -1,0 +1,48 @@
+{
+ "frozen_utc": "2026-12-21T14:44:09.498571+00:00",
+ "lib": "leaf-lib-0.3.1",
+ "logs": {
+  "exudate": "69704be0c9f5691a7a6768aeff6c3daa9080bce18c0a252ed6f1bdffe2b229e6",
+  "image": "ed90f75ca24e27a79514f42192d8658cb6e2634979839010698c8589ba47a09a",
+  "text": "6ce86d802caadf8020a45a0dea49b1678204daf36ea94a3d1b5e52e9b77943b8",
+  "tile": "cb0c55ecb6c15dc885e5d310ce8fb628c17536f2fa1dd0d6af0812b9aa6bd3f8"
+ },
+ "rules": "leaf-rules-0.3.2",
+ "run": "leaf-run-0.3.5",
+ "scheduled": {
+  "exudate": 912,
+  "image": 43164,
+  "text": 9240,
+  "tile": 16384
+ },
+ "score": "leaf-score-0.3.1",
+ "served_models": {
+  "anthropic": [
+   "claude-fable-5-2"
+  ],
+  "google": [
+   "gemini-4-carbon"
+  ],
+  "openai": [
+   "gpt-6.3-astra"
+  ],
+  "xai": [
+   "grok-4.7"
+  ]
+ },
+ "stage2_requests_sha256": "e2896c00933155361353c3028f9df945ec47d3b4e7a5c57315a4249f92bb48ab",
+ "study_version": "leaf-study-1.0.0",
+ "unanswered": {
+  "exudate": 0,
+  "image": 0,
+  "text": 0,
+  "tile": 0
+ },
+ "vendors": [
+  "anthropic",
+  "google",
+  "openai",
+  "xai"
+ ],
+ "world": "study"
+}
