@@ -1,0 +1,12 @@
+{
+ "file": "results_api_models_v1.json",
+ "frozen_logs": {
+  "exudate": "69704be0c9f5691a7a6768aeff6c3daa9080bce18c0a252ed6f1bdffe2b229e6",
+  "image": "ed90f75ca24e27a79514f42192d8658cb6e2634979839010698c8589ba47a09a",
+  "text": "6ce86d802caadf8020a45a0dea49b1678204daf36ea94a3d1b5e52e9b77943b8",
+  "tile": "cb0c55ecb6c15dc885e5d310ce8fb628c17536f2fa1dd0d6af0812b9aa6bd3f8"
+ },
+ "models": "four API models",
+ "score": "leaf-score-0.3.1",
+ "sha256": "f664a93e14649f30c77246d8ffbc7748b9ec35057707974fb72051f1b8b3ef39"
+}
