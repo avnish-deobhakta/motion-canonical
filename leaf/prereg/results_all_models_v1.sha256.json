@@ -1,0 +1,16 @@
+{
+ "file": "results_all_models_v1.json",
+ "frozen_logs_api": {
+  "exudate": "69704be0c9f5691a7a6768aeff6c3daa9080bce18c0a252ed6f1bdffe2b229e6",
+  "image": "ed90f75ca24e27a79514f42192d8658cb6e2634979839010698c8589ba47a09a",
+  "text": "6ce86d802caadf8020a45a0dea49b1678204daf36ea94a3d1b5e52e9b77943b8",
+  "tile": "cb0c55ecb6c15dc885e5d310ce8fb628c17536f2fa1dd0d6af0812b9aa6bd3f8"
+ },
+ "frozen_logs_open_weight": {
+  "stage1": "31976ef0ab9e0868ce39c5d79ad28f0e6443c731691029455b785f9e6dbd47b8",
+  "stage2": "c8ff302df0ae60db601b64db5b7a3bc6dc3b930e1b5803330e89ef9cf9a65569"
+ },
+ "models": "four API models and the open-weight model",
+ "score": "leaf-score-0.3.1",
+ "sha256": "0b66ead6f5c4c742391ed82b68adcd82ba23887829b3726571dcb074abf65b95"
+}
